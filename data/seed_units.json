@@ -66,29 +66,47 @@
           {
             "en": "Rather than delaying",
             "ja": "遅らせるよりも",
-            "stress": ["Rather", "delaying"],
+            "stress": [
+              "Rather",
+              "delaying"
+            ],
             "maskInCloze": true
           },
           {
             "en": "the entire release,",
             "ja": "リリース全体を",
-            "stress": ["entire", "release"],
+            "stress": [
+              "entire",
+              "release"
+            ],
             "maskInCloze": false
           },
           {
             "en": "we'd like to ship",
             "ja": "出荷したいと考えています",
-            "stress": ["like", "ship"],
+            "stress": [
+              "like",
+              "ship"
+            ],
             "maskInCloze": true
           },
           {
             "en": "the core feature first.",
             "ja": "コア機能を先に",
-            "stress": ["core", "feature", "first"],
+            "stress": [
+              "core",
+              "feature",
+              "first"
+            ],
             "maskInCloze": false
           }
         ],
-        "keywords": ["delaying", "entire release", "ship", "core feature"],
+        "keywords": [
+          "delaying",
+          "entire release",
+          "ship",
+          "core feature"
+        ],
         "note": "Rather than ~ing（〜する代わりに／〜するよりも）は、トレードオフを論理的に提案する定番構文。IT現場ではリリースを release より短く ship（出荷する）と言うことが多いです。"
       },
       {
@@ -97,29 +115,47 @@
           {
             "en": "That gives us",
             "ja": "それによって私たちに生まれます",
-            "stress": ["gives"],
+            "stress": [
+              "gives"
+            ],
             "maskInCloze": false
           },
           {
             "en": "enough breathing room",
             "ja": "十分な余裕（バッファ）が",
-            "stress": ["enough", "breathing", "room"],
+            "stress": [
+              "enough",
+              "breathing",
+              "room"
+            ],
             "maskInCloze": true
           },
           {
             "en": "to resolve the edge case",
             "ja": "そのエッジケースを解決するための",
-            "stress": ["resolve", "edge", "case"],
+            "stress": [
+              "resolve",
+              "edge",
+              "case"
+            ],
             "maskInCloze": false
           },
           {
             "en": "without risking stability.",
             "ja": "安定性を危険にさらすことなく",
-            "stress": ["risking", "stability"],
+            "stress": [
+              "risking",
+              "stability"
+            ],
             "maskInCloze": true
           }
         ],
-        "keywords": ["breathing room", "resolve", "edge case", "stability"],
+        "keywords": [
+          "breathing room",
+          "resolve",
+          "edge case",
+          "stability"
+        ],
         "note": "breathing room は「時間的・精神的な余裕／バッファ」を表す自然なビジネス表現。without risking ~（〜をリスクにさらさずに）も品質重視の合意形成で頻出です。"
       }
     ]
@@ -191,23 +227,41 @@
           {
             "en": "Looking closely at the logs,",
             "ja": "ログを詳しく見たところ",
-            "stress": ["Looking", "closely", "logs"],
+            "stress": [
+              "Looking",
+              "closely",
+              "logs"
+            ],
             "maskInCloze": true
           },
           {
             "en": "we traced the latency spike",
             "ja": "レイテンシ急増の原因をたどりました",
-            "stress": ["traced", "latency", "spike"],
+            "stress": [
+              "traced",
+              "latency",
+              "spike"
+            ],
             "maskInCloze": false
           },
           {
             "en": "back to a recent config change.",
             "ja": "直近の設定変更へと",
-            "stress": ["back", "recent", "config", "change"],
+            "stress": [
+              "back",
+              "recent",
+              "config",
+              "change"
+            ],
             "maskInCloze": true
           }
         ],
-        "keywords": ["logs", "traced", "latency spike", "config change"],
+        "keywords": [
+          "logs",
+          "traced",
+          "latency spike",
+          "config change"
+        ],
         "note": "trace A back to B（Aの原因をBまで突き止める）は、障害調査やデバッグ報告でネイティブエンジニアが最も好んで使う表現のひとつです。"
       },
       {
@@ -216,29 +270,46 @@
           {
             "en": "To prevent this",
             "ja": "これを防ぐために",
-            "stress": ["prevent"],
+            "stress": [
+              "prevent"
+            ],
             "maskInCloze": false
           },
           {
             "en": "from happening again,",
             "ja": "再び起こるのを",
-            "stress": ["happening", "again"],
+            "stress": [
+              "happening",
+              "again"
+            ],
             "maskInCloze": true
           },
           {
             "en": "we've added automated checks",
             "ja": "自動チェックを追加しました",
-            "stress": ["added", "automated", "checks"],
+            "stress": [
+              "added",
+              "automated",
+              "checks"
+            ],
             "maskInCloze": true
           },
           {
             "en": "before every deployment.",
             "ja": "すべてのデプロイの前に",
-            "stress": ["every", "deployment"],
+            "stress": [
+              "every",
+              "deployment"
+            ],
             "maskInCloze": false
           }
         ],
-        "keywords": ["prevent", "happening again", "automated checks", "deployment"],
+        "keywords": [
+          "prevent",
+          "happening again",
+          "automated checks",
+          "deployment"
+        ],
         "note": "prevent A from ~ing（Aが〜するのを防ぐ）は再発防止報告の鉄板フレーズ。完了形 we've added にすると「すでに対応済み」という安心感を伝えられます。"
       }
     ]
@@ -310,23 +381,40 @@
           {
             "en": "I see why this feature matters,",
             "ja": "この機能が重要な理由は分かりますが",
-            "stress": ["see", "why", "feature", "matters"],
+            "stress": [
+              "see",
+              "why",
+              "feature",
+              "matters"
+            ],
             "maskInCloze": false
           },
           {
             "en": "but adding it now",
             "ja": "今それを追加すると",
-            "stress": ["adding", "now"],
+            "stress": [
+              "adding",
+              "now"
+            ],
             "maskInCloze": true
           },
           {
             "en": "would stretch the team too thin.",
             "ja": "チームのリソースが限界を超えて分散してしまいます",
-            "stress": ["stretch", "team", "thin"],
+            "stress": [
+              "stretch",
+              "team",
+              "thin"
+            ],
             "maskInCloze": true
           }
         ],
-        "keywords": ["matters", "adding it now", "stretch", "too thin"],
+        "keywords": [
+          "matters",
+          "adding it now",
+          "stretch",
+          "too thin"
+        ],
         "note": "stretch ~ too thin は「リソースや人員を薄く広げすぎて限界になる」という意味の非常にスマートな断り表現。頭ごなしに We can't と言わずに納得感を出せます。"
       },
       {
@@ -335,23 +423,39 @@
           {
             "en": "If we lock the current scope today,",
             "ja": "もし今日、現行スコープを確定できれば",
-            "stress": ["lock", "current", "scope", "today"],
+            "stress": [
+              "lock",
+              "current",
+              "scope",
+              "today"
+            ],
             "maskInCloze": true
           },
           {
             "en": "we can prioritize this",
             "ja": "これを優先して取り組めます",
-            "stress": ["prioritize"],
+            "stress": [
+              "prioritize"
+            ],
             "maskInCloze": true
           },
           {
             "en": "early next month.",
             "ja": "来月の早い段階で",
-            "stress": ["early", "next", "month"],
+            "stress": [
+              "early",
+              "next",
+              "month"
+            ],
             "maskInCloze": false
           }
         ],
-        "keywords": ["lock", "current scope", "prioritize", "early next month"],
+        "keywords": [
+          "lock",
+          "current scope",
+          "prioritize",
+          "early next month"
+        ],
         "note": "lock the scope（スコープを確定・凍結する）と prioritize（優先順位を上げる）の組み合わせは、PMや顧客との交渉で「NO」を「条件付きYES」に変える武器になります。"
       }
     ]
@@ -423,29 +527,48 @@
           {
             "en": "The shortcut looks faster on paper,",
             "ja": "その近道は机上では速く見えますが",
-            "stress": ["shortcut", "faster", "paper"],
+            "stress": [
+              "shortcut",
+              "faster",
+              "paper"
+            ],
             "maskInCloze": true
           },
           {
             "en": "yet it would create",
             "ja": "しかし生み出してしまうでしょう",
-            "stress": ["yet", "create"],
+            "stress": [
+              "yet",
+              "create"
+            ],
             "maskInCloze": false
           },
           {
             "en": "heavy maintenance costs",
             "ja": "重い保守コストを",
-            "stress": ["heavy", "maintenance", "costs"],
+            "stress": [
+              "heavy",
+              "maintenance",
+              "costs"
+            ],
             "maskInCloze": true
           },
           {
             "en": "down the road.",
             "ja": "後々（将来的に）",
-            "stress": ["down", "road"],
+            "stress": [
+              "down",
+              "road"
+            ],
             "maskInCloze": false
           }
         ],
-        "keywords": ["shortcut", "on paper", "maintenance costs", "down the road"],
+        "keywords": [
+          "shortcut",
+          "on paper",
+          "maintenance costs",
+          "down the road"
+        ],
         "note": "on paper（机上では・理論上は）と down the road（後々・将来的に）は、技術的負債をビジネス層に分かりやすく説明する際の黄金ペア表現です。"
       },
       {
@@ -454,29 +577,48 @@
           {
             "en": "Investing a few extra days upfront",
             "ja": "最初に数日多く投資することは",
-            "stress": ["Investing", "extra", "days", "upfront"],
+            "stress": [
+              "Investing",
+              "extra",
+              "days",
+              "upfront"
+            ],
             "maskInCloze": true
           },
           {
             "en": "will pay off",
             "ja": "必ず報われます（回収できます）",
-            "stress": ["pay", "off"],
+            "stress": [
+              "pay",
+              "off"
+            ],
             "maskInCloze": true
           },
           {
             "en": "once we start scaling",
             "ja": "一度スケールし始めれば",
-            "stress": ["start", "scaling"],
+            "stress": [
+              "start",
+              "scaling"
+            ],
             "maskInCloze": false
           },
           {
             "en": "to more customers.",
             "ja": "より多くの顧客へと",
-            "stress": ["more", "customers"],
+            "stress": [
+              "more",
+              "customers"
+            ],
             "maskInCloze": false
           }
         ],
-        "keywords": ["extra days upfront", "pay off", "scaling", "customers"],
+        "keywords": [
+          "extra days upfront",
+          "pay off",
+          "scaling",
+          "customers"
+        ],
         "note": "upfront（前もって・初期段階で）＋ pay off（採算が合う・効果が出る）は、時間やコストの先行投資を正当化するときに説得力抜群のフレーズです。"
       }
     ]
@@ -548,29 +690,46 @@
           {
             "en": "Just to make sure",
             "ja": "念のため確認しておくと",
-            "stress": ["make", "sure"],
+            "stress": [
+              "make",
+              "sure"
+            ],
             "maskInCloze": false
           },
           {
             "en": "we're on the same page,",
             "ja": "お互いの認識が合っているか",
-            "stress": ["same", "page"],
+            "stress": [
+              "same",
+              "page"
+            ],
             "maskInCloze": true
           },
           {
             "en": "let me quickly recap",
             "ja": "手短に振り返らせてください",
-            "stress": ["quickly", "recap"],
+            "stress": [
+              "quickly",
+              "recap"
+            ],
             "maskInCloze": true
           },
           {
             "en": "our next steps.",
             "ja": "私たちの次のステップを",
-            "stress": ["next", "steps"],
+            "stress": [
+              "next",
+              "steps"
+            ],
             "maskInCloze": false
           }
         ],
-        "keywords": ["make sure", "same page", "quickly recap", "next steps"],
+        "keywords": [
+          "make sure",
+          "same page",
+          "quickly recap",
+          "next steps"
+        ],
         "note": "会議の終盤や議論が錯綜したときにこの1文を言えるだけで、英語会議の進行力が一段上がります。on the same page（共通認識を持つ）は必須イディオム。"
       },
       {
@@ -579,30 +738,2970 @@
           {
             "en": "If anything blocks you",
             "ja": "もし何か進行を妨げるものがあれば",
-            "stress": ["anything", "blocks"],
+            "stress": [
+              "anything",
+              "blocks"
+            ],
             "maskInCloze": true
           },
           {
             "en": "on the API side,",
             "ja": "API側で",
-            "stress": ["API", "side"],
+            "stress": [
+              "API",
+              "side"
+            ],
             "maskInCloze": false
           },
           {
             "en": "please flag it early",
             "ja": "早めに知らせてください",
-            "stress": ["flag", "early"],
+            "stress": [
+              "flag",
+              "early"
+            ],
             "maskInCloze": true
           },
           {
             "en": "so we can adjust.",
             "ja": "私たちが調整できるように",
-            "stress": ["adjust"],
+            "stress": [
+              "adjust"
+            ],
             "maskInCloze": false
           }
         ],
-        "keywords": ["blocks you", "API side", "flag it early", "adjust"],
+        "keywords": [
+          "blocks you",
+          "API side",
+          "flag it early",
+          "adjust"
+        ],
         "note": "flag it（注意喚起する・早めに共有する）は、テック業界で「問題が大きくなる前に赤旗を上げる」ニュアンスで日常的に使われる超実用的表現です。"
+      }
+    ]
+  },
+  {
+    "id": "unit-06",
+    "title": "電源レールのリップル対策と基板リワーク",
+    "titleEn": "PCB Rework & Power Rail Noise",
+    "category": "Electrical",
+    "level": "B2",
+    "voice": "en-US-BrianNeural",
+    "summary": "試作基板の負荷試験で見つかった電源ノイズの原因を共有し、デカップリングコンデンサ追加による対策を説明する場面。",
+    "scenario": "ハードウェアレビューで、電気設計エンジニアが試作基板の電源ノイズ測定結果とリワーク案を報告している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Here is a quick update from our bench testing on the revision B controller board.",
+        "ja": "リビジョンB制御基板のベンチ試験について手短にご報告します。"
+      },
+      {
+        "id": "s2",
+        "en": "Most digital interfaces came up cleanly, and the microcontroller booted on the first try.",
+        "ja": "ほとんどのデジタルインターフェースは問題なく立ち上がり、マイコンも一発で起動しました。"
+      },
+      {
+        "id": "s3",
+        "en": "However, we saw occasional sensor resets whenever the actuator driver switched on.",
+        "ja": "ただ、アクチュエータドライバがオンになるたびに、時折センサーがリセットする現象が出ました。"
+      },
+      {
+        "id": "s4",
+        "en": "After probing the power rail, we found noticeable voltage ripple under peak load.",
+        "ja": "電源レールをプローブ測定したところ、ピーク負荷時に顕著な電圧リップルが見つかりました。",
+        "isKey": true,
+        "keyIndex": 0
+      },
+      {
+        "id": "s5",
+        "en": "The return path from the switching regulator was slightly longer than intended on layer three.",
+        "ja": "スイッチングレギュレータからのリターンパスが、第3層で想定よりわずかに長くなっていました。"
+      },
+      {
+        "id": "s6",
+        "en": "Adding a decoupling capacitor near the regulator should bring the noise well within spec.",
+        "ja": "レギュレータ付近にデカップリングコンデンサを追加すれば、ノイズは仕様内に十分収まるはずです。",
+        "isKey": true,
+        "keyIndex": 1
+      },
+      {
+        "id": "s7",
+        "en": "We already hand-reworked one prototype unit and confirmed the resets disappeared completely.",
+        "ja": "すでに試作1台を手作業でリワークし、リセットが完全に解消することを確認済みです。"
+      },
+      {
+        "id": "s8",
+        "en": "I'll update the layout files today so the fix is baked into the next fab spin.",
+        "ja": "次回の基板製造に反映されるよう、今日中にレイアウトデータを更新します。"
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "After probing the power rail,",
+            "ja": "電源レールをプローブ測定したところ",
+            "stress": [
+              "probing",
+              "power",
+              "rail"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "we found noticeable voltage ripple",
+            "ja": "顕著な電圧リップルが見つかりました",
+            "stress": [
+              "found",
+              "noticeable",
+              "voltage",
+              "ripple"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "under peak load.",
+            "ja": "ピーク負荷時に",
+            "stress": [
+              "peak",
+              "load"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "probing",
+          "power rail",
+          "voltage ripple",
+          "peak load"
+        ],
+        "note": "probe the power rail（電源レールにオシロのプローブを当てる）と under peak load（ピーク負荷時に）は、電気・ハード検証の現場でそのまま使える定番表現です。"
+      },
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "Adding a decoupling capacitor",
+            "ja": "デカップリングコンデンサを追加することは",
+            "stress": [
+              "Adding",
+              "decoupling",
+              "capacitor"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "near the regulator",
+            "ja": "レギュレータの近くに",
+            "stress": [
+              "near",
+              "regulator"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "should bring the noise",
+            "ja": "ノイズを収めるはずです",
+            "stress": [
+              "bring",
+              "noise"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "well within spec.",
+            "ja": "仕様の範囲内に十分に",
+            "stress": [
+              "well",
+              "within",
+              "spec"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "decoupling capacitor",
+          "regulator",
+          "noise",
+          "within spec"
+        ],
+        "note": "well within spec（仕様内に余裕をもって収まる）は、電気・機械・品質いずれのレビューでも頻出するプロらしい言い回しです。"
+      }
+    ]
+  },
+  {
+    "id": "unit-07",
+    "title": "EMI予備試験のピーク要因とシールド対策",
+    "titleEn": "EMI Pre-Compliance & Shielding Fix",
+    "category": "Electrical",
+    "level": "B2",
+    "voice": "en-US-EmmaNeural",
+    "summary": "EMC/EMI予備測定で見つかった放射ノイズのピークに対し、本試験前にガスケットとGND対策を社内で検証する提案。",
+    "scenario": "認証試験前の定例会議で、EMC担当エンジニアが予備スキャン結果と本試験予約前の対策手順を共有している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "We wrapped up our pre-compliance electromagnetic scan late yesterday afternoon.",
+        "ja": "昨日の夕方遅くに、EMCの予備スキャンを完了しました。"
+      },
+      {
+        "id": "s2",
+        "en": "Conducted emissions looked clean across the entire frequency band with plenty of margin.",
+        "ja": "伝導エミッションは全周波数帯域で余裕をもってクリアしていました。"
+      },
+      {
+        "id": "s3",
+        "en": "On the radiated side, however, we ran into one narrow failure that needs attention.",
+        "ja": "しかし放射エミッション側で、対応が必要な狭帯域の不合格箇所が1点見つかりました。"
+      },
+      {
+        "id": "s4",
+        "en": "Our latest EMI scan showed a sharp emission peak right around the clock harmonics.",
+        "ja": "最新のEMIスキャンで、クロック高調波のちょうど付近に鋭い放射ピークが出ました。",
+        "isKey": true,
+        "keyIndex": 0
+      },
+      {
+        "id": "s5",
+        "en": "Using a near-field probe, we narrowed the leak down to a small gap along the connector seam.",
+        "ja": "近傍界プローブを使ったところ、コネクタ継ぎ目の小さな隙間からの漏れに絞り込めました。"
+      },
+      {
+        "id": "s6",
+        "en": "Adding conductive gasket tape and tightening the chassis ground dropped the spike significantly.",
+        "ja": "導電性ガスケットテープを追加して筐体グランドを強化したところ、スパイクが大きく下がりました。"
+      },
+      {
+        "id": "s7",
+        "en": "Before booking the formal lab test, let's verify the gasket and grounding fix in-house.",
+        "ja": "公式の試験ラボを予約する前に、ガスケットとグランド対策を社内で検証しましょう。",
+        "isKey": true,
+        "keyIndex": 1
+      },
+      {
+        "id": "s8",
+        "en": "That way, we avoid paying for a second chamber session next month.",
+        "ja": "そうすれば、来月2回目の電波暗室費用を払わずに済みます。"
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "Our latest EMI scan",
+            "ja": "最新のEMIスキャンが",
+            "stress": [
+              "latest",
+              "EMI",
+              "scan"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "showed a sharp emission peak",
+            "ja": "鋭い放射ピークを示しました",
+            "stress": [
+              "sharp",
+              "emission",
+              "peak"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "right around the clock harmonics.",
+            "ja": "ちょうどクロック高調波の付近で",
+            "stress": [
+              "right",
+              "clock",
+              "harmonics"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "EMI scan",
+          "emission peak",
+          "clock harmonics"
+        ],
+        "note": "showed a sharp peak right around ~（〜のちょうど付近に鋭いピークが出た）は、周波数解析や試験結果報告で非常にクリアに伝わる表現です。"
+      },
+      {
+        "sentenceId": "s7",
+        "chunks": [
+          {
+            "en": "Before booking the formal lab test,",
+            "ja": "公式のラボ試験を予約する前に",
+            "stress": [
+              "booking",
+              "formal",
+              "lab",
+              "test"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "let's verify the gasket",
+            "ja": "ガスケットを検証しましょう",
+            "stress": [
+              "verify",
+              "gasket"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "and grounding fix in-house.",
+            "ja": "そしてグランド対策を社内で",
+            "stress": [
+              "grounding",
+              "fix",
+              "in-house"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "formal lab test",
+          "verify",
+          "grounding fix",
+          "in-house"
+        ],
+        "note": "in-house（社内で／内製で）は、外部試験場や外注先と対比して使う頻出語。コスト意識のある実務提案に役立ちます。"
+      }
+    ]
+  },
+  {
+    "id": "unit-08",
+    "title": "待機電力バジェット超過と低電力モード調整",
+    "titleEn": "Power Budget & Sleep Mode Trade-Off",
+    "category": "Electrical",
+    "level": "B1+",
+    "voice": "en-US-AndrewNeural",
+    "summary": "バッテリー駆動機器の待機消費電力が目標を超えている状況に対し、未使用センサー電源のゲーティング案を提示する場面。",
+    "scenario": "ハード・ファーム合同会議で、消費電力バジェット達成に向けた省電力制御の分担を相談している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Let's spend five minutes reviewing our updated power consumption measurements.",
+        "ja": "更新された消費電力の測定結果を5分ほど確認しましょう。"
+      },
+      {
+        "id": "s2",
+        "en": "In active operating mode, total power looks great and matches our spreadsheet model closely.",
+        "ja": "通常動作モードでの総消費電力は良好で、試算モデルともよく一致しています。"
+      },
+      {
+        "id": "s3",
+        "en": "Where we still have a gap is during overnight standby when the radio is asleep.",
+        "ja": "まだギャップが残っているのは、無線がスリープしている夜間の待機状態です。"
+      },
+      {
+        "id": "s4",
+        "en": "Right now, standby draw is running slightly above our target power budget.",
+        "ja": "現在、待機時の消費電流が目標の電力バジェットをわずかに上回っています。",
+        "isKey": true,
+        "keyIndex": 0
+      },
+      {
+        "id": "s5",
+        "en": "Two auxiliary sensors stay powered continuously even when we only sample them once per hour.",
+        "ja": "1時間に1回しかサンプリングしないのに、補助センサー2つに常時通電されたままになっています。"
+      },
+      {
+        "id": "s6",
+        "en": "If we gate the unused sensor rails, we can cut idle power by nearly thirty percent.",
+        "ja": "未使用のセンサー電源レールを遮断すれば、待機電力を約30%削減できます。",
+        "isKey": true,
+        "keyIndex": 1
+      },
+      {
+        "id": "s7",
+        "en": "That change requires one small load switch on the board and a ten-millisecond warm-up in firmware.",
+        "ja": "この変更には基板上の小型ロードスイッチ1個と、ファームウェア側での10ミリ秒のウォームアップが必要です。"
+      },
+      {
+        "id": "s8",
+        "en": "Let's align with the firmware team today so we can test the wake-up sequence next week.",
+        "ja": "来週ウェイクアップ手順を検証できるよう、今日中にファームチームとすり合わせましょう。"
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "Right now,",
+            "ja": "現在のところ",
+            "stress": [
+              "Right",
+              "now"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "standby draw is running",
+            "ja": "待機消費電流が推移しています",
+            "stress": [
+              "standby",
+              "draw",
+              "running"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "slightly above our target power budget.",
+            "ja": "目標の電力バジェットをわずかに上回って",
+            "stress": [
+              "slightly",
+              "above",
+              "target",
+              "power",
+              "budget"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "standby draw",
+          "running",
+          "above",
+          "power budget"
+        ],
+        "note": "draw（消費電流・引き込み電力）と run above budget（予算・上限を上回って推移する）は、電気系エンジニアの日常会話そのものです。"
+      },
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "If we gate",
+            "ja": "もし遮断（ゲーティング）すれば",
+            "stress": [
+              "gate"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "the unused sensor rails,",
+            "ja": "未使用のセンサー電源レールを",
+            "stress": [
+              "unused",
+              "sensor",
+              "rails"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "we can cut idle power",
+            "ja": "待機電力を削減できます",
+            "stress": [
+              "cut",
+              "idle",
+              "power"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "by nearly thirty percent.",
+            "ja": "およそ30%も",
+            "stress": [
+              "nearly",
+              "thirty",
+              "percent"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "gate",
+          "sensor rails",
+          "cut idle power",
+          "thirty percent"
+        ],
+        "note": "gate は動詞で「電源やクロックをスイッチでオンオフ制御（遮断）する」という意味。cut ~ by 30%（〜を30%削減する）は成果を数値で示す鉄板構文です。"
+      }
+    ]
+  },
+  {
+    "id": "unit-09",
+    "title": "公差累積と筐体クリアランスの設計修正",
+    "titleEn": "Tolerance Stack-Up & Housing Clearance",
+    "category": "Mechanical",
+    "level": "B2",
+    "voice": "en-US-AvaNeural",
+    "summary": "最悪条件の公差累積でコネクタと筐体壁の干渉リスクが見つかり、取付穴位置を0.5mm調整する設計変更を報告する場面。",
+    "scenario": "メカ・エレキ合同の設計レビューで、機械設計エンジニアが3D CADの公差解析結果と修正案を説明している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Before we release the enclosure drawings for machining, I want to flag one clearance issue.",
+        "ja": "筐体図面を加工へ出図する前に、クリアランスに関する課題を1点共有します。"
+      },
+      {
+        "id": "s2",
+        "en": "In nominal CAD geometry, the board slides into the aluminum housing without any interference.",
+        "ja": "ノミナル（中央値）のCAD形状では、基板はアルミ筐体に干渉なく収まります。"
+      },
+      {
+        "id": "s3",
+        "en": "However, we ran a full tolerance analysis across the PCB outline, standoffs, and machined wall.",
+        "ja": "しかし基板外形、スペーサー、加工壁にわたる完全な公差解析を実施しました。"
+      },
+      {
+        "id": "s4",
+        "en": "At the worst-case tolerance stack-up, the connector sits too close to the outer wall.",
+        "ja": "最悪条件の公差累積では、コネクタが外壁に近づきすぎてしまいます。",
+        "isKey": true,
+        "keyIndex": 0
+      },
+      {
+        "id": "s5",
+        "en": "That could cause mechanical stress on the solder joints during assembly or thermal cycling.",
+        "ja": "これでは組立時や熱サイクル時に、はんだ接合部へ機械的ストレスがかかる恐れがあります。"
+      },
+      {
+        "id": "s6",
+        "en": "Shifting the mounting holes by half a millimeter gives us safe assembly clearance.",
+        "ja": "取付穴を0.5ミリずらすことで、安全な組立クリアランスが確保できます。",
+        "isKey": true,
+        "keyIndex": 1
+      },
+      {
+        "id": "s7",
+        "en": "It does not affect any external interfaces or the outer footprint of the unit.",
+        "ja": "外部インターフェースやユニットの外形寸法には一切影響しません。"
+      },
+      {
+        "id": "s8",
+        "en": "Once electrical signs off on the hole shift, I will push the revised STEP model tonight.",
+        "ja": "電気側から穴位置変更の承認が出次第、今夜中に改訂版STEPモデルを共有します。"
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "At the worst-case",
+            "ja": "最悪条件での",
+            "stress": [
+              "worst-case"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "tolerance stack-up,",
+            "ja": "公差累積において",
+            "stress": [
+              "tolerance",
+              "stack-up"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "the connector sits too close",
+            "ja": "コネクタが近づきすぎています",
+            "stress": [
+              "connector",
+              "too",
+              "close"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "to the outer wall.",
+            "ja": "外壁に対して",
+            "stress": [
+              "outer",
+              "wall"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "worst-case",
+          "tolerance stack-up",
+          "connector",
+          "outer wall"
+        ],
+        "note": "tolerance stack-up（公差累積）と sit too close to ~（〜に近すぎる位置に来る）は、機械設計・実装レビューで必須の語彙です。"
+      },
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "Shifting the mounting holes",
+            "ja": "取付穴をずらすことは",
+            "stress": [
+              "Shifting",
+              "mounting",
+              "holes"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "by half a millimeter",
+            "ja": "0.5ミリメートルだけ",
+            "stress": [
+              "half",
+              "millimeter"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "gives us safe assembly clearance.",
+            "ja": "安全な組立クリアランスをもたらします",
+            "stress": [
+              "safe",
+              "assembly",
+              "clearance"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "Shifting",
+          "mounting holes",
+          "half a millimeter",
+          "clearance"
+        ],
+        "note": "動名詞主語 Shifting ~ gives us ...（〜をずらすことで…が得られる）は、設計変更のメリットを一文で簡潔に伝えるスマートな型です。"
+      }
+    ]
+  },
+  {
+    "id": "unit-10",
+    "title": "熱解析ホットスポットと放熱シート見直し",
+    "titleEn": "Thermal Simulation & Heat Sink Redesign",
+    "category": "Mechanical",
+    "level": "B2",
+    "voice": "en-US-GuyNeural",
+    "summary": "連続稼働時の熱解析で局所的な温度上昇が判明し、高熱伝導パッドへの変更で放熱を均一化する提案を行う場面。",
+    "scenario": "熱設計レビューで、機械・熱解析エンジニアがシミュレーション結果と放熱改善案をチームに提示している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "I just finished running the steady-state thermal simulation at forty-five degrees ambient.",
+        "ja": "周囲温度45度での定常熱シミュレーションをちょうど終えました。"
+      },
+      {
+        "id": "s2",
+        "en": "Overall, the aluminum chassis dissipates heat well, and most components stay comfortably cool.",
+        "ja": "全体としてアルミ筐体はよく放熱しており、大半の部品は余裕のある温度に収まっています。"
+      },
+      {
+        "id": "s3",
+        "en": "The main exception is the processor package sitting near the center of the board.",
+        "ja": "主な例外は、基板中央付近に配置されたプロセッサパッケージです。"
+      },
+      {
+        "id": "s4",
+        "en": "Under continuous operation, the hotspot climbs closer to the thermal limit than we'd like.",
+        "ja": "連続稼働下では、ホットスポットが望ましい水準以上に熱上限へ近づいてしまいます。",
+        "isKey": true,
+        "keyIndex": 0
+      },
+      {
+        "id": "s5",
+        "en": "Right now, our gap pad has relatively low conductivity and creates a small bottleneck.",
+        "ja": "現在使っているギャップパッドは熱伝導率が比較的低く、小さなボトルネックになっています。"
+      },
+      {
+        "id": "s6",
+        "en": "Switching to a higher-conductivity thermal pad will spread the heat more evenly.",
+        "ja": "より高熱伝導のサーマルパッドへ切り替えることで、熱をより均一に拡散できます。",
+        "isKey": true,
+        "keyIndex": 1
+      },
+      {
+        "id": "s7",
+        "en": "Our revised simulation shows a six-degree drop at the junction without changing the enclosure shape.",
+        "ja": "再解析では、筐体形状を変えずにジャンクション温度が6度下がる結果となりました。"
+      },
+      {
+        "id": "s8",
+        "en": "Let's order sample sheets this week and validate the numbers with thermal imaging.",
+        "ja": "今週サンプルシートを手配し、サーモグラフィで実測値を検証しましょう。"
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "Under continuous operation,",
+            "ja": "連続稼働下では",
+            "stress": [
+              "continuous",
+              "operation"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "the hotspot climbs closer",
+            "ja": "ホットスポットがより近づいてしまいます",
+            "stress": [
+              "hotspot",
+              "climbs",
+              "closer"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "to the thermal limit",
+            "ja": "熱上限に対して",
+            "stress": [
+              "thermal",
+              "limit"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "than we'd like.",
+            "ja": "私たちが望む以上に",
+            "stress": [
+              "like"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "continuous operation",
+          "hotspot",
+          "thermal limit",
+          "than we'd like"
+        ],
+        "note": "closer to ~ than we'd like（望ましい水準より〜に近い）は、危険を断定しすぎずに懸念を上品に伝えるネイティブ定番表現です。"
+      },
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "Switching to a higher-conductivity",
+            "ja": "より高熱伝導のものへ切り替えることは",
+            "stress": [
+              "Switching",
+              "higher-conductivity"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "thermal pad",
+            "ja": "サーマルパッドへ",
+            "stress": [
+              "thermal",
+              "pad"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "will spread the heat",
+            "ja": "熱を拡散させるでしょう",
+            "stress": [
+              "spread",
+              "heat"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "more evenly.",
+            "ja": "より均一に",
+            "stress": [
+              "more",
+              "evenly"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "higher-conductivity",
+          "thermal pad",
+          "spread the heat",
+          "evenly"
+        ],
+        "note": "spread ~ more evenly（〜をより均一に分散させる）は、熱設計だけでなく負荷分散や作業配分など幅広く応用できます。"
+      }
+    ]
+  },
+  {
+    "id": "unit-11",
+    "title": "振動試験前の治具剛性と締結トルク確認",
+    "titleEn": "Vibration Test Fixture & Fastener Torque",
+    "category": "Mechanical",
+    "level": "B1+",
+    "voice": "en-US-JennyNeural",
+    "summary": "ランダム振動試験の直前に、全締結ボルトのトルク確認と治具剛性の妥当性を試験チームと確認する場面。",
+    "scenario": "振動試験室でのセットアップ開始前、機械・試験エンジニアがチェックリストを最終確認している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Thanks everyone for getting the shaker table configured ahead of schedule.",
+        "ja": "予定より早く振動試験機をセットアップしていただきありがとうございます。"
+      },
+      {
+        "id": "s2",
+        "en": "Today we will run sine sweeps followed by random vibration along the X and Y axes.",
+        "ja": "本日はX軸およびY軸に沿って、サインスイープに続いてランダム振動試験を実施します。"
+      },
+      {
+        "id": "s3",
+        "en": "All four accelerometers are mounted, and the data acquisition channels look clean.",
+        "ja": "加速度センサー4個はすべて取り付け済みで、データ収録チャンネルも正常です。"
+      },
+      {
+        "id": "s4",
+        "en": "Before we start the random vibration run, let's double-check every fastener torque value.",
+        "ja": "ランダム振動試験を始める前に、すべての締結ボルトのトルク値を再確認しましょう。",
+        "isKey": true,
+        "keyIndex": 0
+      },
+      {
+        "id": "s5",
+        "en": "Last quarter, a single loose bracket skewed our resonance reading and cost us half a day.",
+        "ja": "前四半期には、ブラケットの緩み1箇所で共振測定が狂い、半日をロスしました。"
+      },
+      {
+        "id": "s6",
+        "en": "We also want the test fixture to match the actual flight mounting stiffness.",
+        "ja": "また、試験治具が実機の取付剛性と一致していることも確認したいです。",
+        "isKey": true,
+        "keyIndex": 1
+      },
+      {
+        "id": "s7",
+        "en": "Let's apply torque-stripe paint to each bolt head once the values are logged.",
+        "ja": "トルク値を記録したら、各ボルト頭にマーキングペイント（トルクストライプ）を入れましょう。"
+      },
+      {
+        "id": "s8",
+        "en": "If the low-level signature sweep looks nominal, we'll proceed straight to full qualification level.",
+        "ja": "低レベルのシグネチャスイープが正常であれば、そのまま認定レベル試験へ進みます。"
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "Before we start",
+            "ja": "始める前に",
+            "stress": [
+              "start"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "the random vibration run,",
+            "ja": "ランダム振動試験を",
+            "stress": [
+              "random",
+              "vibration",
+              "run"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "let's double-check",
+            "ja": "念入りに再確認しましょう",
+            "stress": [
+              "double-check"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "every fastener torque value.",
+            "ja": "すべての締結ボルトのトルク値を",
+            "stress": [
+              "every",
+              "fastener",
+              "torque",
+              "value"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "vibration run",
+          "double-check",
+          "fastener",
+          "torque value"
+        ],
+        "note": "run は名詞で「（試験の）1回の実施・ラン」。Before we start ~, let's double-check ... は試験現場で安全確認を促す万能フレーズです。"
+      },
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "We also want the test fixture",
+            "ja": "試験治具にも〜してほしいのです",
+            "stress": [
+              "also",
+              "test",
+              "fixture"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "to match",
+            "ja": "一致させることを",
+            "stress": [
+              "match"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "the actual flight mounting stiffness.",
+            "ja": "実機（フライト品）の取付剛性に",
+            "stress": [
+              "actual",
+              "flight",
+              "mounting",
+              "stiffness"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "test fixture",
+          "match",
+          "mounting stiffness"
+        ],
+        "note": "want A to match B（AをBと一致させたい）は、試験条件と実運用条件の整合性を語る際にそのまま使える便利な構造です。"
+      }
+    ]
+  },
+  {
+    "id": "unit-12",
+    "title": "プルリクエストの建設的なコードレビュー",
+    "titleEn": "Constructive Pull Request Review",
+    "category": "Software",
+    "level": "B1+",
+    "voice": "en-US-AriaNeural",
+    "summary": "同僚のPRに対して良い点を評価しつつ、タイムアウト握りつぶしリスクとテスト容易性の改善を丁寧に提案する場面。",
+    "scenario": "設計・コードレビューの短い同期コールで、シニアエンジニアがPRの修正ポイントを柔らかく伝えている。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Thanks for putting this pull request together so quickly.",
+        "ja": "このプルリクエストを素早くまとめてくれてありがとうございます。"
+      },
+      {
+        "id": "s2",
+        "en": "Splitting the parser into smaller modules already makes the data flow much easier to follow.",
+        "ja": "パーサーを小さなモジュールに分割したことで、データフローがすでにとても追いやすくなっています。"
+      },
+      {
+        "id": "s3",
+        "en": "I left a few minor style comments, plus one reliability concern in the client module.",
+        "ja": "細かいスタイル指摘をいくつか残しましたが、クライアントモジュールに信頼性面の懸念が1点あります。"
+      },
+      {
+        "id": "s4",
+        "en": "The core logic looks clean, though this retry loop could hide silent timeouts.",
+        "ja": "コアロジックはきれいですが、このリトライループはサイレントなタイムアウトを隠してしまう可能性があります。",
+        "isKey": true,
+        "keyIndex": 0
+      },
+      {
+        "id": "s5",
+        "en": "If the downstream service stalls repeatedly, our metrics won't show why requests are dropping.",
+        "ja": "下流サービスが繰り返し停滞した場合、リクエストが落ちている理由がメトリクスに現れません。"
+      },
+      {
+        "id": "s6",
+        "en": "Could we extract the error handling into a helper so it's easier to unit-test?",
+        "ja": "ユニットテストしやすくするために、エラー処理をヘルパー関数に切り出せますか？",
+        "isKey": true,
+        "keyIndex": 1
+      },
+      {
+        "id": "s7",
+        "en": "Then we can simulate a timeout directly and verify that the warning log fires.",
+        "ja": "そうすればタイムアウトを直接シミュレートして、警告ログが出ることを検証できます。"
+      },
+      {
+        "id": "s8",
+        "en": "Once that piece is in place, I'm completely happy to approve and merge.",
+        "ja": "そこが入れば、喜んで承認してマージします。"
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "The core logic looks clean,",
+            "ja": "コアロジックはきれいですが",
+            "stress": [
+              "core",
+              "logic",
+              "clean"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "though this retry loop",
+            "ja": "このリトライループは",
+            "stress": [
+              "retry",
+              "loop"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "could hide silent timeouts.",
+            "ja": "サイレントなタイムアウトを隠してしまう恐れがあります",
+            "stress": [
+              "hide",
+              "silent",
+              "timeouts"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "core logic",
+          "retry loop",
+          "hide",
+          "silent timeouts"
+        ],
+        "note": "良い点を先に褒めてから though ... could ... で懸念を伝えるクッション話法は、英語圏のコードレビュー文化で最も好まれます。"
+      },
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "Could we extract",
+            "ja": "切り出すことはできますか",
+            "stress": [
+              "extract"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "the error handling into a helper",
+            "ja": "エラー処理をヘルパー関数へ",
+            "stress": [
+              "error",
+              "handling",
+              "helper"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "so it's easier to unit-test?",
+            "ja": "ユニットテストしやすくするために",
+            "stress": [
+              "easier",
+              "unit-test"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "extract",
+          "error handling",
+          "helper",
+          "unit-test"
+        ],
+        "note": "Could you より Could we（一緒に良くしよう）を使うことで、命令口調を避けて心理的安全性の高いレビューができます。"
+      }
+    ]
+  },
+  {
+    "id": "unit-13",
+    "title": "組込みファームウェアのメモリリーク調査",
+    "titleEn": "Embedded Firmware Memory Leak Triage",
+    "category": "Software",
+    "level": "B2",
+    "voice": "en-US-AndrewNeural",
+    "summary": "24時間耐久試験で見つかったヒープ増加（メモリリーク）の状況を報告し、原因特定と夜間再試験の段取りを共有する場面。",
+    "scenario": "朝会で組込みエンジニアがソークテスト（長時間連続試験）の異常とデバッグ計画を報告している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "I have an update from the long-duration soak test we started on Wednesday.",
+        "ja": "水曜日に開始した長時間ソークテストの結果をご報告します。"
+      },
+      {
+        "id": "s2",
+        "en": "For the first six hours, packet throughput and CPU load stayed completely flat.",
+        "ja": "最初の6時間は、パケットスループットもCPU負荷も完全に安定していました。"
+      },
+      {
+        "id": "s3",
+        "en": "When we pulled the telemetry logs this morning, though, we spotted a slow upward drift.",
+        "ja": "しかし今朝テレメトリログを取得したところ、緩やかな上昇傾向が見つかりました。"
+      },
+      {
+        "id": "s4",
+        "en": "After twenty-four hours of soak testing, heap usage keeps creeping up without recovering.",
+        "ja": "24時間のソークテストの後、ヒープ使用量が回復せずじわじわ増え続けています。",
+        "isKey": true,
+        "keyIndex": 0
+      },
+      {
+        "id": "s5",
+        "en": "We suspect a buffer descriptor isn't being freed when a DMA transfer gets aborted.",
+        "ja": "DMA転送が中断された際、バッファディスクリプタが解放されていないのではないかと疑っています。"
+      },
+      {
+        "id": "s6",
+        "en": "Right now, I'm running an instrumented build with allocation counters enabled on the bench.",
+        "ja": "現在、ベンチ上でアロケーションカウンタを有効にした計測ビルドを走らせています。"
+      },
+      {
+        "id": "s7",
+        "en": "Once we narrow down the allocation path, I'll push a patch and rerun overnight.",
+        "ja": "確保パスを絞り込め次第、パッチをプッシュして今夜一晩かけて再試験します。",
+        "isKey": true,
+        "keyIndex": 1
+      },
+      {
+        "id": "s8",
+        "en": "I'll post the before-and-after memory curves before tomorrow's standup.",
+        "ja": "明日のスタンドアップ前に、修正前後のメモリ推移グラフを投稿します。"
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "After twenty-four hours of soak testing,",
+            "ja": "24時間のソークテストの後",
+            "stress": [
+              "twenty-four",
+              "soak",
+              "testing"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "heap usage keeps creeping up",
+            "ja": "ヒープ使用量がじわじわ増え続けています",
+            "stress": [
+              "heap",
+              "usage",
+              "creeping",
+              "up"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "without recovering.",
+            "ja": "回復することなく",
+            "stress": [
+              "without",
+              "recovering"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "soak testing",
+          "heap usage",
+          "creeping up",
+          "recovering"
+        ],
+        "note": "creep up（じわじわと少しずつ上昇する）は、メモリリークや温度ドリフトなど緩やかな異常上昇を描写するネイティブ頻出句動詞です。"
+      },
+      {
+        "sentenceId": "s7",
+        "chunks": [
+          {
+            "en": "Once we narrow down",
+            "ja": "一度絞り込めさえすれば",
+            "stress": [
+              "narrow",
+              "down"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "the allocation path,",
+            "ja": "そのメモリ確保パスを",
+            "stress": [
+              "allocation",
+              "path"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "I'll push a patch",
+            "ja": "パッチをプッシュして",
+            "stress": [
+              "push",
+              "patch"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "and rerun overnight.",
+            "ja": "一晩かけて再試験します",
+            "stress": [
+              "rerun",
+              "overnight"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "narrow down",
+          "allocation path",
+          "push a patch",
+          "overnight"
+        ],
+        "note": "narrow down（原因を絞り込む）＋ rerun overnight（一晩かけて再実行する）は、組込み・バックエンド問わずデバッグ報告の定番です。"
+      }
+    ]
+  },
+  {
+    "id": "unit-14",
+    "title": "不安定テスト（Flaky Test）対策とCI高速化",
+    "titleEn": "Fixing Flaky Tests & Slow CI Builds",
+    "category": "Software",
+    "level": "B1+",
+    "voice": "en-US-EmmaNeural",
+    "summary": "CIパイプラインの遅延と不安定テストによる開発効率低下を指摘し、まず隔離してビルド時間を半減する提案を行う場面。",
+    "scenario": "エンジニアリングの振り返り（レトロスペクティブ）で、開発生産性改善のアクションを提案している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "One topic that came up repeatedly in our retrospective is developer velocity.",
+        "ja": "振り返りで何度も挙がったテーマの一つが、開発スピード（ベロシティ）です。"
+      },
+      {
+        "id": "s2",
+        "en": "Over the past month, average pull request merge times have crept up to nearly forty minutes.",
+        "ja": "この1か月で、プルリクエストの平均マージ待ち時間は40分近くまで延びています。"
+      },
+      {
+        "id": "s3",
+        "en": "Most engineers end up clicking rerun two or three times before a green build goes through.",
+        "ja": "大半のエンジニアが、テストが通るまで2〜3回リランボタンを押す羽目になっています。"
+      },
+      {
+        "id": "s4",
+        "en": "Flaky end-to-end tests are slowing down merges and eroding trust in our CI pipeline.",
+        "ja": "不安定なE2Eテストがマージを遅らせ、CIパイプラインへの信頼を損ねています。",
+        "isKey": true,
+        "keyIndex": 0
+      },
+      {
+        "id": "s5",
+        "en": "When builds fail randomly, people start ignoring real regressions too.",
+        "ja": "ビルドがランダムに失敗すると、本当のデグレ（リグレッション）まで見過ごされ始めます。"
+      },
+      {
+        "id": "s6",
+        "en": "Quarantining the unstable suites first will cut build times in half this week.",
+        "ja": "まずは不安定なテストスイートを隔離することで、今週中にビルド時間を半減できます。",
+        "isKey": true,
+        "keyIndex": 1
+      },
+      {
+        "id": "s7",
+        "en": "We can still run those suites nightly while each team fixes the timing bugs properly.",
+        "ja": "各チームがタイミングバグをきちんと直す間も、それらのテストは夜間バッチで回せます。"
+      },
+      {
+        "id": "s8",
+        "en": "If everyone agrees, I'll tag the top five flaky specs right after this meeting.",
+        "ja": "皆さんの合意が取れれば、この会議の直後にワースト5の不安定テストにタグ付けします。"
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "Flaky end-to-end tests",
+            "ja": "不安定なE2Eテストが",
+            "stress": [
+              "Flaky",
+              "end-to-end",
+              "tests"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "are slowing down merges",
+            "ja": "マージを遅らせており",
+            "stress": [
+              "slowing",
+              "down",
+              "merges"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "and eroding trust",
+            "ja": "そして信頼をじわじわ損ねています",
+            "stress": [
+              "eroding",
+              "trust"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "in our CI pipeline.",
+            "ja": "私たちのCIパイプラインに対する",
+            "stress": [
+              "CI",
+              "pipeline"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "Flaky",
+          "slowing down",
+          "eroding trust",
+          "CI pipeline"
+        ],
+        "note": "flaky test（たまに理由なく落ちる不安定なテスト）と erode trust（信頼を徐々に蝕む）は、ソフト開発組織の課題提起で説得力を生む表現です。"
+      },
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "Quarantining the unstable suites first",
+            "ja": "まず不安定なスイートを隔離することが",
+            "stress": [
+              "Quarantining",
+              "unstable",
+              "suites"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "will cut build times in half",
+            "ja": "ビルド時間を半分に短縮します",
+            "stress": [
+              "cut",
+              "build",
+              "times",
+              "half"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "this week.",
+            "ja": "今週中に",
+            "stress": [
+              "this",
+              "week"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "Quarantining",
+          "unstable suites",
+          "cut in half",
+          "this week"
+        ],
+        "note": "quarantine（隔離する）はテストだけでなく品質不良ロットの封じ込めにも使えます。cut ~ in half（〜を半減させる）は口に出しやすい強フレーズです。"
+      }
+    ]
+  },
+  {
+    "id": "unit-15",
+    "title": "長納期部品のリスクとセカンドソース認定",
+    "titleEn": "Long-Lead Component & Second-Source Plan",
+    "category": "Procurement",
+    "level": "B2",
+    "voice": "en-US-BrianNeural",
+    "summary": "リードタイムが16週超に伸びた半導体部品について、単一ベンダー依存を避けピン互換代替品を認定する提案。",
+    "scenario": "購買・設計合同のBOMレビューで、調達担当が長納期リスクとセカンドソース（代替品）確保を相談している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "We just refreshed the lead-time report for our Q4 production bill of materials.",
+        "ja": "Q4量産向けBOMのリードタイムレポートを最新化しました。"
+      },
+      {
+        "id": "s2",
+        "en": "Passive parts and standard connectors are readily available through our usual distributors.",
+        "ja": "受動部品や標準コネクタは、いつもの代理店から問題なく入手可能です。"
+      },
+      {
+        "id": "s3",
+        "en": "The main bottleneck is the automotive-grade power controller on the main board.",
+        "ja": "最大のボトルネックは、メイン基板上の車載グレード電源コントローラです。"
+      },
+      {
+        "id": "s4",
+        "en": "With lead times stretching past sixteen weeks, waiting on a single vendor is too risky.",
+        "ja": "リードタイムが16週を超えている状況で、単一ベンダーに頼り切るのはリスクが高すぎます。",
+        "isKey": true,
+        "keyIndex": 0
+      },
+      {
+        "id": "s5",
+        "en": "One factory allocation cut could easily slip our pilot build by two full months.",
+        "ja": "工場の割当が一度削られただけで、パイロット試作が丸2か月遅れかねません。"
+      },
+      {
+        "id": "s6",
+        "en": "Can we qualify a pin-compatible alternate while locking in partial stock today?",
+        "ja": "本日中に一部在庫を押さえつつ、ピン互換の代替品を認定できますか？",
+        "isKey": true,
+        "keyIndex": 1
+      },
+      {
+        "id": "s7",
+        "en": "I already checked distributor inventory and found enough reels to cover our initial thirty boards.",
+        "ja": "すでに代理店在庫を確認し、初回30枚分を賄えるリール数は見つけてあります。"
+      },
+      {
+        "id": "s8",
+        "en": "If engineering approves the alternate datasheet by Friday, procurement can place both orders together.",
+        "ja": "金曜までに設計側で代替品データシートを承認いただければ、購買側で両方の発注をまとめて進めます。"
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "With lead times stretching",
+            "ja": "リードタイムが延びている中",
+            "stress": [
+              "lead",
+              "times",
+              "stretching"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "past sixteen weeks,",
+            "ja": "16週を超えて",
+            "stress": [
+              "past",
+              "sixteen",
+              "weeks"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "waiting on a single vendor",
+            "ja": "単一ベンダーを待ち続けるのは",
+            "stress": [
+              "waiting",
+              "single",
+              "vendor"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "is too risky.",
+            "ja": "リスクが高すぎます",
+            "stress": [
+              "too",
+              "risky"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "lead times",
+          "sixteen weeks",
+          "single vendor",
+          "too risky"
+        ],
+        "note": "With + 名詞 + ~ing（〜が…している状況では）は、背景条件を冒頭でスパッと提示できるビジネス英語の強力構文です。"
+      },
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "Can we qualify",
+            "ja": "認定（評価採用）できますか",
+            "stress": [
+              "qualify"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "a pin-compatible alternate",
+            "ja": "ピン互換の代替品を",
+            "stress": [
+              "pin-compatible",
+              "alternate"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "while locking in partial stock today?",
+            "ja": "今日中に一部在庫を押さえながら",
+            "stress": [
+              "locking",
+              "partial",
+              "stock",
+              "today"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "qualify",
+          "pin-compatible",
+          "alternate",
+          "partial stock"
+        ],
+        "note": "qualify an alternate（代替品を技術認定する）と lock in stock（在庫を押さえる・確保する）は、ハードウェア購買と設計の連携で超頻出です。"
+      }
+    ]
+  },
+  {
+    "id": "unit-16",
+    "title": "サプライヤーとの単価・ボリュームディスカウント交渉",
+    "titleEn": "Supplier Quote & Volume Pricing Negotiation",
+    "category": "Procurement",
+    "level": "B2",
+    "voice": "en-US-AvaNeural",
+    "summary": "サプライヤーの品質実績を評価しつつ、年間フォーキャスト提示を条件にBOM目標単価へ近づける交渉を行う場面。",
+    "scenario": "海外サプライヤーとの見積レビュー会議で、購買マネージャーが単価引き下げの条件交渉を行っている。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Thank you for turning around the revised quote for our machined housings so quickly.",
+        "ja": "切削筐体の改訂見積もりを迅速にご提出いただきありがとうございます。"
+      },
+      {
+        "id": "s2",
+        "en": "Our mechanical team reviewed the tolerances and was very impressed with your sample finish.",
+        "ja": "弊社の機械設計チームも公差を確認し、貴社サンプルの仕上がりを高く評価しています。"
+      },
+      {
+        "id": "s3",
+        "en": "That said, we need to look closely at the commercial side before finalizing our vendor selection.",
+        "ja": "その上で、ベンダー選定を確定する前に価格条件面を精査する必要があります。"
+      },
+      {
+        "id": "s4",
+        "en": "We value your quality track record, yet this unit price exceeds our target BOM cost.",
+        "ja": "貴社の品質実績は高く評価していますが、この単価は弊社の目標BOMコストを上回っています。",
+        "isKey": true,
+        "keyIndex": 0
+      },
+      {
+        "id": "s5",
+        "en": "At the current quote, our enclosure alone would take up nearly forty percent of total hardware cost.",
+        "ja": "現行の見積もりだと、筐体だけでハードウェア総コストの約4割を占めてしまいます。"
+      },
+      {
+        "id": "s6",
+        "en": "If we commit to a twelve-month forecast, what volume discount could you offer?",
+        "ja": "12か月分のフォーキャストをお約束した場合、どの程度のボリュームディスカウントをご提示いただけますか？",
+        "isKey": true,
+        "keyIndex": 1
+      },
+      {
+        "id": "s7",
+        "en": "We are also open to standardizing the surface anodizing color if that lowers setup charges.",
+        "ja": "段取りコストを下げられるのであれば、アルマイト処理の色を標準化することも検討可能です。"
+      },
+      {
+        "id": "s8",
+        "en": "Let's review a tiered pricing table early next week so we can move toward a master agreement.",
+        "ja": "基本契約へ進めるよう、来週初めに数量帯別の価格表を確認しましょう。"
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "We value your quality track record,",
+            "ja": "貴社の品質実績は高く評価していますが",
+            "stress": [
+              "value",
+              "quality",
+              "track",
+              "record"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "yet this unit price",
+            "ja": "しかしこの単価は",
+            "stress": [
+              "yet",
+              "unit",
+              "price"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "exceeds our target BOM cost.",
+            "ja": "弊社の目標BOMコストを超えています",
+            "stress": [
+              "exceeds",
+              "target",
+              "BOM",
+              "cost"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "track record",
+          "unit price",
+          "exceeds",
+          "target BOM cost"
+        ],
+        "note": "track record（これまでの実績）を認めた上で yet ... exceeds ... と続けることで、敵対的にならずプロフェッショナルに価格交渉できます。"
+      },
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "If we commit to",
+            "ja": "もしお約束（コミット）すれば",
+            "stress": [
+              "commit"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "a twelve-month forecast,",
+            "ja": "12か月間の需要予測に",
+            "stress": [
+              "twelve-month",
+              "forecast"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "what volume discount",
+            "ja": "どのくらいのボリュームディスカウントを",
+            "stress": [
+              "volume",
+              "discount"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "could you offer?",
+            "ja": "ご提示いただけますか",
+            "stress": [
+              "offer"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "commit to",
+          "twelve-month forecast",
+          "volume discount",
+          "offer"
+        ],
+        "note": "単なる値下げ要求ではなく、If we commit to ~（こちらのメリット提供）とセットで聞くのが欧米流のウィンウィン交渉の基本です。"
+      }
+    ]
+  },
+  {
+    "id": "unit-17",
+    "title": "納期遅延リスクに対する分納・航空便依頼",
+    "titleEn": "Expediting Shipment & Split Delivery Request",
+    "category": "Procurement",
+    "level": "B1+",
+    "voice": "en-US-GuyNeural",
+    "summary": "ハーネス部品の納期遅延が統合ライン全体を止めるリスクを伝え、先行10セットの航空便分納を依頼する場面。",
+    "scenario": "海外ワイヤーハーネスメーカーとの定例コールで、購買担当が特急分納（Split Delivery）を交渉している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Thanks for jumping on this call to review purchase order forty-eight twelve.",
+        "ja": "発注書4812の確認のため、この通話にご参加いただきありがとうございます。"
+      },
+      {
+        "id": "s2",
+        "en": "We noticed in your shipping update that the ocean freight departure moved back by ten days.",
+        "ja": "出荷連絡で、海上便の出航が10日後ろ倒しになったことを確認しました。"
+      },
+      {
+        "id": "s3",
+        "en": "We completely understand port congestion is outside your direct control.",
+        "ja": "港湾の混雑が貴社の直接の管理外であることは十分理解しています。"
+      },
+      {
+        "id": "s4",
+        "en": "Even a one-week slip on these harnesses will hold up our entire integration line.",
+        "ja": "このハーネスが1週間遅れただけでも、弊社の統合ライン全体が止まってしまいます。",
+        "isKey": true,
+        "keyIndex": 0
+      },
+      {
+        "id": "s5",
+        "en": "Our test technicians are already booked, and downstream customer demos depend on this build.",
+        "ja": "試験技師もすでに確保済みで、後工程の顧客デモもこのビルドに依存しています。"
+      },
+      {
+        "id": "s6",
+        "en": "Would you be able to air-ship the first ten units ahead of the main batch?",
+        "ja": "メインロットに先駆けて、最初の10セットだけ航空便で送っていただくことは可能ですか？",
+        "isKey": true,
+        "keyIndex": 1
+      },
+      {
+        "id": "s7",
+        "en": "We're happy to cover the express courier charge on our account to keep things moving.",
+        "ja": "スケジュールを維持するため、急行便の送料は弊社アカウントで負担します。"
+      },
+      {
+        "id": "s8",
+        "en": "Please let us know by tomorrow morning if partial shipment is doable.",
+        "ja": "分納が可能かどうか、明日の午前中までにご連絡いただけますでしょうか。"
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "Even a one-week slip",
+            "ja": "たとえ1週間の遅延であっても",
+            "stress": [
+              "Even",
+              "one-week",
+              "slip"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "on these harnesses",
+            "ja": "これらのハーネスの",
+            "stress": [
+              "harnesses"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "will hold up",
+            "ja": "滞らせて（止めて）しまいます",
+            "stress": [
+              "hold",
+              "up"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "our entire integration line.",
+            "ja": "弊社の統合ライン全体を",
+            "stress": [
+              "entire",
+              "integration",
+              "line"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "one-week slip",
+          "harnesses",
+          "hold up",
+          "integration line"
+        ],
+        "note": "slip（スケジュール遅延）と hold up（進行を止める・遅らせる）は、調達・生産管理・プロジェクト推進の現場で毎日使われる表現です。"
+      },
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "Would you be able to air-ship",
+            "ja": "航空便で発送していただけますか",
+            "stress": [
+              "able",
+              "air-ship"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "the first ten units",
+            "ja": "最初の10セットを",
+            "stress": [
+              "first",
+              "ten",
+              "units"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "ahead of the main batch?",
+            "ja": "メインロットに先駆けて",
+            "stress": [
+              "ahead",
+              "main",
+              "batch"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "air-ship",
+          "first ten units",
+          "ahead of",
+          "main batch"
+        ],
+        "note": "ahead of the main batch（本ロットより先に）＋ air-ship（航空便で送る）は、海外サプライヤーへの緊急対応依頼で即戦力になります。"
+      }
+    ]
+  },
+  {
+    "id": "unit-18",
+    "title": "詳細設計審査（CDR）のマージンとリスク報告",
+    "titleEn": "CDR Design Margin & Risk Review",
+    "category": "Aerospace",
+    "level": "B2",
+    "voice": "en-US-AndrewNeural",
+    "summary": "宇宙機・衛星のCDR（詳細設計審査）で、質量・電力・回線設計のマージン確保と残存スケジュールリスクを簡潔に総括する場面。",
+    "scenario": "顧客および審査委員会向けのCDR冒頭で、システムエンジニアリングリードが全体サマリーをプレゼンしている。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Welcome everyone to our Critical Design Review for the next-generation spacecraft bus.",
+        "ja": "次世代衛星バスの詳細設計審査（CDR）へようこそ。"
+      },
+      {
+        "id": "s2",
+        "en": "Since the preliminary review, we have closed ninety-four percent of our open action items.",
+        "ja": "基本設計審査（PDR）以降、未決のアクション項目の94%をクローズしました。"
+      },
+      {
+        "id": "s3",
+        "en": "Structural, thermal, and avionics models have all been updated with latest vendor test data.",
+        "ja": "構造・熱・アビオニクスの各モデルはすべて最新のベンダー試験データで更新済みです。"
+      },
+      {
+        "id": "s4",
+        "en": "Across mass, power, and link budget, every subsystem maintains positive design margin.",
+        "ja": "質量・電力・回線設計のすべてにおいて、各サブシステムはプラスの設計マージンを維持しています。",
+        "isKey": true,
+        "keyIndex": 0
+      },
+      {
+        "id": "s5",
+        "en": "Interface control documents are frozen, and flight harness drawings are ready for release.",
+        "ja": "インターフェース管理文書（ICD）は凍結され、フライト用ハーネス図面も出図準備が整っています。"
+      },
+      {
+        "id": "s6",
+        "en": "Our top remaining risk is schedule compression during environmental qualification testing.",
+        "ja": "残る最大のリスクは、環境認定試験期間におけるスケジュール圧迫です。",
+        "isKey": true,
+        "keyIndex": 1
+      },
+      {
+        "id": "s7",
+        "en": "To mitigate that, we pre-booked two test chambers and prepared parallel ground support equipment.",
+        "ja": "これを緩和するため、2つの試験チャンバーを先行予約し、並列稼働できる地上支援装置（GSE）を準備しました。"
+      },
+      {
+        "id": "s8",
+        "en": "We're confident the design is mature enough to authorize flight hardware manufacturing.",
+        "ja": "フライトハードウェアの製造着手（TRR/製造承認）に十分な設計成熟度に達していると確信しています。"
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "Across mass, power, and link budget,",
+            "ja": "質量・電力・回線設計にわたって",
+            "stress": [
+              "mass",
+              "power",
+              "link",
+              "budget"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "every subsystem maintains",
+            "ja": "すべてのサブシステムが維持しています",
+            "stress": [
+              "every",
+              "subsystem",
+              "maintains"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "positive design margin.",
+            "ja": "プラスの設計マージンを",
+            "stress": [
+              "positive",
+              "design",
+              "margin"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "link budget",
+          "subsystem",
+          "maintains",
+          "positive design margin"
+        ],
+        "note": "maintain positive margin（プラスの設計余裕を維持する）は、宇宙・航空分野のPDR/CDRで審査官が最も確認したいキラーフレーズです。"
+      },
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "Our top remaining risk",
+            "ja": "残っている最大のリスクは",
+            "stress": [
+              "top",
+              "remaining",
+              "risk"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "is schedule compression",
+            "ja": "スケジュールの圧迫です",
+            "stress": [
+              "schedule",
+              "compression"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "during environmental qualification testing.",
+            "ja": "環境認定試験の期間中における",
+            "stress": [
+              "environmental",
+              "qualification",
+              "testing"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "remaining risk",
+          "schedule compression",
+          "qualification testing"
+        ],
+        "note": "schedule compression（後工程のしわ寄せ・スケジュール圧迫）は、航空宇宙だけでなくあらゆるハードウェア開発の審査会で使える的確な用語です。"
+      }
+    ]
+  },
+  {
+    "id": "unit-19",
+    "title": "熱真空試験（TVAC）前の準備確認と中止基準",
+    "titleEn": "TVAC Readiness & Telemetry Check",
+    "category": "Aerospace",
+    "level": "B2",
+    "voice": "en-US-EmmaNeural",
+    "summary": "熱真空チャンバーを密閉する前に全熱電対・テレメトリ確認を行い、低温ソーク時の異常中止基準を徹底共有する場面。",
+    "scenario": "AIT（組立・統合・試験）チームが熱真空試験のポンプダウン直前に試験準備レビュー（TRR）を行っている。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "We are two hours away from starting pump-down for our four-cycle thermal vacuum test.",
+        "ja": "4サイクルの熱真空試験に向けた真空引き開始まで、あと2時間となりました。"
+      },
+      {
+        "id": "s2",
+        "en": "The flight unit is mounted on the thermal platen, and multilayer insulation is secured.",
+        "ja": "フライト品は熱プラテンに搭載され、多層断熱材（MLI）の固定も完了しています。"
+      },
+      {
+        "id": "s3",
+        "en": "Once the chamber door closes, any wiring issue means losing at least two full days.",
+        "ja": "一度チャンバーの扉を閉めると、配線トラブルが1つあるだけで最低丸2日は失います。"
+      },
+      {
+        "id": "s4",
+        "en": "Before sealing the thermal vacuum chamber, let's verify every thermocouple and telemetry channel.",
+        "ja": "熱真空チャンバーを密閉する前に、すべての熱電対とテレメトリチャンネルを検証しましょう。",
+        "isKey": true,
+        "keyIndex": 0
+      },
+      {
+        "id": "s5",
+        "en": "Please confirm that each temperature reading responds cleanly to a brief warm touch test.",
+        "ja": "各温度センサーが軽く手で温めたテストに正しく反応することも確認してください。"
+      },
+      {
+        "id": "s6",
+        "en": "If any sensor drops out during cold soak, we have clear abort criteria defined.",
+        "ja": "低温ソーク中にいずれかのセンサーが途絶した場合も、明確な中止基準を定めてあります。",
+        "isKey": true,
+        "keyIndex": 1
+      },
+      {
+        "id": "s7",
+        "en": "Shift leads will monitor thermal trends around the clock and log transitions every thirty minutes.",
+        "ja": "シフトリーダーは24時間体制で温度推移を監視し、30分ごとに遷移を記録します。"
+      },
+      {
+        "id": "s8",
+        "en": "Let's complete the final walkdown now and aim to start vacuum pumping at two sharp.",
+        "ja": "それでは最終目視確認を行い、2時ちょうどに真空引きを開始しましょう。"
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "Before sealing the thermal vacuum chamber,",
+            "ja": "熱真空チャンバーを密閉する前に",
+            "stress": [
+              "sealing",
+              "thermal",
+              "vacuum",
+              "chamber"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "let's verify every thermocouple",
+            "ja": "すべての熱電対を検証しましょう",
+            "stress": [
+              "verify",
+              "every",
+              "thermocouple"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "and telemetry channel.",
+            "ja": "そしてテレメトリチャンネルも",
+            "stress": [
+              "telemetry",
+              "channel"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "sealing",
+          "vacuum chamber",
+          "thermocouple",
+          "telemetry channel"
+        ],
+        "note": "seal the chamber（チャンバーを密閉する）と verify every ~ channel は、環境試験・AIT現場でそのまま指示出しに使える実践フレーズです。"
+      },
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "If any sensor drops out",
+            "ja": "もしセンサーが途絶（欠損）しても",
+            "stress": [
+              "sensor",
+              "drops",
+              "out"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "during cold soak,",
+            "ja": "低温ソーク中に",
+            "stress": [
+              "cold",
+              "soak"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "we have clear abort criteria defined.",
+            "ja": "明確な試験中止基準が定義されています",
+            "stress": [
+              "clear",
+              "abort",
+              "criteria",
+              "defined"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "drops out",
+          "cold soak",
+          "abort criteria",
+          "defined"
+        ],
+        "note": "drop out（信号・センサーが途絶える）と abort criteria（中止基準）は、ミッションクリティカルな試験運用で安心感を与える重要表現です。"
+      }
+    ]
+  },
+  {
+    "id": "unit-20",
+    "title": "軌道上運用リハーサルとセーフモード復旧",
+    "titleEn": "Orbit Ops Rehearsal & Safe Mode Recovery",
+    "category": "Aerospace",
+    "level": "B2",
+    "voice": "en-US-BrianNeural",
+    "summary": "衛星運用リハーサルでのセーフモード対応を評価し、限られた可視パス時間を有効活用するチェックリスト改善を共有する場面。",
+    "scenario": "ミッション運用リハーサル後のデブリーフィングで、フライトディレクターが振り返りと改善点をまとめている。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Great work everyone on completing our fourth mission operations rehearsal.",
+        "ja": "第4回ミッション運用リハーサルを完了いただき、皆さんお疲れさまでした。"
+      },
+      {
+        "id": "s2",
+        "en": "Today's simulation injected an unexpected attitude anomaly right before a ten-minute ground pass.",
+        "ja": "本日のシミュレーションでは、10分間の地上パスの直前に想定外の姿勢異常を投入しました。"
+      },
+      {
+        "id": "s3",
+        "en": "Communication across flight dynamics, power, and ground control stayed calm and disciplined.",
+        "ja": "軌道力学・電源・地上管制の各担当間の連携は、落ち着いて規律あるものでした。"
+      },
+      {
+        "id": "s4",
+        "en": "During today's pass rehearsal, the ground team handled the simulated safe-mode entry smoothly.",
+        "ja": "本日のパスリハーサルでは、地上チームが模擬セーフモード遷移をスムーズに処理しました。",
+        "isKey": true,
+        "keyIndex": 0
+      },
+      {
+        "id": "s5",
+        "en": "However, we spent nearly four minutes confirming command parameters before uplinking the recovery sequence.",
+        "ja": "ただ、復旧シーケンスをアップリンクする前に、コマンドパラメータ確認だけで約4分を費やしました。"
+      },
+      {
+        "id": "s6",
+        "en": "Next, we need to tighten the command verification checklist to save precious contact time.",
+        "ja": "次は、貴重な交信時間を節約するために、コマンド検証チェックリストを引き締める必要があります。",
+        "isKey": true,
+        "keyIndex": 1
+      },
+      {
+        "id": "s7",
+        "en": "Pre-validating standard recovery macros will let us respond inside a single pass.",
+        "ja": "標準復旧マクロを事前検証しておけば、1回のパス内で対応を完結できるようになります。"
+      },
+      {
+        "id": "s8",
+        "en": "Let's update the procedure book by Thursday and test the faster flow next Tuesday.",
+        "ja": "木曜までに運用手順書を更新し、来週火曜に高速化したフローをテストしましょう。"
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "During today's pass rehearsal,",
+            "ja": "本日のパスリハーサル中",
+            "stress": [
+              "today's",
+              "pass",
+              "rehearsal"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "the ground team handled",
+            "ja": "地上チームは対処しました",
+            "stress": [
+              "ground",
+              "team",
+              "handled"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "the simulated safe-mode entry smoothly.",
+            "ja": "模擬セーフモード遷移をスムーズに",
+            "stress": [
+              "simulated",
+              "safe-mode",
+              "entry",
+              "smoothly"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "pass rehearsal",
+          "handled",
+          "safe-mode entry",
+          "smoothly"
+        ],
+        "note": "handle ~ smoothly（〜をスムーズにさばく）は、訓練や障害対応の振り返りでチームの仕事を端的に称賛できる好表現です。"
+      },
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "Next, we need to tighten",
+            "ja": "次に引き締める（無駄を削る）必要があります",
+            "stress": [
+              "Next",
+              "tighten"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "the command verification checklist",
+            "ja": "コマンド検証チェックリストを",
+            "stress": [
+              "command",
+              "verification",
+              "checklist"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "to save precious contact time.",
+            "ja": "貴重な交信時間を節約するために",
+            "stress": [
+              "save",
+              "precious",
+              "contact",
+              "time"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "tighten",
+          "verification checklist",
+          "save",
+          "contact time"
+        ],
+        "note": "tighten a checklist / process（手順を洗練・引き締める）は、安全性を保ちつつ効率を上げる改善提案にぴったりの動詞です。"
+      }
+    ]
+  },
+  {
+    "id": "unit-21",
+    "title": "不適合報告（NCR）の封じ込めとMRB判断",
+    "titleEn": "NCR Containment & MRB Disposition",
+    "category": "Quality",
+    "level": "B2",
+    "voice": "en-US-AvaNeural",
+    "summary": "受入検査で見つかった寸法不適合に対し、まずは疑義ロットを隔離し、客観データをもとにMRBで処置判断する方針を共有する場面。",
+    "scenario": "品質保証（QA）と製造・設計が集まるMRB（不適合品審査会）で、品質エンジニアが初動対応を主導している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "We opened a non-conformance report this morning after receiving inspection flagged a bracket batch.",
+        "ja": "今朝、受入検査でブラケットの1ロットに指摘が出たため、不適合報告書（NCR）を発行しました。"
+      },
+      {
+        "id": "s2",
+        "en": "Three of the ten sampled brackets measured slightly outside the flatness tolerance.",
+        "ja": "抜き取り検査した10個のうち3個が、平面度公差をわずかに外れていました。"
+      },
+      {
+        "id": "s3",
+        "en": "The supplier suspects a worn fixture clamp on their second CNC shift.",
+        "ja": "サプライヤー側は、第2シフトのCNC加工機における治具クランプの摩耗を疑っています。"
+      },
+      {
+        "id": "s4",
+        "en": "Our immediate priority is quarantining the suspect lot so nothing reaches final assembly.",
+        "ja": "最優先事項は、最終組立へ1点も流れないよう疑義ロットを隔離（封じ込め）することです。",
+        "isKey": true,
+        "keyIndex": 0
+      },
+      {
+        "id": "s5",
+        "en": "Warehouse staff have already tagged all fifty units and moved them to the red-tag cage.",
+        "ja": "倉庫担当がすでに全50個に識別タグを付け、不適合品隔離エリアへ移動済みです。"
+      },
+      {
+        "id": "s6",
+        "en": "Before the MRB decides on rework or scrap, we need verified inspection data.",
+        "ja": "MRBで手直しか廃棄かを判断する前に、検証済みの全数検査データが必要です。",
+        "isKey": true,
+        "keyIndex": 1
+      },
+      {
+        "id": "s7",
+        "en": "Metrology will finish a hundred-percent CMM scan of the batch by three o'clock today.",
+        "ja": "計測チームが本日15時までに、当該ロットの100%三次元測定（CMM）を完了します。"
+      },
+      {
+        "id": "s8",
+        "en": "We'll reconvene right afterward to issue formal disposition and request corrective action.",
+        "ja": "完了直後に再招集し、正式な処置（ディスポジション）の決定と是正処置要求を出します。"
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "Our immediate priority",
+            "ja": "直近の最優先事項は",
+            "stress": [
+              "immediate",
+              "priority"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "is quarantining the suspect lot",
+            "ja": "疑義ロットを隔離することです",
+            "stress": [
+              "quarantining",
+              "suspect",
+              "lot"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "so nothing reaches final assembly.",
+            "ja": "最終組立に1つも届かないように",
+            "stress": [
+              "nothing",
+              "reaches",
+              "final",
+              "assembly"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "immediate priority",
+          "quarantining",
+          "suspect lot",
+          "final assembly"
+        ],
+        "note": "quarantine the suspect lot（疑わしいロットを隔離する）は、製造業・航空宇宙・ハードウェア品質管理の鉄則ワードです。"
+      },
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "Before the MRB decides",
+            "ja": "MRB（審査会）が判断する前に",
+            "stress": [
+              "MRB",
+              "decides"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "on rework or scrap,",
+            "ja": "手直し（リワーク）か廃棄かについて",
+            "stress": [
+              "rework",
+              "scrap"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "we need verified inspection data.",
+            "ja": "検証済みの検査データが必要です",
+            "stress": [
+              "verified",
+              "inspection",
+              "data"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "MRB",
+          "rework or scrap",
+          "verified",
+          "inspection data"
+        ],
+        "note": "rework or scrap（手直しか廃棄か）は品質処置の定番対比。感情論ではなく verified data に基づく判断を促す強力な1文です。"
+      }
+    ]
+  },
+  {
+    "id": "unit-22",
+    "title": "品質監査に向けたトレーサビリティと模擬監査",
+    "titleEn": "Audit Readiness & Lot Traceability",
+    "category": "Quality",
+    "level": "B1+",
+    "voice": "en-US-JennyNeural",
+    "summary": "外部品質監査に向けて、部品から検査成績書までのトレーサビリティ確認と事前の模擬監査実施を提案する場面。",
+    "scenario": "ISO/AS9100や顧客品質監査の2週間前、品質担当者が各部門リーダーに準備ポイントを共有している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Our external quality audit is now just two weeks away, so let's align on final prep.",
+        "ja": "外部品質監査までちょうど2週間となりましたので、最終準備の認識を合わせましょう。"
+      },
+      {
+        "id": "s2",
+        "en": "Overall, our calibration records and training logs are already up to date.",
+        "ja": "全体として、校正記録と教育訓練ログはすでに最新化されています。"
+      },
+      {
+        "id": "s3",
+        "en": "The area that usually draws the deepest questions is end-to-end hardware documentation.",
+        "ja": "通常もっとも踏み込んだ質問が来る領域は、ハードウェアの一貫した文書管理です。"
+      },
+      {
+        "id": "s4",
+        "en": "Auditors will look closely at how we trace each flight part back to its inspection certificate.",
+        "ja": "監査員は、各フライト部品をその検査成績書までどう追跡（トレース）できるかを詳しく確認します。",
+        "isKey": true,
+        "keyIndex": 0
+      },
+      {
+        "id": "s5",
+        "en": "Even a missing date or unsigned work order can turn into a minor finding on audit day.",
+        "ja": "日付漏れや未署名の作業指示書が1つあるだけでも、当日の軽微な指摘事項になり得ます。"
+      },
+      {
+        "id": "s6",
+        "en": "Let's run a quick mock audit on two assemblies to catch any missing sign-offs early.",
+        "ja": "署名漏れを早期に見つけるため、2つのアセンブリで簡単な模擬監査を実施しましょう。",
+        "isKey": true,
+        "keyIndex": 1
+      },
+      {
+        "id": "s7",
+        "en": "It should take less than an hour and will give everyone confidence during live interviews.",
+        "ja": "1時間もかかりませんし、本番のインタビューに向けた全員の自信にもつながります。"
+      },
+      {
+        "id": "s8",
+        "en": "Please send me two serial numbers by tomorrow afternoon so we can pull their travelers.",
+        "ja": "作業履歴書（トラベラー）を抜き出せるよう、明日の午後までにシリアル番号を2つ送ってください。"
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "Auditors will look closely",
+            "ja": "監査員は詳しく見るでしょう",
+            "stress": [
+              "Auditors",
+              "look",
+              "closely"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "at how we trace each flight part",
+            "ja": "私たちが各フライト部品をどう追跡するかを",
+            "stress": [
+              "trace",
+              "each",
+              "flight",
+              "part"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "back to its inspection certificate.",
+            "ja": "その検査成績書までさかのぼって",
+            "stress": [
+              "back",
+              "inspection",
+              "certificate"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "Auditors",
+          "trace",
+          "flight part",
+          "inspection certificate"
+        ],
+        "note": "trace A back to B（AをBまでさかのぼって追跡する）は、品質トレーサビリティでも障害原因調査でも大活躍する汎用表現です。"
+      },
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "Let's run a quick mock audit",
+            "ja": "簡単な模擬監査を実施しましょう",
+            "stress": [
+              "run",
+              "quick",
+              "mock",
+              "audit"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "on two assemblies",
+            "ja": "2つのアセンブリを対象に",
+            "stress": [
+              "two",
+              "assemblies"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "to catch any missing sign-offs early.",
+            "ja": "承認漏れを早めに拾い上げるために",
+            "stress": [
+              "catch",
+              "missing",
+              "sign-offs",
+              "early"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "mock audit",
+          "assemblies",
+          "catch",
+          "missing sign-offs"
+        ],
+        "note": "mock audit（模擬監査）と sign-off（承認・確認サイン）は、外資系やグローバル品質基準の現場で必ず出てくる実務語彙です。"
+      }
+    ]
+  },
+  {
+    "id": "unit-23",
+    "title": "1on1でのキャパシティ共有と優先順位の相談",
+    "titleEn": "1-on-1 Workload & Priority Alignment",
+    "category": "Daily Office",
+    "level": "B1",
+    "voice": "en-US-AriaNeural",
+    "summary": "マネージャーとの1on1で新規タスクを引き受けたい意欲を示しつつ、業務量と金曜までの優先順位を建設的にすり合わせる場面。",
+    "scenario": "週次の1on1ミーティングで、上司から追加の分析タスクを打診された際に現実的な優先度を確認している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Thanks for making time for our weekly one-on-one today.",
+        "ja": "本日の週次1on1に時間を取っていただきありがとうございます。"
+      },
+      {
+        "id": "s2",
+        "en": "First, the customer benchmark slides are nearly finished and on track for Thursday.",
+        "ja": "まず顧客向けベンチマーク資料はほぼ完成しており、木曜予定通りに進んでいます。"
+      },
+      {
+        "id": "s3",
+        "en": "I also saw your message about digging into the Q2 support ticket trends.",
+        "ja": "Q2のサポートチケット傾向を深掘りする件のメッセージも拝見しました。"
+      },
+      {
+        "id": "s4",
+        "en": "I'm happy to take on the new analysis, though my plate is pretty full this week.",
+        "ja": "その新しい分析はぜひ引き受けたいのですが、今週は手元の業務がかなり詰まっています。",
+        "isKey": true,
+        "keyIndex": 0
+      },
+      {
+        "id": "s5",
+        "en": "Between the benchmark report and two hiring interviews, I only have about six free hours left.",
+        "ja": "ベンチマーク報告と採用面接2件の間で、空き時間は残り6時間ほどしかありません。"
+      },
+      {
+        "id": "s6",
+        "en": "Which deliverable would you like me to prioritize if we can't finish both by Friday?",
+        "ja": "金曜までに両方終えられない場合、どちらの成果物を優先してほしいですか？",
+        "isKey": true,
+        "keyIndex": 1
+      },
+      {
+        "id": "s7",
+        "en": "If the ticket analysis is more urgent, I can hand off part of the slide formatting.",
+        "ja": "もしチケット分析の方が急ぎであれば、スライド整形の一部を他のメンバーへ引き継ぐこともできます。"
+      },
+      {
+        "id": "s8",
+        "en": "Either way, I want to make sure we hit the most important deadline cleanly.",
+        "ja": "いずれにせよ、最も重要な締切を確実にクリアしたいと考えています。"
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "I'm happy to take on",
+            "ja": "喜んで引き受けたいのですが",
+            "stress": [
+              "happy",
+              "take",
+              "on"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "the new analysis,",
+            "ja": "その新しい分析を",
+            "stress": [
+              "new",
+              "analysis"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "though my plate is pretty full",
+            "ja": "手元がいっぱいの状態です",
+            "stress": [
+              "plate",
+              "pretty",
+              "full"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "this week.",
+            "ja": "今週は",
+            "stress": [
+              "this",
+              "week"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "take on",
+          "new analysis",
+          "plate is pretty full",
+          "this week"
+        ],
+        "note": "my plate is full（仕事で手がいっぱい）は、I'm too busy よりも角が立たず自然な日常オフィス表現。前向きな I'm happy to take on ~ と組むと最高です。"
+      },
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "Which deliverable",
+            "ja": "どちらの成果物を",
+            "stress": [
+              "Which",
+              "deliverable"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "would you like me to prioritize",
+            "ja": "私に優先してほしいですか",
+            "stress": [
+              "like",
+              "prioritize"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "if we can't finish both by Friday?",
+            "ja": "金曜までに両方終えられない場合",
+            "stress": [
+              "can't",
+              "finish",
+              "both",
+              "Friday"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "deliverable",
+          "prioritize",
+          "finish both",
+          "by Friday"
+        ],
+        "note": "「無理です」と断る代わりに「どちらを優先しましょうか？」と上司に選択権を返すのは、グローバル職場で高く評価されるプロの仕事術です。"
+      }
+    ]
+  },
+  {
+    "id": "unit-24",
+    "title": "海外拠点メンバーの来社歓迎とオフィスの雑談",
+    "titleEn": "Welcoming a Visiting Colleague at the Office",
+    "category": "Daily Office",
+    "level": "B1",
+    "voice": "en-US-GuyNeural",
+    "summary": "いつもオンライン会議で話している海外同僚が東京オフィスへ出張してきた際、自然に歓迎し気遣いを伝える場面。",
+    "scenario": "オフィスエントランスやコーヒーコーナーで、ヨーロッパ拠点から出張に来たエンジニア同僚と初めて対面している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Hey Alex, welcome to the Tokyo office, and I hope you had a smooth flight over.",
+        "ja": "やあアレックス、東京オフィスへようこそ。フライトは快適だったといいのですが。"
+      },
+      {
+        "id": "s2",
+        "en": "I hope the jet lag isn't hitting you too hard this morning.",
+        "ja": "今朝は時差ボケがあまりきつくないといいですね。"
+      },
+      {
+        "id": "s3",
+        "en": "It's great to finally meet you in person after all those months of video calls.",
+        "ja": "何ヶ月もビデオ通話で話してきたあと、ようやく直接お会いできて本当に嬉しいです。",
+        "isKey": true,
+        "keyIndex": 0
+      },
+      {
+        "id": "s4",
+        "en": "We booked the corner conference room for our afternoon workshop, and coffee is right down the hall.",
+        "ja": "午後のワークショップ用に角の会議室を押さえてありますし、コーヒーは廊下のすぐ先です。"
+      },
+      {
+        "id": "s5",
+        "en": "A few of us from the hardware team are planning to grab ramen nearby for lunch.",
+        "ja": "ハードウェアチームの何人かで、お昼に近くでラーメンを食べに行こうと話しています。"
+      },
+      {
+        "id": "s6",
+        "en": "Feel free to join us if you're up for it, or take a breather if you need to catch up on email.",
+        "ja": "気が向いたらぜひ一緒にどうぞ。メール対応で一息つきたい場合も気兼ねなく言ってください。"
+      },
+      {
+        "id": "s7",
+        "en": "Let me know if you need any local tips or a quiet desk while you're here.",
+        "ja": "滞在中に周辺のおすすめ情報や静かなデスクが必要なら、いつでも声をかけてくださいね。",
+        "isKey": true,
+        "keyIndex": 1
+      },
+      {
+        "id": "s8",
+        "en": "I'm really looking forward to working side by side this week.",
+        "ja": "今週一緒に肩を並べて仕事できるのを本当に楽しみにしています。"
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s3",
+        "chunks": [
+          {
+            "en": "It's great to finally meet you in person",
+            "ja": "ようやく直接お会いできて嬉しいです",
+            "stress": [
+              "great",
+              "finally",
+              "meet",
+              "person"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "after all those months",
+            "ja": "あれだけ何ヶ月も経ったあとに",
+            "stress": [
+              "all",
+              "months"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "of video calls.",
+            "ja": "ビデオ通話だけのやり取りの",
+            "stress": [
+              "video",
+              "calls"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "finally",
+          "in person",
+          "months",
+          "video calls"
+        ],
+        "note": "meet in person（直接対面で会う）は、リモート主体の現代テック企業で海外メンバーと初対面したときの最強アイスブレイクです。"
+      },
+      {
+        "sentenceId": "s7",
+        "chunks": [
+          {
+            "en": "Let me know",
+            "ja": "知らせてくださいね",
+            "stress": [
+              "Let",
+              "know"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "if you need any local tips",
+            "ja": "もし地元のおすすめ情報が必要なら",
+            "stress": [
+              "need",
+              "local",
+              "tips"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "or a quiet desk",
+            "ja": "あるいは静かな作業デスクが",
+            "stress": [
+              "quiet",
+              "desk"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "while you're here.",
+            "ja": "こちらに滞在している間に",
+            "stress": [
+              "while",
+              "here"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "Let me know",
+          "local tips",
+          "quiet desk",
+          "while you're here"
+        ],
+        "note": "local tips（周辺のお店や交通のちょっとした情報）と a quiet desk（集中できる席）は、出張者が本当に助かる気遣いの定番フレーズです。"
+      }
+    ]
+  },
+  {
+    "id": "unit-25",
+    "title": "会議の脱線を戻すファシリテーションと持ち帰り提案",
+    "titleEn": "Keeping a Meeting on Track & Parking Items",
+    "category": "Daily Office",
+    "level": "B1+",
+    "voice": "en-US-AndrewNeural",
+    "summary": "議論が本題から逸れて時間が迫った際、相手の意見を尊重しつつ一旦パーキングロットへ置いて本題へ戻す進行表現。",
+    "scenario": "部門横断の意思決定ミーティングで、議論が細かい実装論へ脱線しかけたところをファシリテーターが立て直している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "I love the energy on this discussion, and we've surfaced some important edge cases.",
+        "ja": "この活発な議論は素晴らしいですし、重要なエッジケースもいくつか見えてきました。"
+      },
+      {
+        "id": "s2",
+        "en": "Looking at the clock, though, we only have eight minutes left in this slot.",
+        "ja": "ただ時計を見ると、この枠は残り8分しかありません。"
+      },
+      {
+        "id": "s3",
+        "en": "Our main goal today is finalizing the launch date so marketing and support can lock their plans.",
+        "ja": "本日の主目的は、マーケとサポートが計画を確定できるようローンチ日を最終決定することです。"
+      },
+      {
+        "id": "s4",
+        "en": "That's a great point, though we're running short on time for today's main decision.",
+        "ja": "とても良いご指摘ですが、本日の主要な意思決定に向けた時間が足りなくなってきています。",
+        "isKey": true,
+        "keyIndex": 0
+      },
+      {
+        "id": "s5",
+        "en": "Diving into the database schema details right now won't leave room to confirm the schedule.",
+        "ja": "今ここでデータベーススキーマの詳細に潜ってしまうと、スケジュールを確認する余地がなくなります。"
+      },
+      {
+        "id": "s6",
+        "en": "Let's park this topic for a focused follow-up and circle back with the right owners.",
+        "ja": "この話題は別枠の集中フォローアップ用に一旦置いておき、適切な担当者同士で改めて詰めましょう。",
+        "isKey": true,
+        "keyIndex": 1
+      },
+      {
+        "id": "s7",
+        "en": "I've added it to our parking lot notes along with everyone's key questions.",
+        "ja": "皆さんの主な疑問点とあわせて、議事録のパーキングロット欄に記録しておきました。"
+      },
+      {
+        "id": "s8",
+        "en": "Now, let's do a quick thumbs-up check on the October fifteenth launch target.",
+        "ja": "それでは、10月15日のローンチ目標について手短に合意確認（サムズアップ）をしましょう。"
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "That's a great point,",
+            "ja": "それは素晴らしいご指摘ですが",
+            "stress": [
+              "great",
+              "point"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "though we're running short on time",
+            "ja": "時間が足りなくなってきているため",
+            "stress": [
+              "running",
+              "short",
+              "time"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "for today's main decision.",
+            "ja": "本日の主要な意思決定に向けた",
+            "stress": [
+              "today's",
+              "main",
+              "decision"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "great point",
+          "running short on time",
+          "main decision"
+        ],
+        "note": "run short on time（時間が足りなくなる）は会議進行の鉄板表現。冒頭で That's a great point と認めることで、相手の面子を保ちつつ綺麗に軌道修正できます。"
+      },
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "Let's park this topic",
+            "ja": "この話題は一旦保留にしておきましょう",
+            "stress": [
+              "park",
+              "topic"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "for a focused follow-up",
+            "ja": "テーマを絞ったフォローアップ会議のために",
+            "stress": [
+              "focused",
+              "follow-up"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "and circle back",
+            "ja": "そして改めて立ち返りましょう",
+            "stress": [
+              "circle",
+              "back"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "with the right owners.",
+            "ja": "適切な担当者たちと一緒に",
+            "stress": [
+              "right",
+              "owners"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "park this topic",
+          "focused follow-up",
+          "circle back",
+          "right owners"
+        ],
+        "note": "park this topic（一旦棚上げ・保留する）と circle back（後ほど改めて戻る）は、英語会議をリードするマネージャー・リード職の必携フレーズです。"
       }
     ]
   }

@@ -14,11 +14,32 @@
     { idx: 4, short: "仕上げ", label: "STEP 4", title: "長文仕上げ（1分通しで重要2文を統合）" },
   ];
 
+  const CATEGORY_LABELS = {
+    ALL: "すべて",
+    Electrical: "電気 (Electrical)",
+    Mechanical: "機械 (Mechanical)",
+    Software: "ソフト (Software)",
+    Procurement: "購買 (Procurement)",
+    Aerospace: "エアロスペース (Aerospace)",
+    Quality: "品質 (Quality)",
+    "Daily Office": "日常オフィス (Office)",
+    "Sprint & Delivery": "スプリント・開発",
+    "Incident & SRE": "障害対応・SRE",
+    "Product & Scope": "プロダクト調整",
+    Architecture: "アーキテクチャ",
+    "Global Sync": "海外拠点連携",
+  };
+
+  function formatCategoryLabel(cat) {
+    return CATEGORY_LABELS[cat] || cat;
+  }
+
   let appState = Storage.load();
 
   const ui = {
     view: "home", // "home" | "training"
     selectedCategory: "ALL",
+    searchQuery: "",
     unitId: null,
     step: 0,
     activeSentenceId: null,
@@ -312,10 +333,28 @@
       if (rev.isDue) dueUnits.push({ unit: u, progress: p });
     });
 
-    const filtered =
-      ui.selectedCategory === "ALL"
-        ? allUnits
-        : allUnits.filter((u) => u.category === ui.selectedCategory);
+    const catCounts = { ALL: allUnits.length };
+    allUnits.forEach((u) => {
+      catCounts[u.category] = (catCounts[u.category] || 0) + 1;
+    });
+
+    const q = (ui.searchQuery || "").trim().toLowerCase();
+    const filtered = allUnits.filter((u) => {
+      const catOk = ui.selectedCategory === "ALL" || u.category === ui.selectedCategory;
+      if (!catOk) return false;
+      if (!q) return true;
+      const haystack = [
+        u.title,
+        u.titleEn,
+        u.category,
+        formatCategoryLabel(u.category),
+        u.summary,
+        ...(u.keySentences || []).map((k) => k.en + " " + (k.keywords || []).join(" ")),
+      ]
+        .join(" ")
+        .toLowerCase();
+      return haystack.includes(q);
+    });
 
     const reviewHtml = dueUnits.length
       ? `
@@ -385,36 +424,44 @@
           <button id="btn-hero-add" class="btn btn-secondary btn-sm">+ Geminiで新しい長文を追加</button>
         </div>
 
+        <div class="library-search-row">
+          <input id="library-search-input" type="search" class="text-input library-search-input" placeholder="キーワード検索（例：EMI、公差、購買、TVAC、NCR、1on1…）" value="${esc(ui.searchQuery)}" />
+          <span class="library-result-count">${filtered.length} / ${allUnits.length} 件表示</span>
+        </div>
+
         <div class="filter-bar">
           ${categories
             .map(
               (cat) => `
             <button class="filter-chip ${ui.selectedCategory === cat ? "active" : ""}" data-cat="${esc(cat)}">
-              ${cat === "ALL" ? "すべて" : esc(cat)}
+              ${esc(formatCategoryLabel(cat))} <span class="chip-count">${catCounts[cat] || 0}</span>
             </button>`
             )
             .join("")}
         </div>
 
         <div class="units-grid">
-          ${filtered
-            .map((unit) => {
-              const prog = Storage.getUnitProgress(appState, unit.id);
-              const rev = Storage.getReviewStatus(prog);
-              const revClass =
-                rev.status === "due"
-                  ? "pill-due"
-                  : rev.status === "scheduled"
-                  ? "pill-done"
-                  : "pill-level";
-              const firstKey = unit.keySentences && unit.keySentences[0] ? unit.keySentences[0].en : "";
-              const stepsCount = (prog.stepsDone || []).length;
+          ${
+            filtered.length === 0
+              ? `<div class="empty-search-state">条件に一致するユニットがありません。検索キーワードまたはカテゴリを変更してください。</div>`
+              : filtered
+                  .map((unit) => {
+                    const prog = Storage.getUnitProgress(appState, unit.id);
+                    const rev = Storage.getReviewStatus(prog);
+                    const revClass =
+                      rev.status === "due"
+                        ? "pill-due"
+                        : rev.status === "scheduled"
+                        ? "pill-done"
+                        : "pill-level";
+                    const firstKey = unit.keySentences && unit.keySentences[0] ? unit.keySentences[0].en : "";
+                    const stepsCount = (prog.stepsDone || []).length;
 
-              return `
+                    return `
                 <article class="unit-card">
                   <div>
                     <div class="unit-card-badges">
-                      <span class="pill pill-category">${esc(unit.category)}</span>
+                      <span class="pill pill-category">${esc(formatCategoryLabel(unit.category))}</span>
                       <span class="pill pill-level">${esc(unit.level)}</span>
                       ${unit.isCustom ? `<span class="pill pill-custom">Custom</span>` : ""}
                       <span class="pill ${revClass}">${esc(rev.label)}</span>
@@ -445,8 +492,9 @@
                     </div>
                   </div>
                 </article>`;
-            })
-            .join("")}
+                  })
+                  .join("")
+          }
         </div>
       </section>
     `;
@@ -481,6 +529,21 @@
     document.getElementById("btn-hero-add")?.addEventListener("click", openImporterModal);
     document.getElementById("btn-export-backup")?.addEventListener("click", handleExportBackup);
     document.getElementById("btn-import-backup")?.addEventListener("click", () => backupFileInput.click());
+
+    const searchInput = document.getElementById("library-search-input");
+    if (searchInput) {
+      searchInput.addEventListener("input", (e) => {
+        const val = e.target.value;
+        const pos = e.target.selectionStart;
+        ui.searchQuery = val;
+        render();
+        const nextInput = document.getElementById("library-search-input");
+        if (nextInput) {
+          nextInput.focus();
+          nextInput.setSelectionRange(pos, pos);
+        }
+      });
+    }
   }
 
   /* ========================================================================
