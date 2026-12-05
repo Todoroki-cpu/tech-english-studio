@@ -1,0 +1,146 @@
+"""
+Generate neural English audio (MP3) and exact sentence timestamps for EchoTech.
+
+Usage:
+    python scripts/generate_audio.py
+
+Outputs:
+    - audio/<unit-id>/full.mp3   (Full ~1-minute passage with natural continuous prosody)
+    - audio/<unit-id>/key1.mp3   (Standalone Key Sentence 1 for Steps 1-3)
+    - audio/<unit-id>/key2.mp3   (Standalone Key Sentence 2 for Steps 1-3)
+    - js/units-data.js           (Enriched curriculum data with exact start/end timestamps)
+"""
+
+import asyncio
+import json
+import socket
+from pathlib import Path
+import aiohttp
+import edge_tts
+
+ROOT = Path(__file__).resolve().parent.parent
+SEED_PATH = ROOT / "data" / "seed_units.json"
+AUDIO_DIR = ROOT / "audio"
+OUT_JS = ROOT / "js" / "units-data.js"
+
+
+async def synthesize_with_sentence_boundaries(text: str, voice: str, out_path: Path, rate: str = "-6%"):
+    """Synthesize MP3 using edge-tts over IPv4 and collect exact SentenceBoundary events."""
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    conn = aiohttp.TCPConnector(family=socket.AF_INET)
+    try:
+        communicate = edge_tts.Communicate(
+            text,
+            voice=voice,
+            rate=rate,
+            boundary="SentenceBoundary",
+            connector=conn,
+        )
+        boundaries = []
+        with open(out_path, "wb") as f:
+            async for chunk in communicate.stream():
+                if chunk["type"] == "audio":
+                    f.write(chunk["data"])
+                elif chunk["type"] == "SentenceBoundary":
+                    start_sec = chunk["offset"] / 10_000_000.0
+                    dur_sec = chunk["duration"] / 10_000_000.0
+                    boundaries.append({
+                        "text": chunk["text"],
+                        "start": round(start_sec, 2),
+                        "end": round(start_sec + dur_sec, 2),
+                    })
+        total_dur = round(boundaries[-1]["end"] + 0.35, 2) if boundaries else 0.0
+        return boundaries, total_dur
+    finally:
+        await conn.close()
+
+
+def align_sentences(passage: list, boundaries: list) -> list:
+    """Map SentenceBoundary timings to passage sentences (with safe fallback)."""
+    if len(boundaries) == len(passage):
+        return [(b["start"], b["end"]) for b in boundaries]
+
+    # Fallback: proportional alignment if punctuation splits differently
+    total_end = boundaries[-1]["end"] if boundaries else max(len(passage) * 5.0, 1.0)
+    total_chars = sum(len(s["en"]) for s in passage) or 1
+    aligned = []
+    cursor = 0.0
+    for s in passage:
+        dur = total_end * (len(s["en"]) / total_chars)
+        aligned.append((round(cursor, 2), round(cursor + dur, 2)))
+        cursor += dur
+    return aligned
+
+
+async def process_unit(unit: dict) -> dict:
+    uid = unit["id"]
+    voice = unit.get("voice", "en-US-AndrewNeural")
+    unit_dir = AUDIO_DIR / uid
+
+    full_text = " ".join(s["en"] for s in unit["passage"])
+    word_count = len(full_text.split())
+
+    print(f"[{uid}] Generating full passage ({word_count} words, voice={voice})...")
+    full_path = unit_dir / "full.mp3"
+    boundaries, total_dur = await synthesize_with_sentence_boundaries(
+        full_text, voice, full_path, rate="-6%"
+    )
+    aligned = align_sentences(unit["passage"], boundaries)
+
+    enriched_passage = []
+    for sent, (st, en) in zip(unit["passage"], aligned):
+        item = dict(sent)
+        item["start"] = st
+        item["end"] = en
+        enriched_passage.append(item)
+
+    enriched_keys = []
+    for idx, ks in enumerate(unit["keySentences"]):
+        target_sent = next(s for s in enriched_passage if s["id"] == ks["sentenceId"])
+        key_filename = f"key{idx + 1}.mp3"
+        key_path = unit_dir / key_filename
+        print(f"  [{uid}] Generating {key_filename}: {target_sent['en']}")
+        _, key_dur = await synthesize_with_sentence_boundaries(
+            target_sent["en"], voice, key_path, rate="-6%"
+        )
+        k_item = dict(ks)
+        k_item["en"] = target_sent["en"]
+        k_item["ja"] = target_sent["ja"]
+        k_item["audioUrl"] = f"audio/{uid}/{key_filename}"
+        k_item["durationSec"] = key_dur
+        enriched_keys.append(k_item)
+
+    result = dict(unit)
+    result["wordCount"] = word_count
+    result["durationSec"] = round(total_dur)
+    result["audioUrl"] = f"audio/{uid}/full.mp3"
+    result["passage"] = enriched_passage
+    result["keySentences"] = enriched_keys
+    match_note = "EXACT" if len(boundaries) == len(unit["passage"]) else f"FALLBACK ({len(boundaries)} vs {len(unit['passage'])})"
+    print(f"  -> Done! Duration: {total_dur:.1f}s | Sentence alignment: {match_note}")
+    return result
+
+
+async def main():
+    with open(SEED_PATH, "r", encoding="utf-8") as f:
+        seed_units = json.load(f)
+
+    enriched = []
+    for u in seed_units:
+        enriched.append(await process_unit(u))
+
+    OUT_JS.parent.mkdir(parents=True, exist_ok=True)
+    js_content = (
+        "// Auto-generated by scripts/generate_audio.py\n"
+        "window.SEED_UNITS = "
+        + json.dumps(enriched, ensure_ascii=False, indent=2)
+        + ";\n"
+    )
+    with open(OUT_JS, "w", encoding="utf-8") as f:
+        f.write(js_content)
+
+    print(f"\nWrote {len(enriched)} units to {OUT_JS}")
+
+
+if __name__ == "__main__":
+    asyncio.run(main())

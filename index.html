@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EchoTech — テック現場の1分長文 × 重要2文 音読スタジオ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand-group">
+          <button id="btn-home" class="brand-btn" title="教材一覧へ戻る">
+            <span class="brand-mark" aria-hidden="true">E</span>
+            <span class="brand-text">
+              <span class="brand-name">EchoTech</span>
+              <span class="brand-sub">1分長文 × 重要2文 音読スタジオ</span>
+            </span>
+          </button>
+        </div>
+
+        <div class="topbar-actions">
+          <button id="btn-timer" class="timer-pill" title="学習タイマー（クリックで開始/一時停止）">
+            <span class="timer-dot" id="timer-dot"></span>
+            <span id="timer-display">00:00</span>
+          </button>
+          <button id="btn-open-importer" class="btn btn-outline btn-sm">
+            + 教材を追加
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content Root -->
+    <main id="main-view" class="main-container"></main>
+
+    <!-- Sticky Audio Dock (Visible in Training View) -->
+    <div id="audio-dock" class="audio-dock hidden" aria-label="音声プレイヤー">
+      <div class="audio-dock-inner">
+        <div class="dock-left">
+          <button id="dock-play-btn" class="dock-play-btn" aria-label="再生/一時停止">
+            <span id="dock-play-icon">▶</span>
+          </button>
+          <button id="dock-rewind-btn" class="dock-icon-btn" title="3秒戻る">-3s</button>
+          <div class="dock-meta">
+            <div id="dock-track-label" class="dock-track-label">Full Passage</div>
+            <div class="dock-progress-row">
+              <span id="dock-current-time" class="dock-time">0:00</span>
+              <input id="dock-seek" type="range" min="0" max="100" value="0" step="0.1" class="dock-seek" aria-label="再生位置" />
+              <span id="dock-duration" class="dock-time">0:00</span>
+            </div>
+          </div>
+        </div>
+        <div class="dock-right">
+          <button id="dock-speed-btn" class="dock-chip-btn" title="再生速度切替">1.0x</button>
+          <button id="dock-loop-btn" class="dock-chip-btn" title="ループ再生">ループ OFF</button>
+          <button id="dock-rep-btn" class="dock-rep-btn" title="音読回数を記録">音読 +1</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Add Custom Unit (Gemini Hybrid Importer) -->
+  <div id="importer-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="importer-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow">HYBRID WORKFLOW</span>
+          <h2 id="importer-title" class="modal-title">新しい1分長文ユニットを追加</h2>
+        </div>
+        <button id="btn-close-importer" class="icon-close-btn" aria-label="閉じる">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <section class="importer-step">
+          <div class="importer-step-head">
+            <span class="step-badge">STEP A</span>
+            <h3>Gemini用プロンプトをコピーして教材JSONを生成</h3>
+          </div>
+          <p class="muted-text">
+            練習したいテック現場のシチュエーション（例：障害報告、技術選定の説得、採用面接など）を入力し、プロンプトをGeminiに貼り付けてください。
+          </p>
+          <div class="topic-input-row">
+            <input id="importer-topic" type="text" class="text-input" placeholder="例：クラウド移行のコスト最適化を経営層に提案する場面" />
+            <select id="importer-level" class="select-input" aria-label="英語レベル">
+              <option value="B1">CEFR B1（中級）</option>
+              <option value="B1+" selected>CEFR B1+（実務標準）</option>
+              <option value="B2">CEFR B2（中上級）</option>
+              <option value="C1">CEFR C1（上級）</option>
+            </select>
+          </div>
+          <div class="prompt-actions">
+            <button id="btn-copy-prompt" class="btn btn-secondary">
+              Gemini用プロンプトをコピー
+            </button>
+            <button id="btn-toggle-prompt-preview" class="btn btn-ghost btn-sm">
+              プロンプト全文を見る
+            </button>
+          </div>
+          <pre id="prompt-preview" class="prompt-preview hidden"></pre>
+        </section>
+
+        <section class="importer-step">
+          <div class="importer-step-head">
+            <span class="step-badge">STEP B</span>
+            <h3>Geminiが出力したJSONを貼り付けて登録</h3>
+          </div>
+          <p class="muted-text">
+            コードブロック（<code>```json</code>）を含んだまま貼り付けても自動で読み取ります。追加した教材はブラウザの英語音声（TTS）ですぐに再生・練習できます。
+          </p>
+          <textarea id="importer-json-input" class="json-textarea" rows="8" placeholder='{"title": "...", "passage": [...], "keySentences": [...]}'></textarea>
+          <div id="importer-error" class="error-banner hidden"></div>
+        </section>
+      </div>
+
+      <div class="modal-footer">
+        <button id="btn-cancel-importer" class="btn btn-ghost">キャンセル</button>
+        <button id="btn-save-custom-unit" class="btn btn-primary">ユニットを登録して練習する</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <!-- Hidden file input for Backup JSON restore -->
+  <input id="backup-file-input" type="file" accept="application/json" class="hidden" />
+
+  <script src="js/units-data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/audio-engine.js"></script>
+  <script src="js/importer.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
