@@ -4390,5 +4390,1134 @@ window.SEED_UNITS = [
     "wordCount": 115,
     "durationSec": 39,
     "audioUrl": "audio/unit-25/full.mp3"
+  },
+  {
+    "id": "unit-26",
+    "title": "納期への懸念を率直に伝える",
+    "titleEn": "Pushing Back on a Launch Date",
+    "category": "Dialogue",
+    "level": "B1+",
+    "voice": "en-US-AriaNeural",
+    "dialogue": true,
+    "speakers": {
+      "A": {
+        "name": "Emily",
+        "role": "Product Manager",
+        "voice": "en-US-AriaNeural"
+      },
+      "B": {
+        "name": "Mike",
+        "role": "Engineer",
+        "voice": "en-US-GuyNeural"
+      }
+    },
+    "summary": "PMからリリース日の実現性を聞かれたエンジニアが、スコープと検証期間を理由に現実的な日程を提案する二人会話。",
+    "scenario": "リリース日を決める前に、プロダクトマネージャーのEmilyとエンジニアのMikeが立ち話で日程を確認している。",
+    "passage": [
+      {
+        "id": "s1",
+        "speaker": "A",
+        "en": "Hi Mike, do you have a minute to talk about the launch date?",
+        "ja": "こんにちは、Mike。リリース日について少しお時間ありますか？",
+        "start": 0.0,
+        "end": 4.3
+      },
+      {
+        "id": "s2",
+        "speaker": "B",
+        "en": "Sure, Emily. I've been going through the remaining tasks this morning.",
+        "ja": "もちろん、Emily。今朝ちょうど残りのタスクを確認していたところです。",
+        "start": 4.3,
+        "end": 10.42
+      },
+      {
+        "id": "s3",
+        "speaker": "A",
+        "en": "Marketing is hoping we can release on the fifteenth. Is that realistic?",
+        "ja": "マーケティングは15日にリリースしたい意向です。現実的でしょうか？",
+        "start": 10.42,
+        "end": 16.39
+      },
+      {
+        "id": "s4",
+        "speaker": "B",
+        "en": "Honestly, I'm not confident we can hit that date with the current scope.",
+        "ja": "正直なところ、今のスコープのままではその日程に間に合う自信はありません。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 16.39,
+        "end": 21.19
+      },
+      {
+        "id": "s5",
+        "speaker": "A",
+        "en": "I see. What's the main blocker on your side?",
+        "ja": "なるほど。そちらでの一番のボトルネックは何ですか？",
+        "start": 21.19,
+        "end": 25.87
+      },
+      {
+        "id": "s6",
+        "speaker": "B",
+        "en": "The payment integration is more complex than we estimated, and QA needs a full week after that.",
+        "ja": "決済連携が見積もりより複雑で、その後QAにもまるまる1週間必要です。",
+        "start": 25.87,
+        "end": 32.4
+      },
+      {
+        "id": "s7",
+        "speaker": "A",
+        "en": "So what would you suggest instead?",
+        "ja": "では、代わりにどうするのがよいと思いますか？",
+        "start": 32.4,
+        "end": 35.38
+      },
+      {
+        "id": "s8",
+        "speaker": "B",
+        "en": "I'd recommend we move the date to the twenty-second, so QA isn't squeezed.",
+        "ja": "QAが圧迫されないよう、日程を22日に移すことをお勧めします。",
+        "start": 35.38,
+        "end": 40.7
+      },
+      {
+        "id": "s9",
+        "speaker": "A",
+        "en": "That makes sense.",
+        "ja": "それは理にかなっていますね。",
+        "start": 40.7,
+        "end": 42.94
+      },
+      {
+        "id": "s10",
+        "speaker": "A",
+        "en": "Let's lock in a realistic date, and I'll take it to marketing today.",
+        "ja": "現実的な日程で確定させて、今日マーケティングに持っていきます。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 42.94,
+        "end": 47.76
+      },
+      {
+        "id": "s11",
+        "speaker": "B",
+        "en": "Great. I'll send you a short risk summary you can share with them.",
+        "ja": "助かります。共有できる簡単なリスクのまとめを送りますね。",
+        "start": 47.76,
+        "end": 53.18
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "Honestly,",
+            "ja": "正直なところ",
+            "stress": [
+              "Honestly"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "I'm not confident",
+            "ja": "自信がありません",
+            "stress": [
+              "not",
+              "confident"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "we can hit that date",
+            "ja": "その日程を達成できる",
+            "stress": [
+              "hit",
+              "date"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "with the current scope.",
+            "ja": "現在のスコープのままでは",
+            "stress": [
+              "current",
+              "scope"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "not confident",
+          "hit that date",
+          "current scope"
+        ],
+        "note": "I'm not confident (that) ~ は、できない／厳しいを角を立てずに伝える定番表現。hit a date（期日を守る）はテック現場の口語で、Honestly を頭に付けると率直さが和らぎます。",
+        "en": "Honestly, I'm not confident we can hit that date with the current scope.",
+        "ja": "正直なところ、今のスコープのままではその日程に間に合う自信はありません。",
+        "audioUrl": "audio/unit-26/key1.mp3",
+        "durationSec": 5.13
+      },
+      {
+        "sentenceId": "s10",
+        "chunks": [
+          {
+            "en": "Let's lock in",
+            "ja": "確定させましょう",
+            "stress": [
+              "lock",
+              "in"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "a realistic date,",
+            "ja": "現実的な日程を",
+            "stress": [
+              "realistic",
+              "date"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "and I'll take it",
+            "ja": "そしてそれを持っていきます",
+            "stress": [
+              "take"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "to marketing today.",
+            "ja": "今日マーケティングに",
+            "stress": [
+              "marketing",
+              "today"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "lock in",
+          "realistic date",
+          "take it to",
+          "today"
+        ],
+        "note": "lock in（確定させる）は日程や条件を固める時の頻出表現。take it to ~（〜に持っていく／上げる）で次のアクションを明確にし、会話を締められます。",
+        "en": "Let's lock in a realistic date, and I'll take it to marketing today.",
+        "ja": "現実的な日程で確定させて、今日マーケティングに持っていきます。",
+        "audioUrl": "audio/unit-26/key2.mp3",
+        "durationSec": 5.16
+      }
+    ],
+    "wordCount": 123,
+    "durationSec": 53,
+    "audioUrl": "audio/unit-26/full.mp3"
+  },
+  {
+    "id": "unit-27",
+    "title": "オンコール当番の引き継ぎ",
+    "titleEn": "On-Call Handover",
+    "category": "Dialogue",
+    "level": "B1+",
+    "voice": "en-US-JennyNeural",
+    "dialogue": true,
+    "speakers": {
+      "A": {
+        "name": "Sarah",
+        "role": "Outgoing On-Call",
+        "voice": "en-US-JennyNeural"
+      },
+      "B": {
+        "name": "David",
+        "role": "Incoming On-Call",
+        "voice": "en-US-BrianNeural"
+      }
+    },
+    "summary": "1週間のオンコール当番を交代する際に、継続中のアラートと対応手順、エスカレーション先を引き継ぐ二人会話。",
+    "scenario": "金曜の夕方、当番を終えるSarahが、次の当番のDavidに口頭で状況を引き継いでいる。",
+    "passage": [
+      {
+        "id": "s1",
+        "speaker": "A",
+        "en": "Hey David, ready for the on-call handover?",
+        "ja": "David、オンコールの引き継ぎはいいですか？",
+        "start": 0.0,
+        "end": 3.48
+      },
+      {
+        "id": "s2",
+        "speaker": "B",
+        "en": "Yes, go ahead. Anything I should know about?",
+        "ja": "はい、お願いします。知っておくべきことはありますか？",
+        "start": 3.48,
+        "end": 6.77
+      },
+      {
+        "id": "s3",
+        "speaker": "A",
+        "en": "It was a quiet week overall, except for one recurring alert on the queue service.",
+        "ja": "全体的には静かな1週間でしたが、キューサービスで繰り返し出るアラートが1つあります。",
+        "start": 6.77,
+        "end": 12.36
+      },
+      {
+        "id": "s4",
+        "speaker": "B",
+        "en": "Is that the latency warning I saw in the channel?",
+        "ja": "チャンネルで見かけたレイテンシ警告のことですか？",
+        "start": 12.36,
+        "end": 15.34
+      },
+      {
+        "id": "s5",
+        "speaker": "A",
+        "en": "Exactly. It's not customer-facing yet, but it keeps spiking around midnight.",
+        "ja": "その通りです。まだ顧客には影響していませんが、深夜あたりに何度もスパイクしています。",
+        "start": 15.34,
+        "end": 21.98
+      },
+      {
+        "id": "s6",
+        "speaker": "A",
+        "en": "I've documented everything I tried in the runbook, so you don't have to start from scratch.",
+        "ja": "試したことはすべてランブックに記録したので、ゼロからやり直す必要はありません。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 21.98,
+        "end": 27.84
+      },
+      {
+        "id": "s7",
+        "speaker": "B",
+        "en": "Thanks, that saves me a lot of time. Who should I escalate to if it gets worse?",
+        "ja": "ありがとう、かなり時間が省けます。悪化したら誰にエスカレーションすればいいですか？",
+        "start": 27.84,
+        "end": 32.64
+      },
+      {
+        "id": "s8",
+        "speaker": "A",
+        "en": "Page the platform team first, and loop in Kenji if it affects payments.",
+        "ja": "まずプラットフォームチームを呼び出して、決済に影響するならKenjiも巻き込んでください。",
+        "start": 32.64,
+        "end": 38.04
+      },
+      {
+        "id": "s9",
+        "speaker": "B",
+        "en": "Got it, I'll monitor it closely.",
+        "ja": "了解です、しっかり監視します。",
+        "start": 38.04,
+        "end": 40.18
+      },
+      {
+        "id": "s10",
+        "speaker": "B",
+        "en": "If anything changes, I'll post an update in the incident channel right away.",
+        "ja": "何か変わったら、すぐにインシデントチャンネルに状況を投稿します。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 40.18,
+        "end": 44.54
+      },
+      {
+        "id": "s11",
+        "speaker": "A",
+        "en": "Perfect. Enjoy your week, and thanks for taking over.",
+        "ja": "完璧です。いい1週間を、そして引き継いでくれてありがとう。",
+        "start": 44.54,
+        "end": 49.8
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "I've documented",
+            "ja": "記録しました",
+            "stress": [
+              "documented"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "everything I tried",
+            "ja": "試したことはすべて",
+            "stress": [
+              "everything",
+              "tried"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "in the runbook,",
+            "ja": "ランブックに",
+            "stress": [
+              "runbook"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "so you don't have to",
+            "ja": "だからあなたは〜せずに済みます",
+            "stress": [
+              "don't"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "start from scratch.",
+            "ja": "ゼロから始める",
+            "stress": [
+              "start",
+              "scratch"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "documented",
+          "runbook",
+          "don't have to",
+          "from scratch"
+        ],
+        "note": "start from scratch（ゼロから始める）は引き継ぎや再実装の場面で頻出。so you don't have to ~ は相手への配慮を示す便利な接続です。",
+        "en": "I've documented everything I tried in the runbook, so you don't have to start from scratch.",
+        "ja": "試したことはすべてランブックに記録したので、ゼロからやり直す必要はありません。",
+        "audioUrl": "audio/unit-27/key1.mp3",
+        "durationSec": 6.2
+      },
+      {
+        "sentenceId": "s10",
+        "chunks": [
+          {
+            "en": "If anything changes,",
+            "ja": "何か変化があれば",
+            "stress": [
+              "anything",
+              "changes"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "I'll post an update",
+            "ja": "状況を投稿します",
+            "stress": [
+              "post",
+              "update"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "in the incident channel",
+            "ja": "インシデントチャンネルに",
+            "stress": [
+              "incident",
+              "channel"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "right away.",
+            "ja": "すぐに",
+            "stress": [
+              "right",
+              "away"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "anything changes",
+          "post an update",
+          "incident channel",
+          "right away"
+        ],
+        "note": "post an update（状況を共有する）は障害対応・進捗報告の定番。If anything changes, ~ で「変化があれば連絡する」という安心感を一言で与えられます。",
+        "en": "If anything changes, I'll post an update in the incident channel right away.",
+        "ja": "何か変わったら、すぐにインシデントチャンネルに状況を投稿します。",
+        "audioUrl": "audio/unit-27/key2.mp3",
+        "durationSec": 4.76
+      }
+    ],
+    "wordCount": 125,
+    "durationSec": 50,
+    "audioUrl": "audio/unit-27/full.mp3"
+  },
+  {
+    "id": "unit-28",
+    "title": "顧客の要望を具体化して確認する",
+    "titleEn": "Clarifying a Client's Request",
+    "category": "Dialogue",
+    "level": "B2",
+    "voice": "en-US-AriaNeural",
+    "dialogue": true,
+    "speakers": {
+      "A": {
+        "name": "Lisa",
+        "role": "Client",
+        "voice": "en-US-AriaNeural"
+      },
+      "B": {
+        "name": "Tom",
+        "role": "Vendor Engineer",
+        "voice": "en-US-BrianNeural"
+      }
+    },
+    "summary": "「もっと速くしたい」という曖昧な要望を、利用状況と数値目標にまで掘り下げて合意し、見積もりも依頼される二人会話。",
+    "scenario": "顧客企業のLisaが、ダッシュボードの改善についてベンダー側エンジニアのTomとオンラインで話している。",
+    "passage": [
+      {
+        "id": "s1",
+        "speaker": "A",
+        "en": "Thanks for joining the call, Tom. We'd like the dashboard to be faster.",
+        "ja": "ご参加ありがとう、Tom。ダッシュボードをもっと速くしてほしいんです。",
+        "start": 0.0,
+        "end": 6.05
+      },
+      {
+        "id": "s2",
+        "speaker": "B",
+        "en": "Happy to help.",
+        "ja": "喜んでお手伝いします。",
+        "start": 6.05,
+        "end": 7.92
+      },
+      {
+        "id": "s3",
+        "speaker": "B",
+        "en": "Could you walk me through how your team uses it day to day?",
+        "ja": "チームが日々どう使っているか、順を追って教えていただけますか？",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 7.92,
+        "end": 11.14
+      },
+      {
+        "id": "s4",
+        "speaker": "A",
+        "en": "Sure. Every morning, about fifty people open the same report at once.",
+        "ja": "もちろん。毎朝、約50人が同じレポートを一斉に開きます。",
+        "start": 11.14,
+        "end": 17.57
+      },
+      {
+        "id": "s5",
+        "speaker": "B",
+        "en": "I see. And roughly how long does it take to load right now?",
+        "ja": "なるほど。今はおおよそどのくらいで読み込まれますか？",
+        "start": 17.57,
+        "end": 21.5
+      },
+      {
+        "id": "s6",
+        "speaker": "A",
+        "en": "Around twenty seconds, which is too slow during our daily standup.",
+        "ja": "約20秒です。毎日のスタンドアップ中には遅すぎます。",
+        "start": 21.5,
+        "end": 26.52
+      },
+      {
+        "id": "s7",
+        "speaker": "B",
+        "en": "Understood. So the real goal is a load time under five seconds at peak hours, correct?",
+        "ja": "わかりました。つまり本当の目標は、ピーク時に読み込みを5秒未満にすること、で合っていますか？",
+        "start": 26.52,
+        "end": 32.52
+      },
+      {
+        "id": "s8",
+        "speaker": "A",
+        "en": "Yes, exactly. That's what we need.",
+        "ja": "はい、その通りです。それが必要なんです。",
+        "start": 32.52,
+        "end": 37.01
+      },
+      {
+        "id": "s9",
+        "speaker": "B",
+        "en": "Let me confirm a couple of details, and I'll send you a written summary by tomorrow.",
+        "ja": "いくつか詳細を確認して、明日までに書面のまとめをお送りします。",
+        "start": 37.01,
+        "end": 41.64
+      },
+      {
+        "id": "s10",
+        "speaker": "A",
+        "en": "That would be great.",
+        "ja": "それは助かります。",
+        "start": 41.64,
+        "end": 43.8
+      },
+      {
+        "id": "s11",
+        "speaker": "A",
+        "en": "Could you also include a rough estimate of the cost and timeline?",
+        "ja": "概算の費用とスケジュールも入れていただけますか？",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 43.8,
+        "end": 48.22
+      },
+      {
+        "id": "s12",
+        "speaker": "B",
+        "en": "Of course. I'll list the assumptions as well, so we're on the same page.",
+        "ja": "もちろんです。認識を揃えるために、前提条件も記載します。",
+        "start": 48.22,
+        "end": 52.85
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s3",
+        "chunks": [
+          {
+            "en": "Could you walk me through",
+            "ja": "順を追って説明していただけますか",
+            "stress": [
+              "walk",
+              "through"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "how your team uses it",
+            "ja": "チームがそれをどう使っているか",
+            "stress": [
+              "team",
+              "uses"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "day to day?",
+            "ja": "日々の中で",
+            "stress": [
+              "day",
+              "day"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "walk me through",
+          "your team",
+          "day to day"
+        ],
+        "note": "Could you walk me through ~?（〜を順を追って説明してもらえますか）は要件ヒアリングの万能フレーズ。曖昧な要望を具体化する最初の一手になります。",
+        "en": "Could you walk me through how your team uses it day to day?",
+        "ja": "チームが日々どう使っているか、順を追って教えていただけますか？",
+        "audioUrl": "audio/unit-28/key1.mp3",
+        "durationSec": 3.6
+      },
+      {
+        "sentenceId": "s11",
+        "chunks": [
+          {
+            "en": "Could you also include",
+            "ja": "〜も含めていただけますか",
+            "stress": [
+              "also",
+              "include"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "a rough estimate",
+            "ja": "おおよその見積もりを",
+            "stress": [
+              "rough",
+              "estimate"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "of the cost",
+            "ja": "費用の",
+            "stress": [
+              "cost"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "and timeline?",
+            "ja": "そしてスケジュール",
+            "stress": [
+              "timeline"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "also include",
+          "rough estimate",
+          "cost",
+          "timeline"
+        ],
+        "note": "rough estimate（概算）は正確さを求めない見積もり依頼に便利。Could you also include ~? で追加依頼を丁寧に切り出せます。",
+        "en": "Could you also include a rough estimate of the cost and timeline?",
+        "ja": "概算の費用とスケジュールも入れていただけますか？",
+        "audioUrl": "audio/unit-28/key2.mp3",
+        "durationSec": 4.75
+      }
+    ],
+    "wordCount": 133,
+    "durationSec": 53,
+    "audioUrl": "audio/unit-28/full.mp3"
+  },
+  {
+    "id": "unit-29",
+    "title": "QAからのバグ報告と再現確認",
+    "titleEn": "Reporting a Bug to the Developer",
+    "category": "Dialogue",
+    "level": "B1+",
+    "voice": "en-US-JennyNeural",
+    "dialogue": true,
+    "speakers": {
+      "A": {
+        "name": "Anna",
+        "role": "QA Engineer",
+        "voice": "en-US-JennyNeural"
+      },
+      "B": {
+        "name": "Raj",
+        "role": "Developer",
+        "voice": "en-US-GuyNeural"
+      }
+    },
+    "summary": "QA担当がビルドで見つけたフリーズ不具合を報告し、再現条件やログの共有を通じて開発者と原因調査の段取りを決める二人会話。",
+    "scenario": "リリース前のテスト中、QAのAnnaが開発者のRajに最新ビルドの不具合を直接伝えている。",
+    "passage": [
+      {
+        "id": "s1",
+        "speaker": "A",
+        "en": "Hi Raj, I found something odd in the latest build.",
+        "ja": "こんにちは、Raj。最新ビルドで変なものを見つけました。",
+        "start": 0.0,
+        "end": 4.2
+      },
+      {
+        "id": "s2",
+        "speaker": "B",
+        "en": "Oh no. What are you seeing?",
+        "ja": "それは大変。何が起きていますか？",
+        "start": 4.2,
+        "end": 7.97
+      },
+      {
+        "id": "s3",
+        "speaker": "A",
+        "en": "When I upload a file larger than ten megabytes, the app just freezes.",
+        "ja": "10MBより大きいファイルをアップロードすると、アプリが固まってしまいます。",
+        "start": 7.97,
+        "end": 13.27
+      },
+      {
+        "id": "s4",
+        "speaker": "B",
+        "en": "Hmm, that's strange.",
+        "ja": "うーん、変ですね。",
+        "start": 13.27,
+        "end": 15.72
+      },
+      {
+        "id": "s5",
+        "speaker": "B",
+        "en": "Can you reproduce it consistently, or does it only happen occasionally?",
+        "ja": "安定して再現できますか、それともたまにしか起きませんか？",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 15.72,
+        "end": 20.69
+      },
+      {
+        "id": "s6",
+        "speaker": "A",
+        "en": "It happens every time on Android, but I can't reproduce it on iOS.",
+        "ja": "Androidでは毎回起きますが、iOSでは再現できません。",
+        "start": 20.69,
+        "end": 25.92
+      },
+      {
+        "id": "s7",
+        "speaker": "B",
+        "en": "That's helpful. I haven't touched the upload code recently, so it might be an older issue.",
+        "ja": "助かります。アップロードのコードは最近触っていないので、以前からの問題かもしれません。",
+        "start": 25.92,
+        "end": 32.88
+      },
+      {
+        "id": "s8",
+        "speaker": "A",
+        "en": "I've attached the logs and a screen recording to the ticket, so you can take a look.",
+        "ja": "ログと画面録画をチケットに添付したので、確認してみてください。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 32.88,
+        "end": 38.35
+      },
+      {
+        "id": "s9",
+        "speaker": "B",
+        "en": "Great, I'll look into it right after lunch.",
+        "ja": "ありがとう、昼食後すぐに調べます。",
+        "start": 38.35,
+        "end": 41.81
+      },
+      {
+        "id": "s10",
+        "speaker": "B",
+        "en": "If it turns out to be serious, we may need to block the release.",
+        "ja": "もし深刻だとわかったら、リリースを止める必要があるかもしれません。",
+        "start": 41.81,
+        "end": 46.22
+      },
+      {
+        "id": "s11",
+        "speaker": "A",
+        "en": "Agreed. Let's decide once we know the root cause.",
+        "ja": "同意です。根本原因がわかってから決めましょう。",
+        "start": 46.22,
+        "end": 51.07
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s5",
+        "chunks": [
+          {
+            "en": "Can you reproduce it",
+            "ja": "それを再現できますか",
+            "stress": [
+              "reproduce"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "consistently,",
+            "ja": "安定して",
+            "stress": [
+              "consistently"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "or does it only happen",
+            "ja": "それとも起きるのは",
+            "stress": [
+              "only",
+              "happen"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "occasionally?",
+            "ja": "たまにだけですか",
+            "stress": [
+              "occasionally"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "reproduce",
+          "consistently",
+          "only happen",
+          "occasionally"
+        ],
+        "note": "reproduce（再現する）／consistently（安定して）／occasionally（たまに）は不具合調査で必ず使う語彙。再現性の確認が原因究明の第一歩です。",
+        "en": "Can you reproduce it consistently, or does it only happen occasionally?",
+        "ja": "安定して再現できますか、それともたまにしか起きませんか？",
+        "audioUrl": "audio/unit-29/key1.mp3",
+        "durationSec": 5.31
+      },
+      {
+        "sentenceId": "s8",
+        "chunks": [
+          {
+            "en": "I've attached",
+            "ja": "添付しました",
+            "stress": [
+              "attached"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "the logs and a screen recording",
+            "ja": "ログと画面録画を",
+            "stress": [
+              "logs",
+              "screen",
+              "recording"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "to the ticket,",
+            "ja": "チケットに",
+            "stress": [
+              "ticket"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "so you can take a look.",
+            "ja": "ご確認いただけるように",
+            "stress": [
+              "take",
+              "look"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "attached",
+          "logs",
+          "screen recording",
+          "take a look"
+        ],
+        "note": "so you can take a look（見てもらえるように）は依頼を柔らかく添える言い回し。attach A to the ticket（チケットにAを添付する）も開発現場の基本表現です。",
+        "en": "I've attached the logs and a screen recording to the ticket, so you can take a look.",
+        "ja": "ログと画面録画をチケットに添付したので、確認してみてください。",
+        "audioUrl": "audio/unit-29/key2.mp3",
+        "durationSec": 5.81
+      }
+    ],
+    "wordCount": 120,
+    "durationSec": 51,
+    "audioUrl": "audio/unit-29/full.mp3"
+  },
+  {
+    "id": "unit-30",
+    "title": "サプライヤーとの納期短縮の交渉",
+    "titleEn": "Negotiating Lead Time with a Supplier",
+    "category": "Dialogue",
+    "level": "B2",
+    "voice": "en-US-JennyNeural",
+    "dialogue": true,
+    "speakers": {
+      "A": {
+        "name": "Karen",
+        "role": "Procurement Buyer",
+        "voice": "en-US-JennyNeural"
+      },
+      "B": {
+        "name": "Mr. Chen",
+        "role": "Supplier Sales",
+        "voice": "en-US-AndrewNeural"
+      }
+    },
+    "summary": "12週の標準納期を8週に縮めたいバイヤーが、発注数量の増加と引き換えに生産枠の確保を引き出す二人会話。",
+    "scenario": "部品調達担当のKarenが、サプライヤー営業のMr. Chenとオンライン会議で納期条件を交渉している。",
+    "passage": [
+      {
+        "id": "s1",
+        "speaker": "A",
+        "en": "Thank you for making time today, Mr. Chen.",
+        "ja": "本日はお時間をいただきありがとうございます、Chenさん。",
+        "start": 0.0,
+        "end": 3.6
+      },
+      {
+        "id": "s2",
+        "speaker": "B",
+        "en": "My pleasure, Karen. I understand you have concerns about the lead time.",
+        "ja": "どういたしまして、Karen。納期についてご懸念があると伺っています。",
+        "start": 3.6,
+        "end": 8.11
+      },
+      {
+        "id": "s3",
+        "speaker": "A",
+        "en": "Yes. Our current order is quoted at twelve weeks, but we need it in eight.",
+        "ja": "はい。今回の注文は12週と見積もられていますが、こちらは8週で必要です。",
+        "start": 8.11,
+        "end": 14.45
+      },
+      {
+        "id": "s4",
+        "speaker": "B",
+        "en": "Twelve weeks is our standard lead time because of the wafer supply.",
+        "ja": "ウェハーの供給の関係で、12週が当社の標準納期なんです。",
+        "start": 14.45,
+        "end": 18.46
+      },
+      {
+        "id": "s5",
+        "speaker": "A",
+        "en": "I understand.",
+        "ja": "理解しています。",
+        "start": 18.46,
+        "end": 20.47
+      },
+      {
+        "id": "s6",
+        "speaker": "A",
+        "en": "Is there any flexibility on the lead time if we increase the order quantity?",
+        "ja": "発注数量を増やせば、納期に柔軟性はありますか？",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 20.47,
+        "end": 25.39
+      },
+      {
+        "id": "s7",
+        "speaker": "B",
+        "en": "Possibly.",
+        "ja": "可能性はあります。",
+        "start": 25.39,
+        "end": 27.26
+      },
+      {
+        "id": "s8",
+        "speaker": "B",
+        "en": "If you commit to a larger volume, we can reserve capacity for you.",
+        "ja": "より大きな数量をコミットいただければ、御社向けに生産枠を確保できます。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 27.26,
+        "end": 31.49
+      },
+      {
+        "id": "s9",
+        "speaker": "A",
+        "en": "That's interesting. What volume would you need us to commit to?",
+        "ja": "興味深いですね。どのくらいの数量をコミットする必要がありますか？",
+        "start": 31.49,
+        "end": 36.55
+      },
+      {
+        "id": "s10",
+        "speaker": "B",
+        "en": "Around twenty thousand units per quarter would be enough to prioritize your orders.",
+        "ja": "四半期あたり2万個程度あれば、御社の注文を優先できます。",
+        "start": 36.55,
+        "end": 41.33
+      },
+      {
+        "id": "s11",
+        "speaker": "A",
+        "en": "Let me check with my team and get back to you by Friday.",
+        "ja": "チームに確認して、金曜までにご連絡します。",
+        "start": 41.33,
+        "end": 45.24
+      },
+      {
+        "id": "s12",
+        "speaker": "B",
+        "en": "Sounds good. I'll send the revised quote in writing.",
+        "ja": "わかりました。改訂版の見積書を書面でお送りします。",
+        "start": 45.24,
+        "end": 48.72
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "Is there any flexibility",
+            "ja": "柔軟性はありますか",
+            "stress": [
+              "flexibility"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "on the lead time",
+            "ja": "納期について",
+            "stress": [
+              "lead",
+              "time"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "if we increase",
+            "ja": "もし増やしたら",
+            "stress": [
+              "increase"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "the order quantity?",
+            "ja": "発注数量を",
+            "stress": [
+              "order",
+              "quantity"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "any flexibility",
+          "lead time",
+          "increase",
+          "order quantity"
+        ],
+        "note": "Is there any flexibility on ~?（〜に柔軟性はありますか）は交渉の入口として角が立ちにくい質問。if 節で見返りを添えると、取引として話を進めやすくなります。",
+        "en": "Is there any flexibility on the lead time if we increase the order quantity?",
+        "ja": "発注数量を増やせば、納期に柔軟性はありますか？",
+        "audioUrl": "audio/unit-30/key1.mp3",
+        "durationSec": 5.27
+      },
+      {
+        "sentenceId": "s8",
+        "chunks": [
+          {
+            "en": "If you commit",
+            "ja": "もしコミットいただければ",
+            "stress": [
+              "commit"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "to a larger volume,",
+            "ja": "より大きな数量を",
+            "stress": [
+              "larger",
+              "volume"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "we can reserve capacity",
+            "ja": "生産枠を確保できます",
+            "stress": [
+              "reserve",
+              "capacity"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "for you.",
+            "ja": "御社のために",
+            "stress": [
+              "you"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "commit",
+          "larger volume",
+          "reserve capacity",
+          "for you"
+        ],
+        "note": "commit to ~（〜を確約する）と reserve capacity（生産能力・枠を確保する）は調達・購買の必須語。条件と見返りを If ~, we can ~ で明確に提示する型です。",
+        "en": "If you commit to a larger volume, we can reserve capacity for you.",
+        "ja": "より大きな数量をコミットいただければ、御社向けに生産枠を確保できます。",
+        "audioUrl": "audio/unit-30/key2.mp3",
+        "durationSec": 4.61
+      }
+    ],
+    "wordCount": 123,
+    "durationSec": 49,
+    "audioUrl": "audio/unit-30/full.mp3"
   }
 ];

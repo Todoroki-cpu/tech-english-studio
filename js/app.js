@@ -28,10 +28,19 @@
     "Product & Scope": "プロダクト調整",
     Architecture: "アーキテクチャ",
     "Global Sync": "海外拠点連携",
+    Dialogue: "二人会話 (Dialogue)",
   };
 
   function formatCategoryLabel(cat) {
     return CATEGORY_LABELS[cat] || cat;
+  }
+
+  // 二人会話ユニット用：話者バッジ（A / B）
+  function speakerBadge(unit, s) {
+    if (!unit.dialogue || !s.speaker) return "";
+    const sp = (unit.speakers && unit.speakers[s.speaker]) || {};
+    const cls = s.speaker === "B" ? "speaker-b" : "speaker-a";
+    return `<span class="speaker-badge ${cls}" title="${esc(sp.role || "")}">${esc(sp.name || s.speaker)}</span>`;
   }
 
   let appState = Storage.load();
@@ -659,6 +668,7 @@
               <div class="passage-sentence ${isKey ? "is-key" : ""} ${ui.activeSentenceId === s.id ? "playing" : ""}" data-sentence-id="${esc(s.id)}">
                 <div class="passage-sentence-head">
                   <span class="sentence-idx">${String(i + 1).padStart(2, "0")}</span>
+                  ${speakerBadge(unit, s)}
                   ${isKey ? `<span class="key-badge">KEY SENTENCE 0${keyNum}</span>` : ""}
                 </div>
                 <div class="passage-en ${ui.hidePassageEn ? "masked-all" : ""}">${esc(s.en)}</div>
@@ -1093,6 +1103,7 @@
               <div class="passage-sentence ${isKey ? "is-key" : ""} ${ui.activeSentenceId === s.id ? "playing" : ""}" data-sentence-id="${esc(s.id)}">
                 <div class="passage-sentence-head">
                   <span class="sentence-idx">${String(i + 1).padStart(2, "0")}</span>
+                  ${speakerBadge(unit, s)}
                   ${isKey ? `<span class="key-badge">KEY SENTENCE 0${kIdx + 1}</span>` : ""}
                 </div>
                 ${bodyHtml}

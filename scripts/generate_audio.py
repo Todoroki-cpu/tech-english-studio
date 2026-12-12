@@ -86,6 +86,35 @@ async def synthesize_with_sentence_boundaries(
     raise last_err
 
 
+def mp3_duration_sec(data: bytes) -> float:
+    """edge-tts default output is 48 kbps CBR mono MP3, so duration = bytes * 8 / 48000."""
+    return len(data) * 8 / 48000.0
+
+
+async def synthesize_dialogue(unit: dict, out_path: Path, rate: str = "-6%"):
+    """Synthesize each line with its speaker's voice, concatenate, return per-sentence (start, end)."""
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    speakers = unit["speakers"]
+    default_voice = unit.get("voice", "en-US-AndrewNeural")
+    blobs = []
+    spans = []
+    cursor = 0.0
+    for s in unit["passage"]:
+        voice = speakers.get(s.get("speaker"), {}).get("voice", default_voice)
+        tmp = out_path.parent / "_line.mp3"
+        await synthesize_with_sentence_boundaries(s["en"], voice, tmp, rate=rate)
+        data = tmp.read_bytes()
+        tmp.unlink()
+        dur = mp3_duration_sec(data)
+        blobs.append(data)
+        spans.append((round(cursor, 2), round(cursor + dur, 2)))
+        cursor += dur
+    with open(out_path, "wb") as f:
+        for b in blobs:
+            f.write(b)
+    return spans, round(cursor, 2)
+
+
 def align_sentences(passage: list, boundaries: list) -> list:
     """Map SentenceBoundary timings to passage sentences (with safe fallback)."""
     if len(boundaries) == len(passage):
@@ -119,13 +148,18 @@ async def process_unit(unit: dict, existing_map: dict, force: bool, sem: asyncio
     async with sem:
         full_text = " ".join(s["en"] for s in unit["passage"])
         word_count = len(full_text.split())
+        is_dialogue = bool(unit.get("dialogue"))
 
-        print(f"[{uid}] Generating full passage ({word_count} words, voice={voice})...")
+        print(f"[{uid}] Generating full passage ({word_count} words, voice={voice}, dialogue={is_dialogue})...")
         full_path = unit_dir / "full.mp3"
-        boundaries, total_dur = await synthesize_with_sentence_boundaries(
-            full_text, voice, full_path, rate="-6%"
-        )
-        aligned = align_sentences(unit["passage"], boundaries)
+        if is_dialogue:
+            aligned, total_dur = await synthesize_dialogue(unit, full_path, rate="-6%")
+            boundaries = aligned  # exact per-line spans
+        else:
+            boundaries, total_dur = await synthesize_with_sentence_boundaries(
+                full_text, voice, full_path, rate="-6%"
+            )
+            aligned = align_sentences(unit["passage"], boundaries)
 
         enriched_passage = []
         for sent, (st, en) in zip(unit["passage"], aligned):
@@ -139,8 +173,9 @@ async def process_unit(unit: dict, existing_map: dict, force: bool, sem: asyncio
             target_sent = next(s for s in enriched_passage if s["id"] == ks["sentenceId"])
             key_filename = f"key{idx + 1}.mp3"
             key_path = unit_dir / key_filename
+            key_voice = unit.get("speakers", {}).get(target_sent.get("speaker"), {}).get("voice", voice)
             _, key_dur = await synthesize_with_sentence_boundaries(
-                target_sent["en"], voice, key_path, rate="-6%"
+                target_sent["en"], key_voice, key_path, rate="-6%"
             )
             k_item = dict(ks)
             k_item["en"] = target_sent["en"]

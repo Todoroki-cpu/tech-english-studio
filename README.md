@@ -25,7 +25,7 @@ https://todoroki-cpu.github.io/tech-english-studio/
 
 ---
 
-## 収録プリセット教材（全25ユニット・テック現場の幅広いシチュエーション）
+## 収録プリセット教材（全30ユニット・テック現場の幅広いシチュエーション）
 
 | 分野 | ユニット数 | 主なテーマ |
 | :--- | :---: | :--- |
@@ -37,6 +37,7 @@ https://todoroki-cpu.github.io/tech-english-studio/
 | **エアロスペース（Aerospace）** | 3 | CDR設計マージン＆リスク報告、熱真空試験（TVAC）準備＆中止基準、軌道上運用リハーサル＆セーフモード復旧 |
 | **品質（Quality）** | 2 | 不適合報告（NCR）封じ込め＆MRB判断、外部品質監査に向けたトレーサビリティ＆模擬監査 |
 | **日常オフィス（Daily Office）** | 3 | 1on1でのキャパシティ＆優先度相談、海外同僚の来社歓迎＆雑談、会議の軌道修正＆パーキングロット |
+| **二人会話（Dialogue）** | 5 | 納期への懸念を伝える、オンコール引き継ぎ、顧客要望の具体化、QAからのバグ報告、サプライヤーとの納期交渉（話者A/Bの2名・別ボイスで再生） |
 
 ---
 
@@ -63,4 +64,14 @@ python -m http.server 8765
 2. 以下を実行すると `edge-tts` で高品質MP3と正確な文単位タイムスタンプが自動生成されます。
 ```powershell
 python scripts/generate_audio.py
+```
+
+### 二人会話（Dialogue）ユニットの書式
+ユニットに `"dialogue": true` と `"speakers"` を指定し、`passage` の各文に `"speaker": "A"`（または `"B"`）を付けると、話者ごとに別の音声でMP3が生成され、画面に話者名バッジが表示されます。
+```json
+"dialogue": true,
+"speakers": {
+  "A": { "name": "Emily", "role": "Product Manager", "voice": "en-US-AriaNeural" },
+  "B": { "name": "Mike",  "role": "Engineer",        "voice": "en-US-GuyNeural" }
+}
 ```
