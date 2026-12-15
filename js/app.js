@@ -29,6 +29,7 @@
     Architecture: "アーキテクチャ",
     "Global Sync": "海外拠点連携",
     Dialogue: "二人会話 (Dialogue)",
+    "Rental Car": "レンタカー (Rental Car)",
   };
 
   function formatCategoryLabel(cat) {

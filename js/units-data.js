@@ -5519,5 +5519,1070 @@ window.SEED_UNITS = [
     "wordCount": 123,
     "durationSec": 49,
     "audioUrl": "audio/unit-30/full.mp3"
+  },
+  {
+    "id": "unit-31",
+    "title": "カウンターでの受付と保険の確認",
+    "titleEn": "Picking Up the Car at the Counter",
+    "category": "Rental Car",
+    "level": "B1",
+    "voice": "en-US-JennyNeural",
+    "dialogue": true,
+    "speakers": {
+      "A": {
+        "name": "Megan",
+        "role": "Rental Agent",
+        "voice": "en-US-JennyNeural"
+      },
+      "B": {
+        "name": "Jack",
+        "role": "Customer",
+        "voice": "en-US-GuyNeural"
+      }
+    },
+    "summary": "予約済みのレンタカーを受け取る際に、必要書類を提示し、補償内容を確認してフルプロテクションを追加する二人会話。",
+    "scenario": "空港のレンタカーカウンターで、旅行者のJackがスタッフのMeganに車の受け取り手続きをしてもらっている。",
+    "passage": [
+      {
+        "id": "s1",
+        "speaker": "A",
+        "en": "Good morning! How can I help you today?",
+        "ja": "おはようございます！本日はどのようなご用件でしょうか？",
+        "start": 0.0,
+        "end": 4.01
+      },
+      {
+        "id": "s2",
+        "speaker": "B",
+        "en": "Hi, I have a reservation under the name Jack Miller.",
+        "ja": "こんにちは、Jack Millerの名前で予約しています。",
+        "start": 4.01,
+        "end": 8.14
+      },
+      {
+        "id": "s3",
+        "speaker": "A",
+        "en": "Let me pull that up. Could I see your driver's license and passport, please?",
+        "ja": "確認しますね。運転免許証とパスポートを見せていただけますか？",
+        "start": 8.14,
+        "end": 14.18
+      },
+      {
+        "id": "s4",
+        "speaker": "B",
+        "en": "Sure, here you go. I also have an international driving permit.",
+        "ja": "はい、どうぞ。国際運転免許証も持っています。",
+        "start": 14.18,
+        "end": 20.09
+      },
+      {
+        "id": "s5",
+        "speaker": "A",
+        "en": "Perfect. You booked a compact car for five days, correct?",
+        "ja": "完璧です。コンパクトカーを5日間でご予約ですね？",
+        "start": 20.09,
+        "end": 25.78
+      },
+      {
+        "id": "s6",
+        "speaker": "B",
+        "en": "That's right. Does the price include full insurance?",
+        "ja": "その通りです。料金にはフル保険は含まれていますか？",
+        "start": 25.78,
+        "end": 30.77
+      },
+      {
+        "id": "s7",
+        "speaker": "A",
+        "en": "It includes basic coverage.",
+        "ja": "基本補償は含まれています。",
+        "start": 30.77,
+        "end": 33.53
+      },
+      {
+        "id": "s8",
+        "speaker": "A",
+        "en": "I'd recommend adding the full protection plan for extra peace of mind.",
+        "ja": "安心のために、フルプロテクションプランの追加をお勧めします。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 33.53,
+        "end": 38.45
+      },
+      {
+        "id": "s9",
+        "speaker": "B",
+        "en": "Could you explain what the full protection plan covers?",
+        "ja": "フルプロテクションプランが何を補償するのか説明してもらえますか？",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 38.45,
+        "end": 42.48
+      },
+      {
+        "id": "s10",
+        "speaker": "A",
+        "en": "It covers collision damage, theft, and tire damage with no deductible.",
+        "ja": "衝突事故、盗難、タイヤの損傷を、免責なしで補償します。",
+        "start": 42.48,
+        "end": 48.02
+      },
+      {
+        "id": "s11",
+        "speaker": "B",
+        "en": "That sounds worth it. I'll take it.",
+        "ja": "それは価値がありそうですね。お願いします。",
+        "start": 48.02,
+        "end": 52.13
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s8",
+        "chunks": [
+          {
+            "en": "I'd recommend adding",
+            "ja": "追加をお勧めします",
+            "stress": [
+              "recommend",
+              "adding"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "the full protection plan",
+            "ja": "フルプロテクションプランを",
+            "stress": [
+              "full",
+              "protection",
+              "plan"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "for extra peace of mind.",
+            "ja": "さらなる安心のために",
+            "stress": [
+              "extra",
+              "peace",
+              "mind"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "recommend adding",
+          "full protection plan",
+          "peace of mind"
+        ],
+        "note": "I'd recommend ~ing（〜することをお勧めします）は、接客でオプションを押しつけがましくなく提案する定番表現。peace of mind（安心感）は保険の説明で頻出です。",
+        "en": "I'd recommend adding the full protection plan for extra peace of mind.",
+        "ja": "安心のために、フルプロテクションプランの追加をお勧めします。",
+        "audioUrl": "audio/unit-31/key1.mp3",
+        "durationSec": 5.25
+      },
+      {
+        "sentenceId": "s9",
+        "chunks": [
+          {
+            "en": "Could you explain",
+            "ja": "説明していただけますか",
+            "stress": [
+              "explain"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "what the full protection plan",
+            "ja": "フルプロテクションプランが何を",
+            "stress": [
+              "full",
+              "protection",
+              "plan"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "covers?",
+            "ja": "補償するのか",
+            "stress": [
+              "covers"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "explain",
+          "full protection plan",
+          "covers"
+        ],
+        "note": "cover（補償する・カバーする）は保険の範囲を尋ねる基本動詞。Could you explain what ~ covers? の型で、契約前に補償範囲をはっきり確認できます。",
+        "en": "Could you explain what the full protection plan covers?",
+        "ja": "フルプロテクションプランが何を補償するのか説明してもらえますか？",
+        "audioUrl": "audio/unit-31/key2.mp3",
+        "durationSec": 4.36
+      }
+    ],
+    "wordCount": 104,
+    "durationSec": 52,
+    "audioUrl": "audio/unit-31/full.mp3"
+  },
+  {
+    "id": "unit-32",
+    "title": "出発前の車両チェックと傷の記録",
+    "titleEn": "Inspecting the Car Before You Leave",
+    "category": "Rental Car",
+    "level": "B1+",
+    "voice": "en-US-AriaNeural",
+    "dialogue": true,
+    "speakers": {
+      "A": {
+        "name": "Sophie",
+        "role": "Customer",
+        "voice": "en-US-AriaNeural"
+      },
+      "B": {
+        "name": "Dan",
+        "role": "Rental Staff",
+        "voice": "en-US-GuyNeural"
+      }
+    },
+    "summary": "出発前にスタッフと車を一周して傷を見つけ、損傷報告書への記載を依頼し、燃料の返却条件を確認する二人会話。",
+    "scenario": "鍵を受け取った客のSophieが、スタッフのDanと一緒に駐車場で車の状態を確認している。",
+    "passage": [
+      {
+        "id": "s1",
+        "speaker": "B",
+        "en": "Here are your keys. Before you leave, let's walk around the car together.",
+        "ja": "こちらが鍵です。出発前に、一緒に車を一周して確認しましょう。",
+        "start": 0.0,
+        "end": 5.98
+      },
+      {
+        "id": "s2",
+        "speaker": "A",
+        "en": "Sure. Oh, there's a scratch on the rear bumper.",
+        "ja": "はい。あ、後ろのバンパーに傷がありますね。",
+        "start": 5.98,
+        "end": 10.9
+      },
+      {
+        "id": "s3",
+        "speaker": "B",
+        "en": "Good catch. Let me check whether it's already noted on the damage report.",
+        "ja": "よく気づきましたね。すでに損傷報告書に記載されているか確認します。",
+        "start": 10.9,
+        "end": 17.06
+      },
+      {
+        "id": "s4",
+        "speaker": "A",
+        "en": "I don't see it in the report.",
+        "ja": "報告書には載っていないようです。",
+        "start": 17.06,
+        "end": 19.66
+      },
+      {
+        "id": "s5",
+        "speaker": "A",
+        "en": "Could you add it to the report before I drive away?",
+        "ja": "出発する前に、報告書に追記していただけますか？",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 19.66,
+        "end": 23.3
+      },
+      {
+        "id": "s6",
+        "speaker": "B",
+        "en": "Of course. I'll take a photo and mark it right now.",
+        "ja": "もちろんです。写真を撮って、今すぐ記入します。",
+        "start": 23.3,
+        "end": 28.13
+      },
+      {
+        "id": "s7",
+        "speaker": "A",
+        "en": "Thanks. Also, the fuel gauge shows three quarters full.",
+        "ja": "ありがとう。それと、燃料計は4分の3を示しています。",
+        "start": 28.13,
+        "end": 33.74
+      },
+      {
+        "id": "s8",
+        "speaker": "B",
+        "en": "That's correct.",
+        "ja": "その通りです。",
+        "start": 33.74,
+        "end": 35.78
+      },
+      {
+        "id": "s9",
+        "speaker": "B",
+        "en": "Please return it with the same fuel level to avoid a refueling charge.",
+        "ja": "給油手数料を避けるため、同じ燃料レベルで返却してください。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 35.78,
+        "end": 40.66
+      },
+      {
+        "id": "s10",
+        "speaker": "A",
+        "en": "Got it. Is there a spare tire in the trunk?",
+        "ja": "わかりました。トランクにスペアタイヤはありますか？",
+        "start": 40.66,
+        "end": 45.17
+      },
+      {
+        "id": "s11",
+        "speaker": "B",
+        "en": "Yes, and the jack and the emergency kit are underneath it.",
+        "ja": "はい、ジャッキと緊急キットはその下にあります。",
+        "start": 45.17,
+        "end": 49.58
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s5",
+        "chunks": [
+          {
+            "en": "Could you add it",
+            "ja": "それを追記していただけますか",
+            "stress": [
+              "add"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "to the report",
+            "ja": "報告書に",
+            "stress": [
+              "report"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "before I drive away?",
+            "ja": "私が出発する前に",
+            "stress": [
+              "before",
+              "drive",
+              "away"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "add it",
+          "the report",
+          "before I drive away"
+        ],
+        "note": "Could you ~ before I ...?（私が〜する前に…していただけますか）は、確認や記録を先に済ませてほしい時の丁寧な依頼。傷の記録はトラブル防止の最重要ポイントです。",
+        "en": "Could you add it to the report before I drive away?",
+        "ja": "出発する前に、報告書に追記していただけますか？",
+        "audioUrl": "audio/unit-32/key1.mp3",
+        "durationSec": 3.99
+      },
+      {
+        "sentenceId": "s9",
+        "chunks": [
+          {
+            "en": "Please return it",
+            "ja": "返却してください",
+            "stress": [
+              "return"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "with the same fuel level",
+            "ja": "同じ燃料レベルで",
+            "stress": [
+              "same",
+              "fuel",
+              "level"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "to avoid",
+            "ja": "避けるために",
+            "stress": [
+              "avoid"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "a refueling charge.",
+            "ja": "給油手数料を",
+            "stress": [
+              "refueling",
+              "charge"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "return",
+          "same fuel level",
+          "avoid",
+          "refueling charge"
+        ],
+        "note": "return it with the same fuel level（同じ燃料量で返す）と refueling charge（給油手数料）はレンタカー契約の定番語彙。to avoid ~ で理由を添えるのが自然です。",
+        "en": "Please return it with the same fuel level to avoid a refueling charge.",
+        "ja": "給油手数料を避けるため、同じ燃料レベルで返却してください。",
+        "audioUrl": "audio/unit-32/key2.mp3",
+        "durationSec": 5.2
+      }
+    ],
+    "wordCount": 109,
+    "durationSec": 50,
+    "audioUrl": "audio/unit-32/full.mp3"
+  },
+  {
+    "id": "unit-33",
+    "title": "有料道路と道路事情の質問",
+    "titleEn": "Asking About Tolls and Road Conditions",
+    "category": "Rental Car",
+    "level": "B1",
+    "voice": "en-US-AndrewNeural",
+    "dialogue": true,
+    "speakers": {
+      "A": {
+        "name": "Kenji",
+        "role": "Customer",
+        "voice": "en-US-AndrewNeural"
+      },
+      "B": {
+        "name": "Laura",
+        "role": "Rental Agent",
+        "voice": "en-US-JennyNeural"
+      }
+    },
+    "summary": "国立公園へ向かう客が、有料道路の支払い方法や山道の注意点、GPSの使い方をスタッフに尋ねる二人会話。",
+    "scenario": "出発直前に、客のKenjiがカウンターのLauraにドライブのルートについて質問している。",
+    "passage": [
+      {
+        "id": "s1",
+        "speaker": "A",
+        "en": "Excuse me, I have a few questions before I hit the road.",
+        "ja": "すみません、出発前にいくつか質問があります。",
+        "start": 0.0,
+        "end": 3.84
+      },
+      {
+        "id": "s2",
+        "speaker": "B",
+        "en": "Of course. Go ahead.",
+        "ja": "もちろん。どうぞ。",
+        "start": 3.84,
+        "end": 7.32
+      },
+      {
+        "id": "s3",
+        "speaker": "A",
+        "en": "I'm heading to the national park. Are there any toll roads on the way?",
+        "ja": "国立公園に向かうんです。途中に有料道路はありますか？",
+        "start": 7.32,
+        "end": 11.21
+      },
+      {
+        "id": "s4",
+        "speaker": "B",
+        "en": "Yes, there are two. The car has an electronic toll pass built in.",
+        "ja": "はい、2か所あります。この車には電子料金パスが内蔵されています。",
+        "start": 11.21,
+        "end": 17.3
+      },
+      {
+        "id": "s5",
+        "speaker": "A",
+        "en": "How does that work?",
+        "ja": "それはどう使うんですか？",
+        "start": 17.3,
+        "end": 19.18
+      },
+      {
+        "id": "s6",
+        "speaker": "B",
+        "en": "You simply drive through, and the toll is added to your final bill.",
+        "ja": "そのまま通過するだけで、料金は最終請求額に加算されます。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 19.18,
+        "end": 23.93
+      },
+      {
+        "id": "s7",
+        "speaker": "A",
+        "en": "Is there anything special I should know about the roads there?",
+        "ja": "そちらの道路について、特に知っておくべきことはありますか？",
+        "start": 23.93,
+        "end": 26.78
+      },
+      {
+        "id": "s8",
+        "speaker": "B",
+        "en": "Watch out for wildlife at dusk, and keep an eye on the speed limit signs.",
+        "ja": "夕暮れ時は野生動物に注意して、制限速度の標識にも気をつけてください。",
+        "start": 26.78,
+        "end": 32.04
+      },
+      {
+        "id": "s9",
+        "speaker": "A",
+        "en": "Thanks for the tip.",
+        "ja": "アドバイスありがとう。",
+        "start": 32.04,
+        "end": 33.91
+      },
+      {
+        "id": "s10",
+        "speaker": "A",
+        "en": "Is it okay to rely on the GPS, or should I download an offline map?",
+        "ja": "GPSに頼って大丈夫でしょうか、それともオフライン地図をダウンロードすべきでしょうか？",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 33.91,
+        "end": 38.57
+      },
+      {
+        "id": "s11",
+        "speaker": "B",
+        "en": "I'd download an offline map, since the signal is weak in the mountains.",
+        "ja": "山では電波が弱いので、オフライン地図をダウンロードしておくのがお勧めです。",
+        "start": 38.57,
+        "end": 43.49
+      },
+      {
+        "id": "s12",
+        "speaker": "A",
+        "en": "Good idea. I'll do that tonight.",
+        "ja": "いいですね。今夜やっておきます。",
+        "start": 43.49,
+        "end": 46.15
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "You simply drive through,",
+            "ja": "ただ通過するだけで",
+            "stress": [
+              "simply",
+              "drive",
+              "through"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "and the toll is added",
+            "ja": "料金が加算されます",
+            "stress": [
+              "toll",
+              "added"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "to your final bill.",
+            "ja": "最終請求額に",
+            "stress": [
+              "final",
+              "bill"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "simply drive through",
+          "toll",
+          "added",
+          "final bill"
+        ],
+        "note": "toll（通行料）は add to the bill（請求に加算される）と一緒に覚える表現。You simply ~, and ... は手順を簡単に伝える型で、案内や説明に広く使えます。",
+        "en": "You simply drive through, and the toll is added to your final bill.",
+        "ja": "そのまま通過するだけで、料金は最終請求額に加算されます。",
+        "audioUrl": "audio/unit-33/key1.mp3",
+        "durationSec": 5.09
+      },
+      {
+        "sentenceId": "s10",
+        "chunks": [
+          {
+            "en": "Is it okay to rely on the GPS,",
+            "ja": "GPSに頼って大丈夫ですか",
+            "stress": [
+              "okay",
+              "rely",
+              "GPS"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "or should I download",
+            "ja": "それともダウンロードすべきですか",
+            "stress": [
+              "download"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "an offline map?",
+            "ja": "オフライン地図を",
+            "stress": [
+              "offline",
+              "map"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "rely on the GPS",
+          "download",
+          "offline map"
+        ],
+        "note": "rely on ~（〜に頼る）と Is it okay to ~, or should I ...?（〜で大丈夫か、それとも…すべきか）は、選択肢を並べて相手のアドバイスを引き出す便利な質問の型です。",
+        "en": "Is it okay to rely on the GPS, or should I download an offline map?",
+        "ja": "GPSに頼って大丈夫でしょうか、それともオフライン地図をダウンロードすべきでしょうか？",
+        "audioUrl": "audio/unit-33/key2.mp3",
+        "durationSec": 5.04
+      }
+    ],
+    "wordCount": 124,
+    "durationSec": 46,
+    "audioUrl": "audio/unit-33/full.mp3"
+  },
+  {
+    "id": "unit-34",
+    "title": "パンクした時のロードサービスへの連絡",
+    "titleEn": "Calling Roadside Assistance",
+    "category": "Rental Car",
+    "level": "B1+",
+    "voice": "en-US-GuyNeural",
+    "dialogue": true,
+    "speakers": {
+      "A": {
+        "name": "Chris",
+        "role": "Customer",
+        "voice": "en-US-GuyNeural"
+      },
+      "B": {
+        "name": "Amy",
+        "role": "Roadside Agent",
+        "voice": "en-US-AriaNeural"
+      }
+    },
+    "summary": "運転中にパンクした客がロードサービスに電話し、安全確認、位置情報の伝達、補償の有無を確認する二人会話。",
+    "scenario": "山道で車がパンクしたChrisが、レンタカー会社のロードサービス担当Amyに電話をかけている。",
+    "passage": [
+      {
+        "id": "s1",
+        "speaker": "B",
+        "en": "Roadside assistance, this is Amy. How can I help?",
+        "ja": "ロードサービスのAmyです。どうされましたか？",
+        "start": 0.0,
+        "end": 5.28
+      },
+      {
+        "id": "s2",
+        "speaker": "A",
+        "en": "Hi, I'm driving a rental car and I've got a flat tire.",
+        "ja": "こんにちは、レンタカーを運転中で、タイヤがパンクしました。",
+        "start": 5.28,
+        "end": 9.62
+      },
+      {
+        "id": "s3",
+        "speaker": "B",
+        "en": "I'm sorry to hear that. Are you in a safe place right now?",
+        "ja": "それは大変でしたね。今は安全な場所にいますか？",
+        "start": 9.62,
+        "end": 14.78
+      },
+      {
+        "id": "s4",
+        "speaker": "A",
+        "en": "Yes, I've pulled over on the shoulder and turned on the hazard lights.",
+        "ja": "はい、路肩に停車して、ハザードランプをつけています。",
+        "start": 14.78,
+        "end": 19.37
+      },
+      {
+        "id": "s5",
+        "speaker": "B",
+        "en": "Good.",
+        "ja": "よかったです。",
+        "start": 19.37,
+        "end": 21.24
+      },
+      {
+        "id": "s6",
+        "speaker": "B",
+        "en": "Could you give me your exact location and the license plate number?",
+        "ja": "正確な場所とナンバープレートの番号を教えていただけますか？",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 21.24,
+        "end": 25.78
+      },
+      {
+        "id": "s7",
+        "speaker": "A",
+        "en": "I'm on Route 9, about two miles past the Maple Street exit. The plate is K-L-4-8-2-9.",
+        "ja": "国道9号線で、メープル通りの出口から約2マイル先です。ナンバーはK-L-4-8-2-9です。",
+        "start": 25.78,
+        "end": 34.49
+      },
+      {
+        "id": "s8",
+        "speaker": "B",
+        "en": "Thank you. A technician will reach you within forty minutes.",
+        "ja": "ありがとうございます。40分以内に技術者が到着します。",
+        "start": 34.49,
+        "end": 39.79
+      },
+      {
+        "id": "s9",
+        "speaker": "A",
+        "en": "Will I be charged for the replacement, or is it covered by my plan?",
+        "ja": "交換費用は請求されますか、それとも私のプランで補償されますか？",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 39.79,
+        "end": 44.57
+      },
+      {
+        "id": "s10",
+        "speaker": "B",
+        "en": "It's covered by your protection plan, so there's no charge.",
+        "ja": "プロテクションプランで補償されますので、費用はかかりません。",
+        "start": 44.57,
+        "end": 49.06
+      },
+      {
+        "id": "s11",
+        "speaker": "B",
+        "en": "Please stay behind the guardrail until the technician arrives.",
+        "ja": "技術者が到着するまで、ガードレールの外側でお待ちください。",
+        "start": 49.06,
+        "end": 53.42
+      },
+      {
+        "id": "s12",
+        "speaker": "A",
+        "en": "Understood. Thank you so much for your help.",
+        "ja": "わかりました。助けてくれて本当にありがとう。",
+        "start": 53.42,
+        "end": 58.15
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "Could you give me",
+            "ja": "教えていただけますか",
+            "stress": [
+              "give"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "your exact location",
+            "ja": "正確な場所を",
+            "stress": [
+              "exact",
+              "location"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "and the license plate number?",
+            "ja": "そしてナンバープレートの番号を",
+            "stress": [
+              "license",
+              "plate",
+              "number"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "exact location",
+          "license plate number"
+        ],
+        "note": "exact location（正確な場所）と license plate number（ナンバープレート番号）は緊急連絡で必ず聞かれる情報。Could you give me ~? で簡潔に尋ねる型です。",
+        "en": "Could you give me your exact location and the license plate number?",
+        "ja": "正確な場所とナンバープレートの番号を教えていただけますか？",
+        "audioUrl": "audio/unit-34/key1.mp3",
+        "durationSec": 4.88
+      },
+      {
+        "sentenceId": "s9",
+        "chunks": [
+          {
+            "en": "Will I be charged",
+            "ja": "請求されますか",
+            "stress": [
+              "charged"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "for the replacement,",
+            "ja": "交換について",
+            "stress": [
+              "replacement"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "or is it covered",
+            "ja": "それとも補償されますか",
+            "stress": [
+              "covered"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "by my plan?",
+            "ja": "私のプランで",
+            "stress": [
+              "plan"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "be charged for",
+          "replacement",
+          "covered by"
+        ],
+        "note": "Will I be charged for ~?（〜は請求されますか）と be covered by ~（〜で補償される）は、費用負担を確認する必須フレーズ。A or B? の形で一度に確認できます。",
+        "en": "Will I be charged for the replacement, or is it covered by my plan?",
+        "ja": "交換費用は請求されますか、それとも私のプランで補償されますか？",
+        "audioUrl": "audio/unit-34/key2.mp3",
+        "durationSec": 5.12
+      }
+    ],
+    "wordCount": 127,
+    "durationSec": 58,
+    "audioUrl": "audio/unit-34/full.mp3"
+  },
+  {
+    "id": "unit-35",
+    "title": "返却時の追加料金の確認と領収書の依頼",
+    "titleEn": "Returning the Car and Settling the Bill",
+    "category": "Rental Car",
+    "level": "B2",
+    "voice": "en-US-JennyNeural",
+    "dialogue": true,
+    "speakers": {
+      "A": {
+        "name": "Nina",
+        "role": "Rental Agent",
+        "voice": "en-US-JennyNeural"
+      },
+      "B": {
+        "name": "Paul",
+        "role": "Customer",
+        "voice": "en-US-AndrewNeural"
+      }
+    },
+    "summary": "返却時に燃料不足を指摘された客が給油の領収書で説明して追加料金を取り消してもらい、明細付き領収書を依頼する二人会話。",
+    "scenario": "旅行を終えた客のPaulが、返却カウンターでスタッフのNinaと車の状態と請求内容を確認している。",
+    "passage": [
+      {
+        "id": "s1",
+        "speaker": "A",
+        "en": "Welcome back! Let's take a look at the car together.",
+        "ja": "おかえりなさい！一緒に車の状態を確認しましょう。",
+        "start": 0.0,
+        "end": 4.78
+      },
+      {
+        "id": "s2",
+        "speaker": "B",
+        "en": "Sure. It was a great trip, and the car ran perfectly.",
+        "ja": "はい。素晴らしい旅でしたし、車も完璧に走りました。",
+        "start": 4.78,
+        "end": 9.12
+      },
+      {
+        "id": "s3",
+        "speaker": "A",
+        "en": "Glad to hear that. The fuel tank looks a little low, though.",
+        "ja": "それはよかったです。ただ、燃料タンクが少し少ないようです。",
+        "start": 9.12,
+        "end": 14.64
+      },
+      {
+        "id": "s4",
+        "speaker": "B",
+        "en": "Really? I filled it up yesterday evening, and I kept the receipt.",
+        "ja": "本当ですか？昨日の夕方に満タンにして、レシートも取ってあります。",
+        "start": 14.64,
+        "end": 19.15
+      },
+      {
+        "id": "s5",
+        "speaker": "A",
+        "en": "That would help. Could I see it, please?",
+        "ja": "それは助かります。見せていただけますか？",
+        "start": 19.15,
+        "end": 23.5
+      },
+      {
+        "id": "s6",
+        "speaker": "B",
+        "en": "Here it is. It shows a full tank at a station about five miles from here.",
+        "ja": "こちらです。ここから約5マイルのスタンドで満タンにした記録です。",
+        "start": 23.5,
+        "end": 28.42
+      },
+      {
+        "id": "s7",
+        "speaker": "A",
+        "en": "That explains it. The gauge can read slightly low after a long drive.",
+        "ja": "それで納得です。長距離を走った後は、燃料計が少し低く表示されることがあります。",
+        "start": 28.42,
+        "end": 34.56
+      },
+      {
+        "id": "s8",
+        "speaker": "A",
+        "en": "I'll remove the refueling charge from your bill.",
+        "ja": "請求から給油手数料を取り消しておきます。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 34.56,
+        "end": 37.9
+      },
+      {
+        "id": "s9",
+        "speaker": "B",
+        "en": "Thanks.",
+        "ja": "ありがとう。",
+        "start": 37.9,
+        "end": 39.77
+      },
+      {
+        "id": "s10",
+        "speaker": "B",
+        "en": "Could I get an itemized receipt for my expense report?",
+        "ja": "経費精算用に、明細付きの領収書をもらえますか？",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 39.77,
+        "end": 42.91
+      },
+      {
+        "id": "s11",
+        "speaker": "A",
+        "en": "Of course. I'll email it to you in a few minutes.",
+        "ja": "もちろんです。数分でメールでお送りします。",
+        "start": 42.91,
+        "end": 47.74
+      },
+      {
+        "id": "s12",
+        "speaker": "B",
+        "en": "Perfect. Thanks for making this so easy.",
+        "ja": "完璧です。スムーズに対応してくれてありがとう。",
+        "start": 47.74,
+        "end": 50.9
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s8",
+        "chunks": [
+          {
+            "en": "I'll remove",
+            "ja": "取り消しておきます",
+            "stress": [
+              "remove"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "the refueling charge",
+            "ja": "給油手数料を",
+            "stress": [
+              "refueling",
+              "charge"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "from your bill.",
+            "ja": "請求から",
+            "stress": [
+              "bill"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "remove",
+          "refueling charge",
+          "bill"
+        ],
+        "note": "remove A from the bill（請求からAを外す）は、料金の訂正を伝える接客の定番。I'll ~ で即座に対応する姿勢を示せます。",
+        "en": "I'll remove the refueling charge from your bill.",
+        "ja": "請求から給油手数料を取り消しておきます。",
+        "audioUrl": "audio/unit-35/key1.mp3",
+        "durationSec": 3.68
+      },
+      {
+        "sentenceId": "s10",
+        "chunks": [
+          {
+            "en": "Could I get",
+            "ja": "いただけますか",
+            "stress": [
+              "get"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "an itemized receipt",
+            "ja": "明細付きの領収書を",
+            "stress": [
+              "itemized",
+              "receipt"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "for my expense report?",
+            "ja": "経費精算のために",
+            "stress": [
+              "expense",
+              "report"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "itemized receipt",
+          "expense report"
+        ],
+        "note": "itemized receipt（明細付き領収書）と expense report（経費精算書）は出張・ビジネス利用で必須の語彙。Could I get ~? は店頭での丁寧な依頼の基本形です。",
+        "en": "Could I get an itemized receipt for my expense report?",
+        "ja": "経費精算用に、明細付きの領収書をもらえますか？",
+        "audioUrl": "audio/unit-35/key2.mp3",
+        "durationSec": 3.52
+      }
+    ],
+    "wordCount": 119,
+    "durationSec": 51,
+    "audioUrl": "audio/unit-35/full.mp3"
   }
 ];
