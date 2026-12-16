@@ -59,6 +59,28 @@ CEFR ${cleanLevel}（自然で実務的、無駄に難しすぎず会議でそ�
     }
     return trimmed;
   }
+  // Geminiが出力しがちな別キー・別形式（文字列・文字列配列・会話形式）を passage 配列に正規化する
+  function resolvePassage(parsed) {
+    const candidates = ["passage", "Passage", "sentences", "lines", "dialogue", "conversation", "script", "text"];
+    for (const key of candidates) {
+      let v = parsed[key];
+      if (v === undefined || v === null) continue;
+      if (typeof v === "string") {
+        const parts = v.match(/[^.!?]+[.!?]+["')\]]*|[^.!?]+$/g) || [];
+        v = parts.map((t) => t.trim()).filter(Boolean);
+      }
+      if (Array.isArray(v) && v.length) {
+        return v.map((item) => {
+          if (typeof item === "string") return { en: item };
+          if (item && typeof item === "object") {
+            return { ...item, en: item.en ?? item.text ?? item.english ?? item.sentence ?? item.line };
+          }
+          return item;
+        });
+      }
+    }
+    return null;
+  }
 
   function validateAndNormalizeUnit(rawText) {
     const jsonStr = extractJsonString(rawText);
@@ -75,24 +97,32 @@ CEFR ${cleanLevel}（自然で実務的、無駄に難しすぎず会議でそ�
     if (!parsed.title || typeof parsed.title !== "string") {
       throw new Error("`title`（日本語タイトル）が必要です。");
     }
-    if (!Array.isArray(parsed.passage) || parsed.passage.length < 3) {
-      throw new Error("`passage` には3文以上の配列が必要です。");
+    const rawPassage = resolvePassage(parsed);
+    if (!rawPassage || rawPassage.length < 3) {
+      const found = Object.keys(parsed).join(", ") || "（なし）";
+      const n = rawPassage ? rawPassage.length : 0;
+      throw new Error(
+        `\`passage\` には3文以上の配列が必要です（検出された文数: ${n}）。貼り付けたJSONのキー: ${found}。` +
+          "Geminiの出力全体（{ から } まで）が途中で切れていないか、passage が空でないかを確認してください。"
+      );
     }
     if (!Array.isArray(parsed.keySentences) || parsed.keySentences.length < 1) {
       throw new Error("`keySentences` に1〜2文の重要センテンス配列が必要です。");
     }
 
-    const passage = parsed.passage.map((s, idx) => {
+    const passage = rawPassage.map((s, idx) => {
       if (!s.en || typeof s.en !== "string") {
         throw new Error(`passage[${idx}] に英語テキスト (en) がありません。`);
       }
-      return {
+      const item = {
         id: s.id || `s${idx + 1}`,
         en: s.en.trim(),
         ja: (s.ja || "").trim(),
         isKey: Boolean(s.isKey),
         keyIndex: typeof s.keyIndex === "number" ? s.keyIndex : undefined,
       };
+      if (s.speaker) item.speaker = String(s.speaker);
+      return item;
     });
 
     const keySentences = parsed.keySentences.slice(0, 2).map((ks, idx) => {
@@ -148,6 +178,7 @@ CEFR ${cleanLevel}（自然で実務的、無駄に難しすぎず会議でそ�
       audioUrl: parsed.audioUrl || null,
       passage,
       keySentences,
+      ...(parsed.dialogue === true && parsed.speakers ? { dialogue: true, speakers: parsed.speakers } : {}),
       isCustom: true,
     };
   }
