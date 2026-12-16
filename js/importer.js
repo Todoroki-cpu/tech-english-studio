@@ -83,6 +83,11 @@ CEFR ${cleanLevel}（自然で実務的、無駄に難しすぎず会議でそ�
   }
 
   function validateAndNormalizeUnit(rawText) {
+    if (/【出力JSONスキーマ】|【設計ルール】|あなたは英語教育と/.test(rawText || "")) {
+      throw new Error(
+        "貼り付けられたのはプロンプト（指示文）です。このプロンプトをGeminiに貼り付けて実行し、Geminiが出力したJSON（{ から } まで）をここに貼り付けてください。"
+      );
+    }
     const jsonStr = extractJsonString(rawText);
     let parsed;
     try {
