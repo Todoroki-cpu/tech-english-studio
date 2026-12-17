@@ -30,6 +30,9 @@
     "Global Sync": "海外拠点連携",
     Dialogue: "二人会話 (Dialogue)",
     "Rental Car": "レンタカー (Rental Car)",
+    "Camera Sensor": "カメラセンサ (Camera)",
+    LiDAR: "LiDAR",
+    "Computer Vision": "コンピュータビジョン (CV)",
   };
 
   function formatCategoryLabel(cat) {

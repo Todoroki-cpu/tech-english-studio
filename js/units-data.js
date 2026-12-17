@@ -6584,5 +6584,2033 @@ window.SEED_UNITS = [
     "wordCount": 119,
     "durationSec": 51,
     "audioUrl": "audio/unit-35/full.mp3"
+  },
+  {
+    "id": "unit-36",
+    "title": "検査用カメラセンサの選定",
+    "titleEn": "Selecting a Camera Sensor",
+    "category": "Camera Sensor",
+    "level": "B2",
+    "voice": "en-US-AndrewNeural",
+    "summary": "工場の強い明暗差に対応するため、ダイナミックレンジを重視して3機種のセンサから1つを推薦する場面。",
+    "scenario": "エンジニアが新しい検査システム向けに、カメラセンサの比較結果をチームに報告している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Let me walk you through our camera sensor comparison for the new inspection system.",
+        "ja": "新しい検査システム向けのカメラセンサ比較について説明します。",
+        "start": 0.1,
+        "end": 4.66
+      },
+      {
+        "id": "s2",
+        "en": "We evaluated three candidates, focusing on dynamic range, noise, and cost.",
+        "ja": "ダイナミックレンジ、ノイズ、コストに注目して3つの候補を評価しました。",
+        "start": 4.61,
+        "end": 10.36
+      },
+      {
+        "id": "s3",
+        "en": "Our factory has harsh lighting, with bright welding flashes next to dark corners.",
+        "ja": "当社の工場は照明条件が厳しく、明るい溶接の閃光のすぐ隣に暗い隅があります。",
+        "start": 10.36,
+        "end": 15.29
+      },
+      {
+        "id": "s4",
+        "en": "In those conditions, a sensor with low dynamic range loses detail in both highlights and shadows.",
+        "ja": "そのような条件では、ダイナミックレンジの低いセンサは明部も暗部も細部が失われます。",
+        "start": 15.29,
+        "end": 21.69
+      },
+      {
+        "id": "s5",
+        "en": "Sensor B delivers one hundred and twenty decibels of dynamic range, which handles that contrast comfortably.",
+        "ja": "センサBは120デシベルのダイナミックレンジがあり、その明暗差を余裕で処理できます。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 21.69,
+        "end": 28.21
+      },
+      {
+        "id": "s6",
+        "en": "It costs about thirty percent more than Sensor A.",
+        "ja": "センサAよりコストは約30%高くなります。",
+        "start": 28.21,
+        "end": 31.37
+      },
+      {
+        "id": "s7",
+        "en": "I recommend Sensor B, because missed defects are far more expensive than a higher unit price.",
+        "ja": "センサBを推薦します。見逃した不良のほうが、高い単価よりはるかにコストがかかるからです。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 31.37,
+        "end": 37.12
+      },
+      {
+        "id": "s8",
+        "en": "We will confirm this with a two-week trial on the actual production line.",
+        "ja": "実際の生産ラインで2週間の試験を行い、これを確認します。",
+        "start": 37.12,
+        "end": 41.29
+      },
+      {
+        "id": "s9",
+        "en": "If the results match the datasheet, we can place the order next month.",
+        "ja": "結果がデータシートと一致すれば、来月に発注できます。",
+        "start": 41.29,
+        "end": 45.48
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s5",
+        "chunks": [
+          {
+            "en": "Sensor B delivers",
+            "ja": "センサBは備えています",
+            "stress": [
+              "Sensor",
+              "delivers"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "one hundred and twenty decibels",
+            "ja": "120デシベルの",
+            "stress": [
+              "hundred",
+              "twenty",
+              "decibels"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "of dynamic range,",
+            "ja": "ダイナミックレンジを",
+            "stress": [
+              "dynamic",
+              "range"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "which handles that contrast comfortably.",
+            "ja": "その明暗差を余裕で処理できます",
+            "stress": [
+              "handles",
+              "contrast",
+              "comfortably"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "Sensor B",
+          "dynamic range",
+          "handles contrast",
+          "comfortably"
+        ],
+        "note": "dynamic range（ダイナミックレンジ）は明暗差を一度に捉える能力で、センサ選定の最重要指標。handle ~ comfortably（〜を余裕でこなす）で性能の余力を伝えられます。",
+        "en": "Sensor B delivers one hundred and twenty decibels of dynamic range, which handles that contrast comfortably.",
+        "ja": "センサBは120デシベルのダイナミックレンジがあり、その明暗差を余裕で処理できます。",
+        "audioUrl": "audio/unit-36/key1.mp3",
+        "durationSec": 7.03
+      },
+      {
+        "sentenceId": "s7",
+        "chunks": [
+          {
+            "en": "I recommend Sensor B,",
+            "ja": "センサBを推薦します",
+            "stress": [
+              "recommend",
+              "Sensor"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "because missed defects",
+            "ja": "なぜなら見逃した不良は",
+            "stress": [
+              "missed",
+              "defects"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "are far more expensive",
+            "ja": "はるかに高くつくからです",
+            "stress": [
+              "far",
+              "expensive"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "than a higher unit price.",
+            "ja": "高い単価よりも",
+            "stress": [
+              "higher",
+              "unit",
+              "price"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "recommend",
+          "missed defects",
+          "far more expensive",
+          "unit price"
+        ],
+        "note": "I recommend ~, because ... は結論＋理由の型。far more ~ than ... で比較を強調し、コスト増の説得に使えます。",
+        "en": "I recommend Sensor B, because missed defects are far more expensive than a higher unit price.",
+        "ja": "センサBを推薦します。見逃した不良のほうが、高い単価よりはるかにコストがかかるからです。",
+        "audioUrl": "audio/unit-36/key2.mp3",
+        "durationSec": 6.26
+      }
+    ],
+    "wordCount": 121,
+    "durationSec": 46,
+    "audioUrl": "audio/unit-36/full.mp3"
+  },
+  {
+    "id": "unit-37",
+    "title": "ローリングシャッターによる像の歪み",
+    "titleEn": "Rolling Shutter vs. Global Shutter",
+    "category": "Camera Sensor",
+    "level": "B2",
+    "voice": "en-US-GuyNeural",
+    "dialogue": true,
+    "speakers": {
+      "A": {
+        "name": "Alex",
+        "role": "Vision Engineer",
+        "voice": "en-US-GuyNeural"
+      },
+      "B": {
+        "name": "Maria",
+        "role": "Sensor Specialist",
+        "voice": "en-US-JennyNeural"
+      }
+    },
+    "summary": "コンベア上の箱が傾いて写る原因がローリングシャッターだと特定し、グローバルシャッターへの変更を検討する二人会話。",
+    "scenario": "ビジョンエンジニアのAlexが、センサ担当のMariaにコンベアカメラの画像歪みを相談している。",
+    "passage": [
+      {
+        "id": "s1",
+        "speaker": "A",
+        "en": "Maria, the images from the conveyor camera look distorted.",
+        "ja": "Maria、コンベアのカメラ画像が歪んで見えるんです。",
+        "start": 0.0,
+        "end": 4.51
+      },
+      {
+        "id": "s2",
+        "speaker": "B",
+        "en": "Distorted how? Are the boxes skewed?",
+        "ja": "どんなふうに？箱が傾いていますか？",
+        "start": 4.51,
+        "end": 8.62
+      },
+      {
+        "id": "s3",
+        "speaker": "A",
+        "en": "Yes, they lean to one side whenever the belt moves quickly.",
+        "ja": "はい、ベルトが速く動くたびに、片側に傾きます。",
+        "start": 8.62,
+        "end": 12.91
+      },
+      {
+        "id": "s4",
+        "speaker": "B",
+        "en": "That sounds like a rolling shutter effect.",
+        "ja": "それはローリングシャッター効果のようですね。",
+        "start": 12.91,
+        "end": 16.15
+      },
+      {
+        "id": "s5",
+        "speaker": "A",
+        "en": "Right, since the sensor reads the image line by line.",
+        "ja": "確かに、センサが画像を1行ずつ読み出しますからね。",
+        "start": 16.15,
+        "end": 20.3
+      },
+      {
+        "id": "s6",
+        "speaker": "B",
+        "en": "That makes sense.",
+        "ja": "納得です。",
+        "start": 20.3,
+        "end": 22.49
+      },
+      {
+        "id": "s7",
+        "speaker": "B",
+        "en": "A global shutter exposes every pixel at the same time, so fast motion stays sharp.",
+        "ja": "グローバルシャッターはすべての画素を同時に露光するので、速い動きもくっきり写ります。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 22.49,
+        "end": 29.02
+      },
+      {
+        "id": "s8",
+        "speaker": "A",
+        "en": "But those sensors usually have lower sensitivity, don't they?",
+        "ja": "でも、そういうセンサは通常、感度が低いですよね？",
+        "start": 29.02,
+        "end": 33.58
+      },
+      {
+        "id": "s9",
+        "speaker": "B",
+        "en": "A little, but we can compensate with stronger lighting.",
+        "ja": "少しだけですが、より強い照明で補えます。",
+        "start": 33.58,
+        "end": 37.63
+      },
+      {
+        "id": "s10",
+        "speaker": "A",
+        "en": "Could you share a shortlist of global shutter models before our Friday review?",
+        "ja": "金曜のレビューまでに、グローバルシャッター機種の候補リストを共有してもらえますか？",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 37.63,
+        "end": 42.72
+      },
+      {
+        "id": "s11",
+        "speaker": "B",
+        "en": "Sure, I'll send it this afternoon.",
+        "ja": "もちろん、今日の午後に送ります。",
+        "start": 42.72,
+        "end": 45.77
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s7",
+        "chunks": [
+          {
+            "en": "A global shutter exposes",
+            "ja": "グローバルシャッターは露光します",
+            "stress": [
+              "global",
+              "shutter",
+              "exposes"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "every pixel at the same time,",
+            "ja": "すべての画素を同時に",
+            "stress": [
+              "every",
+              "pixel",
+              "same",
+              "time"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "so fast motion stays sharp.",
+            "ja": "だから速い動きもくっきり保たれます",
+            "stress": [
+              "fast",
+              "motion",
+              "sharp"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "global shutter",
+          "every pixel",
+          "same time",
+          "stays sharp"
+        ],
+        "note": "global shutter（全画素同時露光）と rolling shutter（行ごとの順次露光）の違いは、動く対象を撮る際の基本知識。so ~ stays sharp で結果を簡潔に述べられます。",
+        "en": "A global shutter exposes every pixel at the same time, so fast motion stays sharp.",
+        "ja": "グローバルシャッターはすべての画素を同時に露光するので、速い動きもくっきり写ります。",
+        "audioUrl": "audio/unit-37/key1.mp3",
+        "durationSec": 6.86
+      },
+      {
+        "sentenceId": "s10",
+        "chunks": [
+          {
+            "en": "Could you share a shortlist",
+            "ja": "候補リストを共有していただけますか",
+            "stress": [
+              "share",
+              "shortlist"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "of global shutter models",
+            "ja": "グローバルシャッター機種の",
+            "stress": [
+              "global",
+              "shutter",
+              "models"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "before our Friday review?",
+            "ja": "金曜のレビューの前に",
+            "stress": [
+              "Friday",
+              "review"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "share a shortlist",
+          "global shutter models",
+          "Friday review"
+        ],
+        "note": "shortlist（絞り込んだ候補リスト）は選定業務の頻出語。Could you ~ before ...? で期限付きの依頼を丁寧に伝えられます。",
+        "en": "Could you share a shortlist of global shutter models before our Friday review?",
+        "ja": "金曜のレビューまでに、グローバルシャッター機種の候補リストを共有してもらえますか？",
+        "audioUrl": "audio/unit-37/key2.mp3",
+        "durationSec": 5.44
+      }
+    ],
+    "wordCount": 98,
+    "durationSec": 46,
+    "audioUrl": "audio/unit-37/full.mp3"
+  },
+  {
+    "id": "unit-38",
+    "title": "低照度画質とノイズのトレードオフ",
+    "titleEn": "Low-Light Image Quality Trade-offs",
+    "category": "Camera Sensor",
+    "level": "B2",
+    "voice": "en-US-AriaNeural",
+    "summary": "暗所の画像ノイズに対し、ゲインを上げる代わりに露光時間を延ばす方針と、そのトレードオフを報告する場面。",
+    "scenario": "画質評価の担当者が、低照度テストの結果と対策案をチームに共有している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Today I'd like to share the results of our low-light image quality test.",
+        "ja": "本日は、低照度での画質テストの結果を共有します。",
+        "start": 0.1,
+        "end": 5.13
+      },
+      {
+        "id": "s2",
+        "en": "We captured the same scene at five illumination levels, from bright office light to near darkness.",
+        "ja": "明るいオフィス照明からほぼ暗闇まで、5段階の照度で同じシーンを撮影しました。",
+        "start": 5.08,
+        "end": 11.73
+      },
+      {
+        "id": "s3",
+        "en": "At ten lux, the image noise becomes clearly visible, especially in flat gray areas.",
+        "ja": "10ルクスでは、特に平坦なグレー部分で画像ノイズがはっきり見えるようになります。",
+        "start": 11.73,
+        "end": 18.39
+      },
+      {
+        "id": "s4",
+        "en": "Increasing the gain made the picture brighter, but it also amplified the noise.",
+        "ja": "ゲインを上げると画像は明るくなりましたが、ノイズも増幅されました。",
+        "start": 18.39,
+        "end": 23.94
+      },
+      {
+        "id": "s5",
+        "en": "Instead of raising the gain further, we should extend the exposure time within the motion limit.",
+        "ja": "ゲインをさらに上げるのではなく、動きの許容範囲内で露光時間を延ばすべきです。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 23.94,
+        "end": 30.19
+      },
+      {
+        "id": "s6",
+        "en": "Our tests show that this keeps the signal-to-noise ratio above the target.",
+        "ja": "テストの結果、この方法でSN比を目標値以上に保てることがわかりました。",
+        "start": 30.19,
+        "end": 35.47
+      },
+      {
+        "id": "s7",
+        "en": "The trade-off is slightly more motion blur, which we can accept on a slow line.",
+        "ja": "トレードオフは動きボケがやや増えることですが、低速のラインでは許容できます。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 35.47,
+        "end": 40.86
+      },
+      {
+        "id": "s8",
+        "en": "With these settings, text on the labels remains readable even at five lux.",
+        "ja": "この設定なら、5ルクスでもラベルの文字は読み取れます。",
+        "start": 40.86,
+        "end": 46.37
+      },
+      {
+        "id": "s9",
+        "en": "I'll document the final parameters and share them by the end of the week.",
+        "ja": "最終パラメータを文書化して、週末までに共有します。",
+        "start": 46.37,
+        "end": 51.26
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s5",
+        "chunks": [
+          {
+            "en": "Instead of raising",
+            "ja": "上げる代わりに",
+            "stress": [
+              "Instead",
+              "raising"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "the gain further,",
+            "ja": "ゲインをさらに",
+            "stress": [
+              "gain",
+              "further"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "we should extend",
+            "ja": "延ばすべきです",
+            "stress": [
+              "extend"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "the exposure time",
+            "ja": "露光時間を",
+            "stress": [
+              "exposure",
+              "time"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "within the motion limit.",
+            "ja": "動きの許容範囲内で",
+            "stress": [
+              "motion",
+              "limit"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "instead of",
+          "gain",
+          "extend exposure time",
+          "motion limit"
+        ],
+        "note": "Instead of ~ing, we should ... は代替案を提案する基本構文。gain（ゲイン）と exposure time（露光時間）は画質調整の核心用語です。",
+        "en": "Instead of raising the gain further, we should extend the exposure time within the motion limit.",
+        "ja": "ゲインをさらに上げるのではなく、動きの許容範囲内で露光時間を延ばすべきです。",
+        "audioUrl": "audio/unit-38/key1.mp3",
+        "durationSec": 6.7
+      },
+      {
+        "sentenceId": "s7",
+        "chunks": [
+          {
+            "en": "The trade-off",
+            "ja": "トレードオフは",
+            "stress": [
+              "trade-off"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "is slightly more motion blur,",
+            "ja": "動きボケがやや増えることです",
+            "stress": [
+              "slightly",
+              "motion",
+              "blur"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "which we can accept",
+            "ja": "それは許容できます",
+            "stress": [
+              "accept"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "on a slow line.",
+            "ja": "低速のラインでは",
+            "stress": [
+              "slow",
+              "line"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "trade-off",
+          "motion blur",
+          "accept",
+          "slow line"
+        ],
+        "note": "The trade-off is ~ は、利点だけでなく代償も正直に伝える表現。which we can accept で許容範囲を明確にし、合意形成を後押しします。",
+        "en": "The trade-off is slightly more motion blur, which we can accept on a slow line.",
+        "ja": "トレードオフは動きボケがやや増えることですが、低速のラインでは許容できます。",
+        "audioUrl": "audio/unit-38/key2.mp3",
+        "durationSec": 5.85
+      }
+    ],
+    "wordCount": 126,
+    "durationSec": 52,
+    "audioUrl": "audio/unit-38/full.mp3"
+  },
+  {
+    "id": "unit-39",
+    "title": "レンズ交換後のカメラ再キャリブレーション",
+    "titleEn": "Recalibrating After a Lens Change",
+    "category": "Camera Sensor",
+    "level": "B2",
+    "voice": "en-US-AndrewNeural",
+    "dialogue": true,
+    "speakers": {
+      "A": {
+        "name": "Ken",
+        "role": "Vision Engineer",
+        "voice": "en-US-AndrewNeural"
+      },
+      "B": {
+        "name": "Sara",
+        "role": "Calibration Lead",
+        "voice": "en-US-AriaNeural"
+      }
+    },
+    "summary": "レンズ交換後に距離測定がずれる原因が内部パラメータの未更新だと気づき、再キャリブレーションの手順と合格基準を確認する二人会話。",
+    "scenario": "エンジニアのKenが、キャリブレーション担当のSaraに深度測定のずれを相談している。",
+    "passage": [
+      {
+        "id": "s1",
+        "speaker": "A",
+        "en": "Sara, do you have a minute? The depth measurements are off by a few millimeters.",
+        "ja": "Sara、少しいいですか？深度の測定が数ミリずれているんです。",
+        "start": 0.0,
+        "end": 5.18
+      },
+      {
+        "id": "s2",
+        "speaker": "B",
+        "en": "Have you checked the camera calibration recently?",
+        "ja": "最近、カメラのキャリブレーションは確認しましたか？",
+        "start": 5.18,
+        "end": 8.74
+      },
+      {
+        "id": "s3",
+        "speaker": "A",
+        "en": "Not since we replaced the lens last month.",
+        "ja": "先月レンズを交換してからは、していません。",
+        "start": 8.74,
+        "end": 11.47
+      },
+      {
+        "id": "s4",
+        "speaker": "B",
+        "en": "That could be the cause.",
+        "ja": "それが原因かもしれませんね。",
+        "start": 11.47,
+        "end": 13.85
+      },
+      {
+        "id": "s5",
+        "speaker": "B",
+        "en": "Whenever we change a lens, we need to recalibrate the intrinsic parameters.",
+        "ja": "レンズを変えるたびに、内部パラメータを再キャリブレーションする必要があります。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 13.85,
+        "end": 19.63
+      },
+      {
+        "id": "s6",
+        "speaker": "A",
+        "en": "Right. I'll print the checkerboard and capture about twenty images.",
+        "ja": "そうですね。チェッカーボードを印刷して、約20枚撮影します。",
+        "start": 19.63,
+        "end": 24.05
+      },
+      {
+        "id": "s7",
+        "speaker": "B",
+        "en": "Make sure to cover the corners of the frame, and vary the angle.",
+        "ja": "フレームの隅まで必ずカバーして、角度も変えてください。",
+        "start": 24.05,
+        "end": 28.61
+      },
+      {
+        "id": "s8",
+        "speaker": "A",
+        "en": "Got it.",
+        "ja": "わかりました。",
+        "start": 28.61,
+        "end": 30.48
+      },
+      {
+        "id": "s9",
+        "speaker": "A",
+        "en": "What reprojection error should we aim for to consider it acceptable?",
+        "ja": "合格とみなすには、再投影誤差をどのくらいにすればいいですか？",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 30.48,
+        "end": 34.27
+      },
+      {
+        "id": "s10",
+        "speaker": "B",
+        "en": "Below half a pixel is usually fine for this application.",
+        "ja": "この用途なら、通常は0.5ピクセル未満で問題ありません。",
+        "start": 34.27,
+        "end": 38.76
+      },
+      {
+        "id": "s11",
+        "speaker": "A",
+        "en": "Great, I'll run it this afternoon and send you the report.",
+        "ja": "了解です、午後に実施してレポートを送ります。",
+        "start": 38.76,
+        "end": 42.58
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s5",
+        "chunks": [
+          {
+            "en": "Whenever we change a lens,",
+            "ja": "レンズを変えるたびに",
+            "stress": [
+              "Whenever",
+              "change",
+              "lens"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "we need to recalibrate",
+            "ja": "再キャリブレーションが必要です",
+            "stress": [
+              "recalibrate"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "the intrinsic parameters.",
+            "ja": "内部パラメータを",
+            "stress": [
+              "intrinsic",
+              "parameters"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "change a lens",
+          "recalibrate",
+          "intrinsic parameters"
+        ],
+        "note": "intrinsic parameters（内部パラメータ：焦点距離や歪み係数）は、レンズやセンサを変えたら必ず再推定が必要。Whenever ~, we need to ... は社内ルールの説明に便利です。",
+        "en": "Whenever we change a lens, we need to recalibrate the intrinsic parameters.",
+        "ja": "レンズを変えるたびに、内部パラメータを再キャリブレーションする必要があります。",
+        "audioUrl": "audio/unit-39/key1.mp3",
+        "durationSec": 6.12
+      },
+      {
+        "sentenceId": "s9",
+        "chunks": [
+          {
+            "en": "What reprojection error",
+            "ja": "どのくらいの再投影誤差を",
+            "stress": [
+              "reprojection",
+              "error"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "should we aim for",
+            "ja": "目標にすべきですか",
+            "stress": [
+              "aim"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "to consider it acceptable?",
+            "ja": "合格とみなすために",
+            "stress": [
+              "consider",
+              "acceptable"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "reprojection error",
+          "aim for",
+          "acceptable"
+        ],
+        "note": "reprojection error（再投影誤差）はキャリブレーション品質の標準指標。aim for ~（〜を目標にする）で合格基準を具体的に尋ねられます。",
+        "en": "What reprojection error should we aim for to consider it acceptable?",
+        "ja": "合格とみなすには、再投影誤差をどのくらいにすればいいですか？",
+        "audioUrl": "audio/unit-39/key2.mp3",
+        "durationSec": 4.17
+      }
+    ],
+    "wordCount": 104,
+    "durationSec": 43,
+    "audioUrl": "audio/unit-39/full.mp3"
+  },
+  {
+    "id": "unit-40",
+    "title": "屋外ロボット向けLiDARの比較評価",
+    "titleEn": "Comparing LiDAR Options",
+    "category": "LiDAR",
+    "level": "B2",
+    "voice": "en-US-BrianNeural",
+    "summary": "屋外配送ロボット向けに、波長の異なる2機種のLiDARを比較し、太陽光耐性を重視して機種Yを推薦する場面。",
+    "scenario": "エンジニアが調達前の評価結果を、チームに要約して報告している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Let me summarize our evaluation of the LiDAR options for the outdoor delivery robot.",
+        "ja": "屋外配送ロボット向けLiDARの選択肢について、評価結果をまとめます。",
+        "start": 0.1,
+        "end": 5.51
+      },
+      {
+        "id": "s2",
+        "en": "The key requirements are a detection range of at least fifty meters and reliable performance in rain.",
+        "ja": "主な要件は、50メートル以上の検出距離と、雨の中でも安定した性能です。",
+        "start": 5.46,
+        "end": 11.33
+      },
+      {
+        "id": "s3",
+        "en": "Model X uses a nine hundred and five nanometer laser, which is affordable but sensitive to bright sunlight.",
+        "ja": "機種Xは905ナノメートルのレーザーを使い、安価ですが強い日光の影響を受けやすいです。",
+        "start": 11.33,
+        "end": 18.12
+      },
+      {
+        "id": "s4",
+        "en": "Model Y uses a fifteen hundred and fifty nanometer laser, which allows higher power while remaining eye-safe.",
+        "ja": "機種Yは1550ナノメートルのレーザーで、目に安全なまま高い出力を出せます。",
+        "start": 18.12,
+        "end": 24.78
+      },
+      {
+        "id": "s5",
+        "en": "Because the robot operates outdoors, we should prioritize sunlight immunity over the initial price.",
+        "ja": "ロボットは屋外で動作するので、初期価格よりも日光への耐性を優先すべきです。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 24.78,
+        "end": 30.86
+      },
+      {
+        "id": "s6",
+        "en": "In our tests, Model Y detected dark objects at sixty meters, while Model X lost them at forty.",
+        "ja": "テストでは、機種Yは60メートル先の暗い物体を検出しましたが、機種Xは40メートルで見失いました。",
+        "start": 30.86,
+        "end": 37.26
+      },
+      {
+        "id": "s7",
+        "en": "I suggest we move forward with Model Y and negotiate volume pricing with the supplier.",
+        "ja": "機種Yで進めて、サプライヤーと数量割引を交渉することを提案します。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 37.26,
+        "end": 42.64
+      },
+      {
+        "id": "s8",
+        "en": "We should also request a sample unit to verify performance in heavy rain.",
+        "ja": "豪雨での性能を確認するため、サンプル機の提供も依頼すべきです。",
+        "start": 42.64,
+        "end": 47.6
+      },
+      {
+        "id": "s9",
+        "en": "I'll share the full test report with the team by tomorrow morning.",
+        "ja": "テストレポートの全文を、明日の朝までにチームへ共有します。",
+        "start": 47.6,
+        "end": 51.22
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s5",
+        "chunks": [
+          {
+            "en": "Because the robot operates outdoors,",
+            "ja": "ロボットは屋外で動くので",
+            "stress": [
+              "robot",
+              "outdoors"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "we should prioritize",
+            "ja": "優先すべきです",
+            "stress": [
+              "prioritize"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "sunlight immunity",
+            "ja": "日光への耐性を",
+            "stress": [
+              "sunlight",
+              "immunity"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "over the initial price.",
+            "ja": "初期価格よりも",
+            "stress": [
+              "initial",
+              "price"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "operates outdoors",
+          "prioritize",
+          "sunlight immunity",
+          "initial price"
+        ],
+        "note": "prioritize A over B（BよりAを優先する）は選定理由を説明する決め手の構文。sunlight immunity（太陽光耐性）は屋外LiDARの重要な評価軸です。",
+        "en": "Because the robot operates outdoors, we should prioritize sunlight immunity over the initial price.",
+        "ja": "ロボットは屋外で動作するので、初期価格よりも日光への耐性を優先すべきです。",
+        "audioUrl": "audio/unit-40/key1.mp3",
+        "durationSec": 6.58
+      },
+      {
+        "sentenceId": "s7",
+        "chunks": [
+          {
+            "en": "I suggest we move forward",
+            "ja": "進めることを提案します",
+            "stress": [
+              "suggest",
+              "forward"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "with Model Y",
+            "ja": "機種Yで",
+            "stress": [
+              "Model",
+              "Y"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "and negotiate volume pricing",
+            "ja": "そして数量割引を交渉します",
+            "stress": [
+              "negotiate",
+              "volume",
+              "pricing"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "with the supplier.",
+            "ja": "サプライヤーと",
+            "stress": [
+              "supplier"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "move forward",
+          "Model Y",
+          "volume pricing",
+          "supplier"
+        ],
+        "note": "move forward with ~（〜で進める）は決定を促す定番表現。volume pricing（数量割引価格）を添えると、次の調達アクションまで示せます。",
+        "en": "I suggest we move forward with Model Y and negotiate volume pricing with the supplier.",
+        "ja": "機種Yで進めて、サプライヤーと数量割引を交渉することを提案します。",
+        "audioUrl": "audio/unit-40/key2.mp3",
+        "durationSec": 5.89
+      }
+    ],
+    "wordCount": 138,
+    "durationSec": 52,
+    "audioUrl": "audio/unit-40/full.mp3"
+  },
+  {
+    "id": "unit-41",
+    "title": "雨で乱れるLiDAR点群のノイズ対策",
+    "titleEn": "Filtering Noisy Point Clouds",
+    "category": "LiDAR",
+    "level": "B2",
+    "voice": "en-US-BrianNeural",
+    "dialogue": true,
+    "speakers": {
+      "A": {
+        "name": "Tom",
+        "role": "Perception Engineer",
+        "voice": "en-US-BrianNeural"
+      },
+      "B": {
+        "name": "Nina",
+        "role": "Algorithm Engineer",
+        "voice": "en-US-JennyNeural"
+      }
+    },
+    "summary": "雨の日に点群へ現れる迷光ノイズを、統計的外れ値フィルタで除去する方法を相談し、過去データで検証する二人会話。",
+    "scenario": "知覚エンジニアのTomが、アルゴリズム担当のNinaに点群のノイズについて相談している。",
+    "passage": [
+      {
+        "id": "s1",
+        "speaker": "A",
+        "en": "Nina, the point cloud looks really noisy since this morning.",
+        "ja": "Nina、今朝から点群がすごくノイジーなんです。",
+        "start": 0.0,
+        "end": 3.72
+      },
+      {
+        "id": "s2",
+        "speaker": "B",
+        "en": "Is it raining where the test vehicle is?",
+        "ja": "試験車両のいる場所は雨ですか？",
+        "start": 3.72,
+        "end": 6.82
+      },
+      {
+        "id": "s3",
+        "speaker": "A",
+        "en": "Yes, and there are lots of stray points in front of the car.",
+        "ja": "はい、車の前方に余計な点がたくさん出ています。",
+        "start": 6.82,
+        "end": 10.37
+      },
+      {
+        "id": "s4",
+        "speaker": "B",
+        "en": "Those are probably reflections from raindrops.",
+        "ja": "それはおそらく雨粒からの反射ですね。",
+        "start": 10.37,
+        "end": 13.87
+      },
+      {
+        "id": "s5",
+        "speaker": "A",
+        "en": "Can we filter them out without losing real objects?",
+        "ja": "本物の物体を失わずに、それらを除去できますか？",
+        "start": 13.87,
+        "end": 16.99
+      },
+      {
+        "id": "s6",
+        "speaker": "B",
+        "en": "We can apply a statistical outlier filter, and then check the intensity values.",
+        "ja": "統計的外れ値フィルタを適用して、その後に反射強度の値を確認できます。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 16.99,
+        "end": 22.92
+      },
+      {
+        "id": "s7",
+        "speaker": "A",
+        "en": "Won't that remove thin objects, like poles or signs?",
+        "ja": "それだと、ポールや標識のような細い物体も消えませんか？",
+        "start": 22.92,
+        "end": 26.52
+      },
+      {
+        "id": "s8",
+        "speaker": "B",
+        "en": "Possibly, so we should tune the threshold carefully.",
+        "ja": "その可能性はあるので、しきい値は慎重に調整すべきです。",
+        "start": 26.52,
+        "end": 30.48
+      },
+      {
+        "id": "s9",
+        "speaker": "A",
+        "en": "Let's test it on last week's recording before we change anything on the vehicle.",
+        "ja": "車両側で何か変更する前に、先週の記録データで試してみましょう。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 30.48,
+        "end": 35.38
+      },
+      {
+        "id": "s10",
+        "speaker": "B",
+        "en": "Good plan. I'll prepare the script.",
+        "ja": "いい計画ですね。スクリプトを準備します。",
+        "start": 35.38,
+        "end": 39.38
+      },
+      {
+        "id": "s11",
+        "speaker": "A",
+        "en": "Thanks. Let me know when it's ready.",
+        "ja": "ありがとう。準備できたら教えてください。",
+        "start": 39.38,
+        "end": 41.95
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "We can apply",
+            "ja": "適用できます",
+            "stress": [
+              "apply"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "a statistical outlier filter,",
+            "ja": "統計的外れ値フィルタを",
+            "stress": [
+              "statistical",
+              "outlier",
+              "filter"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "and then check",
+            "ja": "その後に確認します",
+            "stress": [
+              "check"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "the intensity values.",
+            "ja": "反射強度の値を",
+            "stress": [
+              "intensity",
+              "values"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "apply",
+          "outlier filter",
+          "check",
+          "intensity values"
+        ],
+        "note": "outlier（外れ値）と intensity（反射強度）は点群処理の基本語。We can apply ~, and then ... で、手順を2段階で簡潔に提案できます。",
+        "en": "We can apply a statistical outlier filter, and then check the intensity values.",
+        "ja": "統計的外れ値フィルタを適用して、その後に反射強度の値を確認できます。",
+        "audioUrl": "audio/unit-41/key1.mp3",
+        "durationSec": 6.28
+      },
+      {
+        "sentenceId": "s9",
+        "chunks": [
+          {
+            "en": "Let's test it",
+            "ja": "試してみましょう",
+            "stress": [
+              "test"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "on last week's recording",
+            "ja": "先週の記録データで",
+            "stress": [
+              "last",
+              "week's",
+              "recording"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "before we change anything",
+            "ja": "何かを変更する前に",
+            "stress": [
+              "before",
+              "change",
+              "anything"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "on the vehicle.",
+            "ja": "車両側で",
+            "stress": [
+              "vehicle"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "test it",
+          "last week's recording",
+          "before we change",
+          "vehicle"
+        ],
+        "note": "before we change anything（何かを変える前に）は、リスクを避ける慎重な進め方を示す表現。過去の記録データでの再現検証は、自動運転・ロボット開発の定石です。",
+        "en": "Let's test it on last week's recording before we change anything on the vehicle.",
+        "ja": "車両側で何か変更する前に、先週の記録データで試してみましょう。",
+        "audioUrl": "audio/unit-41/key2.mp3",
+        "durationSec": 5.28
+      }
+    ],
+    "wordCount": 103,
+    "durationSec": 42,
+    "audioUrl": "audio/unit-41/full.mp3"
+  },
+  {
+    "id": "unit-42",
+    "title": "LiDARとカメラの外部キャリブレーション",
+    "titleEn": "LiDAR-Camera Extrinsic Calibration",
+    "category": "LiDAR",
+    "level": "B2",
+    "voice": "en-US-AriaNeural",
+    "summary": "LiDARとカメラのセンサフュージョンに必要な相対位置の校正手順と、その精度目標を説明する場面。",
+    "scenario": "エンジニアが試験車両でのLiDARとカメラの校正方法をチームに解説している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "I'd like to explain how we calibrate the LiDAR to the camera on our test vehicle.",
+        "ja": "試験車両で、LiDARとカメラをどう校正しているかを説明します。",
+        "start": 0.1,
+        "end": 5.57
+      },
+      {
+        "id": "s2",
+        "en": "Fusing the two sensors only works if we know their exact relative position.",
+        "ja": "2つのセンサの融合は、正確な相対位置がわかって初めて機能します。",
+        "start": 5.52,
+        "end": 10.89
+      },
+      {
+        "id": "s3",
+        "en": "Even a one-degree rotation error can shift a distant object by almost a meter.",
+        "ja": "1度の回転誤差でも、遠くの物体は1メートル近くずれることがあります。",
+        "start": 10.89,
+        "end": 16.54
+      },
+      {
+        "id": "s4",
+        "en": "So we use a calibration target with a checkerboard pattern that both sensors can detect.",
+        "ja": "そこで、両方のセンサが検出できるチェッカーボード柄の校正ターゲットを使います。",
+        "start": 16.54,
+        "end": 22.55
+      },
+      {
+        "id": "s5",
+        "en": "First, we capture synchronized frames from both sensors while the vehicle is parked.",
+        "ja": "まず、車両を停止した状態で、両方のセンサから同期したフレームを取得します。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 22.55,
+        "end": 28.58
+      },
+      {
+        "id": "s6",
+        "en": "Then we match the corners in the image with the points in the cloud.",
+        "ja": "次に、画像上の角と点群の点を対応付けます。",
+        "start": 28.58,
+        "end": 32.87
+      },
+      {
+        "id": "s7",
+        "en": "An optimization step finds the transformation that minimizes the projection error across all frames.",
+        "ja": "最適化の工程で、全フレームの投影誤差を最小にする変換を求めます。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 32.87,
+        "end": 39.95
+      },
+      {
+        "id": "s8",
+        "en": "We repeat the process after any mechanical change to the mount.",
+        "ja": "取り付け部に機械的な変更があるたびに、この作業を繰り返します。",
+        "start": 39.95,
+        "end": 44.56
+      },
+      {
+        "id": "s9",
+        "en": "With this routine, the alignment error stays below two centimeters at twenty meters.",
+        "ja": "この手順で、20メートル先での位置合わせ誤差を2センチ未満に保てます。",
+        "start": 44.56,
+        "end": 50.64
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s5",
+        "chunks": [
+          {
+            "en": "First, we capture",
+            "ja": "まず、取得します",
+            "stress": [
+              "First",
+              "capture"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "synchronized frames",
+            "ja": "同期したフレームを",
+            "stress": [
+              "synchronized",
+              "frames"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "from both sensors",
+            "ja": "両方のセンサから",
+            "stress": [
+              "both",
+              "sensors"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "while the vehicle is parked.",
+            "ja": "車両が停止している間に",
+            "stress": [
+              "vehicle",
+              "parked"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "capture",
+          "synchronized frames",
+          "both sensors",
+          "parked"
+        ],
+        "note": "synchronized frames（同期フレーム）は、複数センサを扱う際の前提。First, ~ で手順の起点を明確に示せます。",
+        "en": "First, we capture synchronized frames from both sensors while the vehicle is parked.",
+        "ja": "まず、車両を停止した状態で、両方のセンサから同期したフレームを取得します。",
+        "audioUrl": "audio/unit-42/key1.mp3",
+        "durationSec": 6.48
+      },
+      {
+        "sentenceId": "s7",
+        "chunks": [
+          {
+            "en": "An optimization step",
+            "ja": "最適化の工程が",
+            "stress": [
+              "optimization",
+              "step"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "finds the transformation",
+            "ja": "変換を見つけます",
+            "stress": [
+              "finds",
+              "transformation"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "that minimizes",
+            "ja": "それは最小にします",
+            "stress": [
+              "minimizes"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "the projection error across all frames.",
+            "ja": "全フレームの投影誤差を",
+            "stress": [
+              "projection",
+              "error",
+              "all",
+              "frames"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "optimization",
+          "transformation",
+          "minimizes",
+          "projection error"
+        ],
+        "note": "transformation（座標変換）と projection error（投影誤差）は外部キャリブレーションの核心語。that minimizes ~ の関係詞節で目的関数を簡潔に説明できます。",
+        "en": "An optimization step finds the transformation that minimizes the projection error across all frames.",
+        "ja": "最適化の工程で、全フレームの投影誤差を最小にする変換を求めます。",
+        "audioUrl": "audio/unit-42/key2.mp3",
+        "durationSec": 7.53
+      }
+    ],
+    "wordCount": 123,
+    "durationSec": 51,
+    "audioUrl": "audio/unit-42/full.mp3"
+  },
+  {
+    "id": "unit-43",
+    "title": "従来手法と深層学習の比較検討",
+    "titleEn": "Classical vs. Deep Learning",
+    "category": "Computer Vision",
+    "level": "B2",
+    "voice": "en-US-AndrewNeural",
+    "summary": "金属部品の傷検出で、従来の画像処理と深層学習を比較し、深層学習を主軸に従来手法を予備にする方針を提案する場面。",
+    "scenario": "エンジニアが検査アルゴリズムの方式選定について、チームに提案している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Today I want to compare two approaches for detecting scratches on metal parts.",
+        "ja": "本日は、金属部品の傷を検出する2つの手法を比較します。",
+        "start": 0.1,
+        "end": 4.78
+      },
+      {
+        "id": "s2",
+        "en": "The first is a classical method using edge detection and thresholding.",
+        "ja": "1つ目は、エッジ検出と二値化を使う従来手法です。",
+        "start": 4.73,
+        "end": 9.09
+      },
+      {
+        "id": "s3",
+        "en": "The second is a deep learning model trained on labeled defect images.",
+        "ja": "2つ目は、ラベル付きの不良画像で学習した深層学習モデルです。",
+        "start": 9.09,
+        "end": 13.52
+      },
+      {
+        "id": "s4",
+        "en": "The classical method runs in five milliseconds, but it struggles when the lighting changes.",
+        "ja": "従来手法は5ミリ秒で動作しますが、照明が変わると苦戦します。",
+        "start": 13.52,
+        "end": 18.97
+      },
+      {
+        "id": "s5",
+        "en": "The deep learning model is far more robust, although it needs a large amount of labeled data.",
+        "ja": "深層学習モデルははるかに頑健ですが、大量のラベル付きデータが必要です。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 18.97,
+        "end": 24.46
+      },
+      {
+        "id": "s6",
+        "en": "We currently have about two thousand labeled images, which is enough to start.",
+        "ja": "現在、約2000枚のラベル付き画像があり、開始には十分です。",
+        "start": 24.46,
+        "end": 28.76
+      },
+      {
+        "id": "s7",
+        "en": "Latency is also acceptable, since the model runs in twenty milliseconds on our edge device.",
+        "ja": "モデルはエッジデバイス上で20ミリ秒で動くため、遅延も許容範囲です。",
+        "start": 28.76,
+        "end": 34.54
+      },
+      {
+        "id": "s8",
+        "en": "I propose we start with the deep learning model and keep the classical method as a fallback.",
+        "ja": "深層学習モデルで開始し、従来手法を予備として残すことを提案します。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 34.54,
+        "end": 39.49
+      },
+      {
+        "id": "s9",
+        "en": "Let's review the accuracy results together at next week's meeting.",
+        "ja": "来週の会議で、精度の結果を一緒に確認しましょう。",
+        "start": 39.49,
+        "end": 43.28
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s5",
+        "chunks": [
+          {
+            "en": "The deep learning model",
+            "ja": "深層学習モデルは",
+            "stress": [
+              "deep",
+              "learning",
+              "model"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "is far more robust,",
+            "ja": "はるかに頑健です",
+            "stress": [
+              "far",
+              "robust"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "although it needs",
+            "ja": "ただし必要とします",
+            "stress": [
+              "although",
+              "needs"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "a large amount of labeled data.",
+            "ja": "大量のラベル付きデータを",
+            "stress": [
+              "large",
+              "labeled",
+              "data"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "deep learning",
+          "robust",
+          "needs",
+          "labeled data"
+        ],
+        "note": "robust（頑健な：条件変化に強い）は、アルゴリズムの評価で最もよく使う形容詞の一つ。although ~ で弱点を添えると、公平な比較になります。",
+        "en": "The deep learning model is far more robust, although it needs a large amount of labeled data.",
+        "ja": "深層学習モデルははるかに頑健ですが、大量のラベル付きデータが必要です。",
+        "audioUrl": "audio/unit-43/key1.mp3",
+        "durationSec": 6.0
+      },
+      {
+        "sentenceId": "s8",
+        "chunks": [
+          {
+            "en": "I propose we start",
+            "ja": "開始することを提案します",
+            "stress": [
+              "propose",
+              "start"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "with the deep learning model",
+            "ja": "深層学習モデルで",
+            "stress": [
+              "deep",
+              "learning",
+              "model"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "and keep the classical method",
+            "ja": "そして従来手法を残します",
+            "stress": [
+              "keep",
+              "classical"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "as a fallback.",
+            "ja": "予備として",
+            "stress": [
+              "fallback"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "propose",
+          "deep learning model",
+          "classical method",
+          "fallback"
+        ],
+        "note": "fallback（フォールバック：予備手段）は、新技術を導入する際のリスク低減策として頻出。I propose we ~ は提案の基本形です。",
+        "en": "I propose we start with the deep learning model and keep the classical method as a fallback.",
+        "ja": "深層学習モデルで開始し、従来手法を予備として残すことを提案します。",
+        "audioUrl": "audio/unit-43/key2.mp3",
+        "durationSec": 5.45
+      }
+    ],
+    "wordCount": 122,
+    "durationSec": 44,
+    "audioUrl": "audio/unit-43/full.mp3"
+  },
+  {
+    "id": "unit-44",
+    "title": "検出モデルの評価指標を見直す",
+    "titleEn": "Looking Beyond Accuracy",
+    "category": "Computer Vision",
+    "level": "B2",
+    "voice": "en-US-AriaNeural",
+    "dialogue": true,
+    "speakers": {
+      "A": {
+        "name": "Priya",
+        "role": "ML Engineer",
+        "voice": "en-US-AriaNeural"
+      },
+      "B": {
+        "name": "Jordan",
+        "role": "Senior Engineer",
+        "voice": "en-US-GuyNeural"
+      }
+    },
+    "summary": "精度96%という結果に対し、不良が稀な場合は適合率と再現率で評価すべきと指摘し、再現率改善のためにデータを追加する二人会話。",
+    "scenario": "機械学習エンジニアのPriyaが、先輩のJordanに新しい検出モデルの評価結果を報告している。",
+    "passage": [
+      {
+        "id": "s1",
+        "speaker": "A",
+        "en": "Jordan, I just finished evaluating the new detection model.",
+        "ja": "Jordan、新しい検出モデルの評価が終わりました。",
+        "start": 0.0,
+        "end": 4.7
+      },
+      {
+        "id": "s2",
+        "speaker": "B",
+        "en": "How did it perform?",
+        "ja": "性能はどうでしたか？",
+        "start": 4.7,
+        "end": 7.01
+      },
+      {
+        "id": "s3",
+        "speaker": "A",
+        "en": "The overall accuracy is ninety-six percent, which looks great.",
+        "ja": "全体の精度は96%で、とてもいい結果に見えます。",
+        "start": 7.01,
+        "end": 12.12
+      },
+      {
+        "id": "s4",
+        "speaker": "B",
+        "en": "Accuracy can be misleading when defects are rare, though.",
+        "ja": "ただ、不良が稀な場合、精度は誤解を招くことがありますよ。",
+        "start": 12.12,
+        "end": 16.54
+      },
+      {
+        "id": "s5",
+        "speaker": "B",
+        "en": "Let's look at precision and recall instead of relying on accuracy alone.",
+        "ja": "精度だけに頼らず、適合率と再現率を見てみましょう。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 16.54,
+        "end": 21.6
+      },
+      {
+        "id": "s6",
+        "speaker": "A",
+        "en": "Good point. Recall is eighty-two percent, so we're missing some defects.",
+        "ja": "いい指摘です。再現率は82%で、いくつかの不良を見逃しています。",
+        "start": 21.6,
+        "end": 28.08
+      },
+      {
+        "id": "s7",
+        "speaker": "B",
+        "en": "And what about precision?",
+        "ja": "適合率はどうですか？",
+        "start": 28.08,
+        "end": 30.53
+      },
+      {
+        "id": "s8",
+        "speaker": "A",
+        "en": "Ninety-four percent, so false alarms are fairly low.",
+        "ja": "94%なので、誤検出はかなり少ないです。",
+        "start": 30.53,
+        "end": 34.99
+      },
+      {
+        "id": "s9",
+        "speaker": "B",
+        "en": "Then our priority is improving recall.",
+        "ja": "それなら、優先すべきは再現率の改善ですね。",
+        "start": 34.99,
+        "end": 38.35
+      },
+      {
+        "id": "s10",
+        "speaker": "A",
+        "en": "I'll add more examples of small defects and retrain the model next week.",
+        "ja": "小さな不良の例をもっと追加して、来週モデルを再学習します。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 38.35,
+        "end": 43.8
+      },
+      {
+        "id": "s11",
+        "speaker": "B",
+        "en": "Sounds good. Please share the confusion matrix afterward.",
+        "ja": "いいですね。その後で混同行列を共有してください。",
+        "start": 43.8,
+        "end": 49.27
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s5",
+        "chunks": [
+          {
+            "en": "Let's look at",
+            "ja": "見てみましょう",
+            "stress": [
+              "look"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "precision and recall",
+            "ja": "適合率と再現率を",
+            "stress": [
+              "precision",
+              "recall"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "instead of relying",
+            "ja": "頼る代わりに",
+            "stress": [
+              "instead",
+              "relying"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "on accuracy alone.",
+            "ja": "精度だけに",
+            "stress": [
+              "accuracy",
+              "alone"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "precision and recall",
+          "instead of relying",
+          "accuracy alone"
+        ],
+        "note": "precision（適合率）と recall（再現率）は、不均衡データの評価で必須。rely on ~ alone（〜だけに頼る）は、指標の偏りを指摘する時に使えます。",
+        "en": "Let's look at precision and recall instead of relying on accuracy alone.",
+        "ja": "精度だけに頼らず、適合率と再現率を見てみましょう。",
+        "audioUrl": "audio/unit-44/key1.mp3",
+        "durationSec": 5.41
+      },
+      {
+        "sentenceId": "s10",
+        "chunks": [
+          {
+            "en": "I'll add more examples",
+            "ja": "さらに例を追加します",
+            "stress": [
+              "add",
+              "examples"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "of small defects",
+            "ja": "小さな不良の",
+            "stress": [
+              "small",
+              "defects"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "and retrain the model",
+            "ja": "そしてモデルを再学習します",
+            "stress": [
+              "retrain",
+              "model"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "next week.",
+            "ja": "来週",
+            "stress": [
+              "next",
+              "week"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "add examples",
+          "small defects",
+          "retrain",
+          "next week"
+        ],
+        "note": "retrain（再学習する）は、データを追加して性能を改善する場面の定番語。I'll ~ and ... で、次のアクションと時期を明確に約束できます。",
+        "en": "I'll add more examples of small defects and retrain the model next week.",
+        "ja": "小さな不良の例をもっと追加して、来週モデルを再学習します。",
+        "audioUrl": "audio/unit-44/key2.mp3",
+        "durationSec": 5.8
+      }
+    ],
+    "wordCount": 93,
+    "durationSec": 49,
+    "audioUrl": "audio/unit-44/full.mp3"
+  },
+  {
+    "id": "unit-45",
+    "title": "エッジデバイスでの推論高速化",
+    "titleEn": "Speeding Up Edge Inference",
+    "category": "Computer Vision",
+    "level": "B2",
+    "voice": "en-US-BrianNeural",
+    "dialogue": true,
+    "speakers": {
+      "A": {
+        "name": "Ethan",
+        "role": "Vision Engineer",
+        "voice": "en-US-BrianNeural"
+      },
+      "B": {
+        "name": "Hannah",
+        "role": "Embedded ML Engineer",
+        "voice": "en-US-JennyNeural"
+      }
+    },
+    "summary": "1フレーム80ミリ秒かかる推論を30ミリ秒未満にするため、量子化と解像度の削減を検討し、両案をベンチマークで比較する二人会話。",
+    "scenario": "ビジョンエンジニアのEthanが、組込みML担当のHannahにエッジデバイスでの処理速度を相談している。",
+    "passage": [
+      {
+        "id": "s1",
+        "speaker": "A",
+        "en": "Hannah, our vision model is too slow on the edge device.",
+        "ja": "Hannah、私たちのビジョンモデルがエッジデバイス上で遅すぎるんです。",
+        "start": 0.0,
+        "end": 3.89
+      },
+      {
+        "id": "s2",
+        "speaker": "B",
+        "en": "How slow are we talking about?",
+        "ja": "どのくらい遅いんですか？",
+        "start": 3.89,
+        "end": 6.55
+      },
+      {
+        "id": "s3",
+        "speaker": "A",
+        "en": "About eighty milliseconds per frame, but we need under thirty.",
+        "ja": "1フレーム約80ミリ秒ですが、30ミリ秒未満が必要です。",
+        "start": 6.55,
+        "end": 10.37
+      },
+      {
+        "id": "s4",
+        "speaker": "B",
+        "en": "That's quite a gap.",
+        "ja": "かなりの差ですね。",
+        "start": 10.37,
+        "end": 12.5
+      },
+      {
+        "id": "s5",
+        "speaker": "B",
+        "en": "Have you tried quantizing the model to eight-bit integers to reduce the latency?",
+        "ja": "遅延を減らすために、モデルを8ビット整数に量子化してみましたか？",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 12.5,
+        "end": 17.47
+      },
+      {
+        "id": "s6",
+        "speaker": "A",
+        "en": "Not yet. Will that hurt the accuracy?",
+        "ja": "まだです。精度は落ちませんか？",
+        "start": 17.47,
+        "end": 20.35
+      },
+      {
+        "id": "s7",
+        "speaker": "B",
+        "en": "Usually the drop is less than one percent, and we can also lower the input resolution.",
+        "ja": "通常、低下は1%未満で、入力解像度を下げる手もあります。",
+        "start": 20.35,
+        "end": 26.3
+      },
+      {
+        "id": "s8",
+        "speaker": "A",
+        "en": "That sounds promising.",
+        "ja": "それは有望ですね。",
+        "start": 26.3,
+        "end": 28.18
+      },
+      {
+        "id": "s9",
+        "speaker": "A",
+        "en": "Let's benchmark both options and pick the one that meets the latency target.",
+        "ja": "両方の案をベンチマークして、遅延目標を満たすほうを選びましょう。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 28.18,
+        "end": 32.59
+      },
+      {
+        "id": "s10",
+        "speaker": "B",
+        "en": "I'll set up the test pipeline today.",
+        "ja": "今日、テスト用のパイプラインを準備します。",
+        "start": 32.59,
+        "end": 35.57
+      },
+      {
+        "id": "s11",
+        "speaker": "A",
+        "en": "Perfect. We can review the numbers on Thursday.",
+        "ja": "完璧です。木曜に数値を一緒に確認しましょう。",
+        "start": 35.57,
+        "end": 38.98
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s5",
+        "chunks": [
+          {
+            "en": "Have you tried quantizing",
+            "ja": "量子化を試しましたか",
+            "stress": [
+              "tried",
+              "quantizing"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "the model to eight-bit integers",
+            "ja": "モデルを8ビット整数に",
+            "stress": [
+              "model",
+              "eight-bit",
+              "integers"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "to reduce the latency?",
+            "ja": "遅延を減らすために",
+            "stress": [
+              "reduce",
+              "latency"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "quantizing",
+          "eight-bit integers",
+          "reduce latency"
+        ],
+        "note": "quantize（量子化する）はエッジAIの高速化・軽量化の代表手法。Have you tried ~ing? は解決策を押しつけずに提案する丁寧な聞き方です。",
+        "en": "Have you tried quantizing the model to eight-bit integers to reduce the latency?",
+        "ja": "遅延を減らすために、モデルを8ビット整数に量子化してみましたか？",
+        "audioUrl": "audio/unit-45/key1.mp3",
+        "durationSec": 5.31
+      },
+      {
+        "sentenceId": "s9",
+        "chunks": [
+          {
+            "en": "Let's benchmark both options",
+            "ja": "両方の案をベンチマークしましょう",
+            "stress": [
+              "benchmark",
+              "both",
+              "options"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "and pick the one",
+            "ja": "そして1つ選びましょう",
+            "stress": [
+              "pick",
+              "one"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "that meets the latency target.",
+            "ja": "遅延目標を満たすものを",
+            "stress": [
+              "meets",
+              "latency",
+              "target"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "benchmark",
+          "both options",
+          "pick",
+          "latency target"
+        ],
+        "note": "benchmark（性能を測定・比較する）は動詞としても使える技術用語。pick the one that meets ~ で、客観的な基準に基づく意思決定を促せます。",
+        "en": "Let's benchmark both options and pick the one that meets the latency target.",
+        "ja": "両方の案をベンチマークして、遅延目標を満たすほうを選びましょう。",
+        "audioUrl": "audio/unit-45/key2.mp3",
+        "durationSec": 4.8
+      }
+    ],
+    "wordCount": 98,
+    "durationSec": 39,
+    "audioUrl": "audio/unit-45/full.mp3"
   }
 ];
