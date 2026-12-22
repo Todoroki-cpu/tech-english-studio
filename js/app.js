@@ -5,6 +5,7 @@
   const Storage = window.EchoStorage;
   const Audio = window.EchoAudioEngine;
   const Importer = window.EchoImporter;
+  const Quiz = window.EchoQuiz;
 
   const STEP_META = [
     { idx: 0, short: "長文", label: "STEP 0", title: "1分長文インプット（文脈をつかむ）" },
@@ -101,6 +102,7 @@
   const timerDot = document.getElementById("timer-dot");
   const timerDisplay = document.getElementById("timer-display");
   const btnOpenImporter = document.getElementById("btn-open-importer");
+  const btnQuiz = document.getElementById("btn-quiz");
 
   const importerModal = document.getElementById("importer-modal");
   const btnCloseImporter = document.getElementById("btn-close-importer");
@@ -274,6 +276,7 @@
      ======================================================================== */
   function openHome() {
     Audio.stop();
+    Quiz.unmount();
     ui.view = "home";
     ui.unitId = null;
     audioDock.classList.add("hidden");
@@ -281,8 +284,24 @@
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
+  function openQuiz() {
+    Audio.stop();
+    ui.view = "quiz";
+    ui.unitId = null;
+    audioDock.classList.add("hidden");
+    Quiz.mount(mainEl, {
+      units: Storage.getAllUnits(appState),
+      esc,
+      categoryLabel: formatCategoryLabel,
+      onExit: openHome,
+      onOpenUnit: (unitId) => openUnit(unitId, 0),
+    });
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
   function openUnit(unitId, initialStep = 0) {
     Audio.stop();
+    Quiz.unmount();
     ui.view = "training";
     ui.unitId = unitId;
     ui.step = initialStep;
@@ -404,6 +423,7 @@
             </p>
           </div>
           <div class="backup-actions">
+            <button id="btn-hero-quiz" class="btn btn-sage btn-sm">熟語クイズに挑戦</button>
             <button id="btn-export-backup" class="btn btn-outline btn-sm">データを保存</button>
             <button id="btn-import-backup" class="btn btn-outline btn-sm">読み込む</button>
           </div>
@@ -540,6 +560,7 @@
     });
 
     document.getElementById("btn-hero-add")?.addEventListener("click", openImporterModal);
+    document.getElementById("btn-hero-quiz")?.addEventListener("click", openQuiz);
     document.getElementById("btn-export-backup")?.addEventListener("click", handleExportBackup);
     document.getElementById("btn-import-backup")?.addEventListener("click", () => backupFileInput.click());
 
@@ -1272,6 +1293,7 @@
      Global Event Listeners
      ======================================================================== */
   btnHome.addEventListener("click", openHome);
+  btnQuiz.addEventListener("click", openQuiz);
   btnTimer.addEventListener("click", toggleTimer);
   btnOpenImporter.addEventListener("click", openImporterModal);
   btnCloseImporter.addEventListener("click", closeImporterModal);
@@ -1322,6 +1344,7 @@
      Render Dispatch & Boot
      ======================================================================== */
   function render() {
+    if (ui.view === "quiz") return; // クイズ画面は quiz.js が自分で再描画する
     if (ui.view === "home") renderHome();
     else renderTraining();
   }
