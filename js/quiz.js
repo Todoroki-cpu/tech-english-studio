@@ -22,6 +22,172 @@
 
   let ctx = null;
   let keyHandler = null;
+  let exampleAudio = null;
+
+  /* ------------------------------------------------------ example match */
+  const STOP_WORDS = new Set([
+    "a", "an", "the", "be", "to", "of", "in", "on", "for", "at", "by", "with",
+    "it", "this", "that", "your", "my", "our", "their", "his", "her", "ones",
+    "someone", "something", "sb", "sth", "into", "from", "as",
+  ]);
+
+  function stemWord(w) {
+    const s = String(w || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+    if (s.length <= 3) return s;
+    if (s.endsWith("ing") && s.length > 5) {
+      let base = s.slice(0, -3);
+      if (base.length >= 2 && base[base.length - 1] === base[base.length - 2]) {
+        base = base.slice(0, -1);
+      }
+      return base;
+    }
+    if (s.endsWith("ied") && s.length > 4) return s.slice(0, -3) + "y";
+    if (s.endsWith("ed") && s.length > 4) {
+      let base = s.slice(0, -2);
+      if (base.length >= 2 && base[base.length - 1] === base[base.length - 2]) {
+        base = base.slice(0, -1);
+      }
+      return base;
+    }
+    if (s.endsWith("ies") && s.length > 4) return s.slice(0, -3) + "y";
+    if (s.endsWith("es") && s.length > 4) return s.slice(0, -2);
+    if (s.endsWith("s") && !s.endsWith("ss") && s.length > 3) return s.slice(0, -1);
+    if (s.endsWith("e") && s.length > 4) return s.slice(0, -1);
+    return s;
+  }
+
+  function extractPhraseTokens(phrase) {
+    const cleaned = String(phrase || "")
+      .replace(/\(.*?\)/g, " ")
+      .replace(/~[a-z]*/gi, " ");
+    const raw = cleaned.match(/[A-Za-z0-9'-]+/g) || [];
+    const tokens = [];
+    raw.forEach((t) => {
+      if (t === "A" || t === "B" || t === "X" || t === "Y") return;
+      t.split("-").forEach((part) => {
+        const lw = part.toLowerCase().replace(/'/g, "");
+        if (lw && !STOP_WORDS.has(lw)) tokens.push(stemWord(lw));
+      });
+    });
+    return tokens;
+  }
+
+  function extractSentenceTokenSet(sentence) {
+    const raw = String(sentence || "").match(/[A-Za-z0-9'-]+/g) || [];
+    const set = new Set();
+    raw.forEach((t) => {
+      t.split("-").forEach((part) => {
+        const lw = part.toLowerCase().replace(/'/g, "");
+        if (lw) {
+          set.add(lw);
+          set.add(stemWord(lw));
+        }
+      });
+    });
+    return set;
+  }
+
+  function tokenMatches(pt, st) {
+    if (!pt || !st) return false;
+    if (pt === st) return true;
+    return pt.length >= 4 && st.length >= 4 && (st.startsWith(pt) || pt.startsWith(st));
+  }
+
+  function findExampleSentence(unit, phraseEn) {
+    const passage = unit && Array.isArray(unit.passage) ? unit.passage : [];
+    if (!passage.length) return null;
+    const cleanP = String(phraseEn || "")
+      .replace(/\(.*?\)/g, "")
+      .replace(/~[a-z]*/gi, "")
+      .trim()
+      .toLowerCase();
+    const pToks = extractPhraseTokens(phraseEn);
+
+    let best = null;
+    let bestScore = -1;
+    passage.forEach((s) => {
+      const se = String(s.en || "");
+      const sel = se.toLowerCase();
+      let score = 0;
+      if (cleanP.length >= 4 && sel.includes(cleanP)) score += 100;
+      if (pToks.length) {
+        const sToks = Array.from(extractSentenceTokenSet(se));
+        let hits = 0;
+        pToks.forEach((pt) => {
+          if (sToks.some((st) => tokenMatches(pt, st))) hits += 1;
+        });
+        score += (hits / pToks.length) * 50;
+      }
+      if (s.isKey) score += 5;
+      if (score > bestScore) {
+        bestScore = score;
+        best = s;
+      }
+    });
+
+    if (!best) return null;
+    const keyMatch = (unit.keySentences || []).find((ks) => ks.sentenceId === best.id);
+    return {
+      en: best.en,
+      ja: best.ja || "",
+      audioUrl: keyMatch && keyMatch.audioUrl ? keyMatch.audioUrl : null,
+    };
+  }
+
+  function highlightPhraseInSentence(sentenceEn, phraseEn, esc) {
+    const cleanP = String(phraseEn || "")
+      .replace(/\(.*?\)/g, "")
+      .replace(/~[a-z]*/gi, "")
+      .trim();
+    if (cleanP.length >= 4) {
+      const idx = sentenceEn.toLowerCase().indexOf(cleanP.toLowerCase());
+      if (idx >= 0) {
+        const before = sentenceEn.slice(0, idx);
+        const match = sentenceEn.slice(idx, idx + cleanP.length);
+        const after = sentenceEn.slice(idx + cleanP.length);
+        return `${esc(before)}<mark class="quiz-example-mark">${esc(match)}</mark>${esc(after)}`;
+      }
+    }
+    const pToks = extractPhraseTokens(phraseEn);
+    if (!pToks.length) return esc(sentenceEn);
+    const out = [];
+    const re = /[A-Za-z0-9'-]+/g;
+    let lastIdx = 0;
+    let m;
+    while ((m = re.exec(sentenceEn)) !== null) {
+      if (m.index > lastIdx) out.push(esc(sentenceEn.slice(lastIdx, m.index)));
+      const word = m[0];
+      const subParts = word.split("-").map((p) => p.toLowerCase().replace(/'/g, "")).filter(Boolean);
+      const hit = subParts.some((part) => {
+        if (STOP_WORDS.has(part)) return false;
+        const st = stemWord(part);
+        return pToks.some((pt) => tokenMatches(pt, part) || tokenMatches(pt, st));
+      });
+      out.push(hit ? `<mark class="quiz-example-mark">${esc(word)}</mark>` : esc(word));
+      lastIdx = m.index + word.length;
+    }
+    if (lastIdx < sentenceEn.length) out.push(esc(sentenceEn.slice(lastIdx)));
+    return out.join("");
+  }
+
+  function stopExampleAudio() {
+    if (exampleAudio) {
+      exampleAudio.pause();
+      exampleAudio = null;
+    }
+  }
+
+  function playExample(example) {
+    if (!example) return;
+    stopExampleAudio();
+    if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+    if (example.audioUrl) {
+      exampleAudio = new Audio(example.audioUrl);
+      exampleAudio.play().catch(() => speak(example.en));
+    } else {
+      speak(example.en);
+    }
+  }
 
   /* ---------------------------------------------------------------- pool */
   function stripPunct(s) {
@@ -50,7 +216,14 @@
         const key = en + "||" + ja;
         if (seen.has(key)) return;
         seen.add(key);
-        entries.push({ en, ja, unitId: u.id, unitTitle: u.title, category: u.category });
+        entries.push({
+          en,
+          ja,
+          unitId: u.id,
+          unitTitle: u.title,
+          category: u.category,
+          example: findExampleSentence(u, en),
+        });
       });
     });
     return entries;
@@ -133,16 +306,21 @@
 
   function goNext() {
     if (!state.current || state.current.selectedIdx === null) return;
+    stopExampleAudio();
+    if ("speechSynthesis" in window) window.speechSynthesis.cancel();
     nextQuestion();
     draw();
   }
 
   function finish() {
+    stopExampleAudio();
+    if ("speechSynthesis" in window) window.speechSynthesis.cancel();
     state.phase = "result";
     draw();
   }
 
   function speak(text) {
+    stopExampleAudio();
     if (!("speechSynthesis" in window)) return;
     window.speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(String(text).replace(/~/g, " ").replace(/\(.*?\)/g, ""));
@@ -253,12 +431,26 @@
       })
       .join("");
 
+    const example = cur.entry.example;
+    const exampleHtml = example
+      ? `
+        <div class="quiz-example">
+          <div class="quiz-example-head">
+            <span class="quiz-example-label">使われている1文</span>
+            <button id="quiz-speak-example" class="quiz-example-speak" type="button" aria-label="例文の発音を聞く" title="例文の発音を聞く">🔊 聞く</button>
+          </div>
+          <p class="quiz-example-en">${highlightPhraseInSentence(example.en, cur.entry.en, esc)}</p>
+          ${example.ja ? `<p class="quiz-example-ja">${esc(example.ja)}</p>` : ""}
+        </div>`
+      : "";
+
     const feedback = answered
       ? `
         <div class="quiz-feedback ${isOk ? "ok" : "ng"}">
           <strong>${isOk ? "正解！" : "不正解"}</strong>
           <span>${esc(cur.entry.en)} ＝ ${esc(cur.entry.ja)}</span>
         </div>
+        ${exampleHtml}
         <div class="quiz-next-row">
           <button class="btn btn-ghost btn-sm" data-quiz-open-unit="${esc(cur.entry.unitId)}">この表現が出るシナリオを見る</button>
           <button id="quiz-next" class="btn btn-primary">次の問題へ <span class="quiz-kbd">Enter</span></button>
@@ -297,6 +489,7 @@
     });
     ctx.container.querySelector("#quiz-stop").addEventListener("click", finish);
     ctx.container.querySelector("#quiz-speak").addEventListener("click", () => speak(cur.entry.en));
+    ctx.container.querySelector("#quiz-speak-example")?.addEventListener("click", () => playExample(cur.entry.example));
     ctx.container.querySelector("#quiz-next")?.addEventListener("click", goNext);
     ctx.container.querySelector("[data-quiz-open-unit]")?.addEventListener("click", (e) => {
       ctx.onOpenUnit(e.currentTarget.getAttribute("data-quiz-open-unit"));
@@ -403,6 +596,7 @@
   function unmount() {
     if (keyHandler) document.removeEventListener("keydown", keyHandler);
     keyHandler = null;
+    stopExampleAudio();
     if ("speechSynthesis" in window) window.speechSynthesis.cancel();
     ctx = null;
   }
