@@ -841,7 +841,7 @@
         </div>
         <div class="step-controls">
           <div class="segmented-control" aria-label="再生速度">
-            ${[0.7, 0.85, 1.0, 1.15]
+            ${Audio.speeds
               .map(
                 (spd) => `
               <button class="seg-btn ${Math.abs(rate - spd) < 0.01 ? "active" : ""}" data-speed-pill="${spd}">${spd}x</button>`

@@ -4,7 +4,7 @@
  * exact sentence-level highlight sync, and seamless TTS fallback for custom units.
  */
 (function () {
-  const SPEEDS = [0.7, 0.85, 1.0, 1.15];
+  const SPEEDS = [0.7, 0.85, 1.0, 1.15, 1.3];
 
   class AudioEngine {
     constructor() {
@@ -26,6 +26,10 @@
       this.onTimeUpdate = () => {};
 
       this._bindAudioEvents();
+    }
+
+    get speeds() {
+      return SPEEDS.slice();
     }
 
     get playbackRate() {
@@ -210,6 +214,8 @@
         this.speedIndex = idx;
         if (this.mode === "mp3") {
           this.audio.playbackRate = this.playbackRate;
+        } else if (this.isPlaying) {
+          this._playTTS();
         }
         this.onStateChange(this.getStatus());
       }
