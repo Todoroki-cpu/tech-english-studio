@@ -8612,5 +8612,2339 @@ window.SEED_UNITS = [
     "wordCount": 98,
     "durationSec": 39,
     "audioUrl": "audio/unit-45/full.mp3"
+  },
+  {
+    "id": "unit-46",
+    "title": "【電気】高速信号のアイパターン劣化と基板リスピン判断",
+    "titleEn": "High-Speed Signal Integrity & Board Respin",
+    "category": "2-Min Long",
+    "level": "B2",
+    "voice": "en-US-AndrewNeural",
+    "summary": "リビジョンC基板の高速差動信号で見つかったアイパターン劣化の原因分析と、終端抵抗での暫定検証を経てリスピン判断を行う2分報告。",
+    "scenario": "ハードウェア設計レビューで、電気設計リードが高速インターフェースの測定結果とEVT向け暫定対策・次版リスピン方針を詳しく説明している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Thanks everyone for joining this deeper review of our revision C main controller board.",
+        "ja": "リビジョンCメイン制御基板の詳細レビューにご参加いただきありがとうございます。",
+        "start": 0.1,
+        "end": 4.91
+      },
+      {
+        "id": "s2",
+        "en": "Over the past week, our validation team ran full signal integrity measurements across every high-speed bus.",
+        "ja": "この1週間、検証チームはすべての高速バスにわたって完全なシグナルインテグリティ測定を実施しました。",
+        "start": 4.86,
+        "end": 11.67
+      },
+      {
+        "id": "s3",
+        "en": "The good news is that our memory interface and power rails all passed well within margin.",
+        "ja": "良いニュースとして、メモリインターフェースと電源レールはすべて十分なマージン内で合格しました。",
+        "start": 11.67,
+        "end": 17.0
+      },
+      {
+        "id": "s4",
+        "en": "Where we ran into trouble is the differential link connecting the FPGA to the optical transceiver.",
+        "ja": "問題が発生したのは、FPGAと光トランシーバを結ぶ差動リンクです。",
+        "start": 17.0,
+        "end": 22.88
+      },
+      {
+        "id": "s5",
+        "en": "At lower test frequencies, packet errors stayed at zero and the waveform looked completely clean.",
+        "ja": "低い試験周波数ではパケットエラーはゼロのままで、波形も完全にきれいでした。",
+        "start": 22.88,
+        "end": 28.83
+      },
+      {
+        "id": "s6",
+        "en": "At full clock speed, the eye diagram closes more than expected due to impedance mismatch.",
+        "ja": "フルクロック速度では、インピーダンス不整合によりアイパターンが想定以上に閉じてしまいます。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 28.83,
+        "end": 34.73
+      },
+      {
+        "id": "s7",
+        "en": "When we inspected the layout stack-up closely, two root causes stood out immediately.",
+        "ja": "レイアウトの層構成を詳しく確認したところ、2つの根本原因がすぐに浮かび上がりました。",
+        "start": 34.73,
+        "end": 39.85
+      },
+      {
+        "id": "s8",
+        "en": "First, a pair of through-hole vias left a short via stub that reflected high-frequency energy.",
+        "ja": "1つ目は、スルーホールビアのペアに短いビアスタブが残り、高周波エネルギーを反射していたことです。",
+        "start": 39.85,
+        "end": 45.62
+      },
+      {
+        "id": "s9",
+        "en": "Second, the trace width narrowed slightly where the pair routed around the mounting keep-out zone.",
+        "ja": "2つ目は、取付禁止領域を迂回する箇所で差動ペアの配線幅がわずかに狭くなっていた点です。",
+        "start": 45.62,
+        "end": 50.94
+      },
+      {
+        "id": "s10",
+        "en": "The cleanest permanent fix is back-drilling those vias and widening the reference plane clearance in revision D.",
+        "ja": "最も確実な恒久対策は、リビジョンDでビアをバックドリルし、リファレンスプレーンのクリアランスを広げることです。",
+        "start": 50.94,
+        "end": 57.42
+      },
+      {
+        "id": "s11",
+        "en": "However, spinning a brand-new board right now would push our engineering validation milestone back by three weeks.",
+        "ja": "しかし今すぐ新基板をリスピンすると、EVT（技術検証）のマイルストーンが3週間後ろ倒しになってしまいます。",
+        "start": 57.42,
+        "end": 64.12
+      },
+      {
+        "id": "s12",
+        "en": "Rather than rushing a risky board respin, let's validate the termination fix on three units first.",
+        "ja": "リスクの高い基板リスピンを急ぐよりも、まずは3台で終端抵抗の修正を検証しましょう。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 64.12,
+        "end": 70.44
+      },
+      {
+        "id": "s13",
+        "en": "By swapping the series termination resistor values on the bench, we already recovered forty percent of eye height.",
+        "ja": "ベンチ上で直列終端抵抗の定数を入れ替えただけで、すでにアイ開口高さを40%回復できています。",
+        "start": 70.44,
+        "end": 77.15
+      },
+      {
+        "id": "s14",
+        "en": "That gives our software team reliable hardware to finish driver integration without waiting on the fab house.",
+        "ja": "これによりソフトウェアチームは、基板工場の納品を待たずに安定したハードでドライバ統合を終えられます。",
+        "start": 77.15,
+        "end": 83.24
+      },
+      {
+        "id": "s15",
+        "en": "Meanwhile, I will run full electromagnetic simulations so revision D fixes every signal issue in one clean pass.",
+        "ja": "その間に私が完全な電磁界シミュレーションを回し、リビジョンDで一発ですべての信号課題を潰します。",
+        "start": 83.24,
+        "end": 90.85
+      },
+      {
+        "id": "s16",
+        "en": "If everyone agrees with this staged approach, we'll complete the bench rework by Thursday afternoon.",
+        "ja": "この段階的アプローチに賛同いただければ、木曜午後までにベンチでのリワークを完了させます。",
+        "start": 90.85,
+        "end": 96.31
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "At full clock speed,",
+            "ja": "フルクロック速度では",
+            "stress": [
+              "full",
+              "clock",
+              "speed"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "the eye diagram closes",
+            "ja": "アイパターンが閉じてしまいます",
+            "stress": [
+              "eye",
+              "diagram",
+              "closes"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "more than expected",
+            "ja": "想定以上に",
+            "stress": [
+              "more",
+              "expected"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "due to impedance mismatch.",
+            "ja": "インピーダンス不整合のために",
+            "stress": [
+              "impedance",
+              "mismatch"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "clock speed",
+          "eye diagram",
+          "closes",
+          "impedance mismatch"
+        ],
+        "note": "高速デジタル回路レビューの定番表現。eye diagram closes（アイが閉じる＝信号品質劣化）と due to impedance mismatch は実務でそのまま通じます。",
+        "en": "At full clock speed, the eye diagram closes more than expected due to impedance mismatch.",
+        "ja": "フルクロック速度では、インピーダンス不整合によりアイパターンが想定以上に閉じてしまいます。",
+        "audioUrl": "audio/unit-46/key1.mp3",
+        "durationSec": 6.41
+      },
+      {
+        "sentenceId": "s12",
+        "chunks": [
+          {
+            "en": "Rather than rushing",
+            "ja": "急ぐよりも",
+            "stress": [
+              "Rather",
+              "rushing"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "a risky board respin,",
+            "ja": "リスクの高い基板リスピンを",
+            "stress": [
+              "risky",
+              "board",
+              "respin"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "let's validate the termination fix",
+            "ja": "終端対策を検証しましょう",
+            "stress": [
+              "validate",
+              "termination",
+              "fix"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "on three units first.",
+            "ja": "まず3台で",
+            "stress": [
+              "three",
+              "units",
+              "first"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "rushing",
+          "board respin",
+          "termination fix",
+          "three units"
+        ],
+        "note": "board respin（基板の再版・作り直し）はハード開発の必須語彙。コストと納期のかかるリスピンを冷静に判断する場面で使えます。",
+        "en": "Rather than rushing a risky board respin, let's validate the termination fix on three units first.",
+        "ja": "リスクの高い基板リスピンを急ぐよりも、まずは3台で終端抵抗の修正を検証しましょう。",
+        "audioUrl": "audio/unit-46/key2.mp3",
+        "durationSec": 6.82
+      }
+    ],
+    "wordCount": 253,
+    "durationSec": 97,
+    "audioUrl": "audio/unit-46/full.mp3"
+  },
+  {
+    "id": "unit-47",
+    "title": "【電気】バッテリー保護回路と突入電流のソフトスタート対策",
+    "titleEn": "Battery Protection & Inrush Current Mitigation",
+    "category": "2-Min Long",
+    "level": "B2",
+    "voice": "en-US-AvaNeural",
+    "summary": "バッテリーパック活線挿抜時に保護回路がトリップする現象を突入電流と突き止め、ソフトスタート回路で解決する2分報告。",
+    "scenario": "電源サブシステムの不具合対策会議で、電気エンジニアが再現試験の波形結果とハードウェア改修案を説明している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "I'd like to walk you through what we found during our battery pack hot-swap testing this week.",
+        "ja": "今週実施したバッテリーパックのホットスワップ試験で見つかった内容をご説明します。",
+        "start": 0.1,
+        "end": 5.07
+      },
+      {
+        "id": "s2",
+        "en": "During normal bench operation with a lab power supply, the system starts up reliably every single time.",
+        "ja": "実験室用の安定化電源を使った通常のベンチ動作では、システムは毎回確実に起動します。",
+        "start": 5.02,
+        "end": 12.71
+      },
+      {
+        "id": "s3",
+        "en": "However, field engineers reported that swapping in a freshly charged pack sometimes left the unit completely dead.",
+        "ja": "しかしフィールドエンジニアから、満充電のパックへ交換するとまれに機器が完全に無反応になると報告がありました。",
+        "start": 12.71,
+        "end": 20.98
+      },
+      {
+        "id": "s4",
+        "en": "After reproducing the issue with a current probe, the root cause became crystal clear.",
+        "ja": "電流プローブを使って現象を再現させたところ、根本原因がはっきり見えました。",
+        "start": 20.98,
+        "end": 26.96
+      },
+      {
+        "id": "s5",
+        "en": "When the battery pack is hot-plugged, the initial inrush surge trips our protection circuit.",
+        "ja": "バッテリーパックを活線挿抜すると、初期の突入電流サージが保護回路をトリップさせてしまいます。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 26.96,
+        "end": 32.79
+      },
+      {
+        "id": "s6",
+        "en": "Because our input stage uses large bulk capacitors to filter motor noise, they draw massive charge instantaneously.",
+        "ja": "入力段にモータノイズ除去用の大容量バルクコンデンサがあるため、瞬時に大電流を吸い込んでしまうのです。",
+        "start": 32.79,
+        "end": 40.98
+      },
+      {
+        "id": "s7",
+        "en": "At full battery voltage, that spike exceeds thirty amps for nearly four hundred microseconds.",
+        "ja": "満充電電圧では、そのスパイクは約400マイクロ秒間にわたり30アンペアを超えます。",
+        "start": 40.98,
+        "end": 47.5
+      },
+      {
+        "id": "s8",
+        "en": "The battery management IC interprets that spike as a dead short and latches the output off for safety.",
+        "ja": "バッテリー管理ICがそのスパイクを完全短絡と誤認し、安全のため出力をラッチオフしていました。",
+        "start": 47.5,
+        "end": 54.2
+      },
+      {
+        "id": "s9",
+        "en": "Simply raising the overcurrent threshold would be unsafe because it could mask genuine wiring shorts.",
+        "ja": "過電流しきい値を単純に上げるのは、本物の配線ショートを見逃す恐れがあるため安全ではありません。",
+        "start": 54.2,
+        "end": 60.95
+      },
+      {
+        "id": "s10",
+        "en": "Instead, we evaluated a compact MOSFET-based pre-charge path that controls the gate slew rate.",
+        "ja": "代わりに、ゲートのスルーレートを制御する小型MOSFETベースのプリチャージ回路を評価しました。",
+        "start": 60.95,
+        "end": 68.24
+      },
+      {
+        "id": "s11",
+        "en": "Adding a soft-start circuit limits the peak current without slowing down normal boot time.",
+        "ja": "ソフトスタート回路を追加すれば、通常の起動時間を遅らせることなくピーク電流を制限できます。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 68.24,
+        "end": 73.53
+      },
+      {
+        "id": "s12",
+        "en": "In our prototype test, the inrush peak dropped from thirty-two amps down to a gentle four amps.",
+        "ja": "試作試験では、突入ピーク電流が32アンペアから穏やかな4アンペアまで下がりました。",
+        "start": 73.53,
+        "end": 80.37
+      },
+      {
+        "id": "s13",
+        "en": "We repeated fifty consecutive hot-plug cycles across room and cold temperatures with zero false trips.",
+        "ja": "常温と低温で50回連続の活線挿抜サイクルを繰り返しましたが、誤トリップはゼロでした。",
+        "start": 80.37,
+        "end": 87.68
+      },
+      {
+        "id": "s14",
+        "en": "The extra components cost less than eighty cents per board and fit right inside our existing input footprint.",
+        "ja": "追加部品のコストは基板1枚あたり80セント未満で、既存の入力段フットプリント内に収まります。",
+        "start": 87.68,
+        "end": 94.64
+      },
+      {
+        "id": "s15",
+        "en": "Next, we will add an automated hot-plug stress test to our manufacturing acceptance checklist.",
+        "ja": "次に、製造受入チェックリストへ自動ホットプラグ負荷試験を追加する予定です。",
+        "start": 94.64,
+        "end": 101.35
+      },
+      {
+        "id": "s16",
+        "en": "Let me know if you want to inspect the before-and-after current waveforms right after this call.",
+        "ja": "この通話の直後に対策前後の電流波形を確認されたい場合はお知らせください。",
+        "start": 101.35,
+        "end": 106.41
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s5",
+        "chunks": [
+          {
+            "en": "When the battery pack is hot-plugged,",
+            "ja": "バッテリーパックが活線挿抜されると",
+            "stress": [
+              "battery",
+              "pack",
+              "hot-plugged"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "the initial inrush surge",
+            "ja": "初期の突入電流サージが",
+            "stress": [
+              "initial",
+              "inrush",
+              "surge"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "trips our protection circuit.",
+            "ja": "保護回路をトリップ（遮断）させてしまいます",
+            "stress": [
+              "trips",
+              "protection",
+              "circuit"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "hot-plugged",
+          "inrush surge",
+          "trips",
+          "protection circuit"
+        ],
+        "note": "trip the circuit（ブレーカーや保護回路を作動・遮断させる）と inrush surge（突入サージ）は、電源設計のトラブル説明で頻出です。",
+        "en": "When the battery pack is hot-plugged, the initial inrush surge trips our protection circuit.",
+        "ja": "バッテリーパックを活線挿抜すると、初期の突入電流サージが保護回路をトリップさせてしまいます。",
+        "audioUrl": "audio/unit-47/key1.mp3",
+        "durationSec": 6.33
+      },
+      {
+        "sentenceId": "s11",
+        "chunks": [
+          {
+            "en": "Adding a soft-start circuit",
+            "ja": "ソフトスタート回路を追加することは",
+            "stress": [
+              "Adding",
+              "soft-start",
+              "circuit"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "limits the peak current",
+            "ja": "ピーク電流を制限します",
+            "stress": [
+              "limits",
+              "peak",
+              "current"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "without slowing down normal boot time.",
+            "ja": "通常の起動時間を遅らせることなく",
+            "stress": [
+              "slowing",
+              "normal",
+              "boot",
+              "time"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "soft-start circuit",
+          "limits",
+          "peak current",
+          "boot time"
+        ],
+        "note": "limits X without slowing down Y（Yを遅くせずにXを抑える）は、トレードオフを解消した設計案をスマートに伝える構文です。",
+        "en": "Adding a soft-start circuit limits the peak current without slowing down normal boot time.",
+        "ja": "ソフトスタート回路を追加すれば、通常の起動時間を遅らせることなくピーク電流を制限できます。",
+        "audioUrl": "audio/unit-47/key2.mp3",
+        "durationSec": 5.8
+      }
+    ],
+    "wordCount": 251,
+    "durationSec": 107,
+    "audioUrl": "audio/unit-47/full.mp3"
+  },
+  {
+    "id": "unit-48",
+    "title": "【電気】FPGAボードの電源シーケンス異常とPMIC設定修正",
+    "titleEn": "Power Sequencing Fault on an FPGA Board",
+    "category": "2-Min Long",
+    "level": "B2",
+    "voice": "en-US-BrianNeural",
+    "summary": "試作FPGA基板10枚中2枚で発生した間欠的なコールドブート失敗を電源立ち上がり順序の逆転と特定し、PMICレジスタで解決した2分報告。",
+    "scenario": "週次の基板立ち上げ（Bring-up）会議で、電気エンジニアがオシロスコープ解析とPMIC設定修正の経緯を報告している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "I want to share the full story behind the intermittent boot failure we saw on our FPGA pilot lot.",
+        "ja": "FPGA試作ロットで見つかった間欠的な起動失敗について、経緯の全体像を共有します。",
+        "start": 0.1,
+        "end": 6.51
+      },
+      {
+        "id": "s2",
+        "en": "Out of ten assembled boards, eight booted smoothly while two hung randomly right after power-on.",
+        "ja": "実装済み基板10枚のうち8枚は順調に起動した一方、2枚が電源投入直後にランダムにハングしました。",
+        "start": 6.46,
+        "end": 12.2
+      },
+      {
+        "id": "s3",
+        "en": "At first, we suspected a soldering defect under the BGA package or a corrupted flash image.",
+        "ja": "当初はBGAパッケージ下のはんだ不良や、フラッシュイメージの破損を疑っていました。",
+        "start": 12.2,
+        "end": 18.44
+      },
+      {
+        "id": "s4",
+        "en": "X-ray inspection came back spotless, however, and reflashing the bitstream made no difference at all.",
+        "ja": "しかしX線検査は一点の曇りもなく、ビットストリームを書き直しても全く変わりませんでした。",
+        "start": 18.44,
+        "end": 24.53
+      },
+      {
+        "id": "s5",
+        "en": "So we hooked up a four-channel oscilloscope capture across the core, auxiliary, and I/O power rails.",
+        "ja": "そこでコア・補助・I/Oの各電源レールに4チャンネルのオシロスコープをつないで波形を取得しました。",
+        "start": 24.53,
+        "end": 31.02
+      },
+      {
+        "id": "s6",
+        "en": "On cold boot, the core rail ramps slightly later than the I/O rail, leaving the chip locked.",
+        "ja": "コールドブート時にコア電源の立ち上がりがI/O電源よりわずかに遅れ、チップがロック状態になっていました。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 31.02,
+        "end": 36.45
+      },
+      {
+        "id": "s7",
+        "en": "The FPGA datasheet explicitly requires the core voltage to settle before any bank I/O supply comes up.",
+        "ja": "FPGAのデータシートでは、どのバンクのI/O電源よりも先にコア電圧が安定することが明示的に要求されています。",
+        "start": 36.45,
+        "end": 43.69
+      },
+      {
+        "id": "s8",
+        "en": "Because component tolerances vary slightly from board to board, two units crossed that timing boundary at low temperature.",
+        "ja": "部品公差が基板ごとにわずかにばらつくため、低温時に2枚だけがそのタイミング境界を越えてしまったのです。",
+        "start": 43.69,
+        "end": 51.15
+      },
+      {
+        "id": "s9",
+        "en": "Fortunately, our power management IC stores its rail enable delays in programmable non-volatile memory.",
+        "ja": "幸いなことに、採用しているPMICは電源イネーブル遅延を書き換え可能な不揮発メモリに保持しています。",
+        "start": 51.15,
+        "end": 57.99
+      },
+      {
+        "id": "s10",
+        "en": "That means we do not need any schematic changes, blue wires, or board modifications to fix this lot.",
+        "ja": "つまり今回のロットを直すのに、回路変更もジャンパー線も基板改造も一切不要ということです。",
+        "start": 57.99,
+        "end": 64.33
+      },
+      {
+        "id": "s11",
+        "en": "Adjusting the PMIC delay register brings the power-up sequence back into strict compliance.",
+        "ja": "PMICの遅延レジスタを調整することで、電源投入シーケンスが厳格な規格準拠に戻ります。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 64.33,
+        "end": 70.34
+      },
+      {
+        "id": "s12",
+        "en": "We inserted a five-millisecond gap between the core power-good signal and the I/O rail enable.",
+        "ja": "コア電源のパワーグッド信号とI/Oレール有効化の間に、5ミリ秒の間隔を挿入しました。",
+        "start": 70.34,
+        "end": 76.17
+      },
+      {
+        "id": "s13",
+        "en": "After updating both failing boards, we ran two hundred cold power cycles in the thermal chamber without a single hang.",
+        "ja": "不具合のあった2枚を更新後、恒温槽で200回のコールド電源サイクルを回しましたが、ハングは一度も起きませんでした。",
+        "start": 76.17,
+        "end": 83.47
+      },
+      {
+        "id": "s14",
+        "en": "I have already committed the updated PMIC programming file to our hardware repository for factory release.",
+        "ja": "工場リリース用に、更新済みのPMIC書き込みファイルはすでにハードウェアリポジトリへコミット済みです。",
+        "start": 83.47,
+        "end": 90.3
+      },
+      {
+        "id": "s15",
+        "en": "Going forward, let's include a multi-rail power-up waveform check in every board bring-up sign-off.",
+        "ja": "今後はすべての基板立ち上げ承認項目に、複数レールの立ち上がり波形チェックを組み込みましょう。",
+        "start": 90.3,
+        "end": 96.37
+      },
+      {
+        "id": "s16",
+        "en": "Thanks again to the test lab team for helping us track this down before customer demos.",
+        "ja": "顧客デモの前にこれを突き止めるのを手伝ってくれた試験ラボチームに改めて感謝します。",
+        "start": 96.37,
+        "end": 101.58
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "On cold boot,",
+            "ja": "コールドブート時に",
+            "stress": [
+              "cold",
+              "boot"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "the core rail ramps slightly later",
+            "ja": "コア電源がわずかに遅れて立ち上がり",
+            "stress": [
+              "core",
+              "rail",
+              "ramps",
+              "later"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "than the I/O rail,",
+            "ja": "I/O電源よりも",
+            "stress": [
+              "I/O",
+              "rail"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "leaving the chip locked.",
+            "ja": "チップをロック状態のままにしてしまいます",
+            "stress": [
+              "leaving",
+              "chip",
+              "locked"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "cold boot",
+          "ramps",
+          "I/O rail",
+          "locked"
+        ],
+        "note": "ramp（電圧や信号がスロープ状に立ち上がる）と leaving ~ locked（結果として〜がロックされた状態になる）は、ボード立ち上げ報告の必須表現です。",
+        "en": "On cold boot, the core rail ramps slightly later than the I/O rail, leaving the chip locked.",
+        "ja": "コールドブート時にコア電源の立ち上がりがI/O電源よりわずかに遅れ、チップがロック状態になっていました。",
+        "audioUrl": "audio/unit-48/key1.mp3",
+        "durationSec": 5.93
+      },
+      {
+        "sentenceId": "s11",
+        "chunks": [
+          {
+            "en": "Adjusting the PMIC delay register",
+            "ja": "PMICの遅延レジスタを調整することで",
+            "stress": [
+              "Adjusting",
+              "PMIC",
+              "delay",
+              "register"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "brings the power-up sequence",
+            "ja": "電源投入シーケンスを戻します",
+            "stress": [
+              "brings",
+              "power-up",
+              "sequence"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "back into strict compliance.",
+            "ja": "厳格な規格準拠の状態へ",
+            "stress": [
+              "strict",
+              "compliance"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "PMIC",
+          "delay register",
+          "power-up sequence",
+          "strict compliance"
+        ],
+        "note": "bring A back into strict compliance（Aを厳格な規格準拠の状態へ戻す）は、ハードウェア品質・設計審査で信頼感を高める洗練表現です。",
+        "en": "Adjusting the PMIC delay register brings the power-up sequence back into strict compliance.",
+        "ja": "PMICの遅延レジスタを調整することで、電源投入シーケンスが厳格な規格準拠に戻ります。",
+        "audioUrl": "audio/unit-48/key2.mp3",
+        "durationSec": 6.51
+      }
+    ],
+    "wordCount": 259,
+    "durationSec": 102,
+    "audioUrl": "audio/unit-48/full.mp3"
+  },
+  {
+    "id": "unit-49",
+    "title": "【電気】ESD静電気試験の強化と保護ダイオード配置見直し",
+    "titleEn": "ESD Immunity Hardening & TVS Diode Placement",
+    "category": "2-Min Long",
+    "level": "B1+",
+    "voice": "en-US-EmmaNeural",
+    "summary": "冬場の現場で起きたUSB切断トラブルを8kV接触ESD試験で再現し、TVSダイオード配置と筐体GND接続の改善で解決した2分共有。",
+    "scenario": "信頼性・認証レビューで、電気設計エンジニアが静電気放電（ESD）対策のビフォー・アフターを報告している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Let's review the electrostatic discharge hardening work we completed on the front-panel USB port.",
+        "ja": "フロントパネルUSBポートで完了した静電気放電（ESD）耐性強化の作業を振り返りましょう。",
+        "start": 0.1,
+        "end": 6.2
+      },
+      {
+        "id": "s2",
+        "en": "Last winter, two customer sites with very dry air reported intermittent USB communication drops.",
+        "ja": "昨冬、非常に乾燥した環境の顧客サイト2箇所から、USB通信が断続的に切れるという報告がありました。",
+        "start": 6.15,
+        "end": 12.59
+      },
+      {
+        "id": "s3",
+        "en": "Each time a technician touched the metal bezel while plugging in a diagnostic cable, the link froze.",
+        "ja": "作業員が診断ケーブルを挿しながら金属ベゼルに触れるたびに、通信リンクがフリーズしていました。",
+        "start": 12.59,
+        "end": 18.56
+      },
+      {
+        "id": "s4",
+        "en": "Back in our lab, we were able to reproduce the issue consistently using an ESD simulator gun.",
+        "ja": "社内ラボに戻り、ESDシミュレータガンを使って現象を確実に再現することができました。",
+        "start": 18.56,
+        "end": 24.43
+      },
+      {
+        "id": "s5",
+        "en": "During eight-kilovolt contact discharges, the USB interface drops out and forces a manual reboot.",
+        "ja": "8キロボルトの接触放電時に、USBインターフェースが途絶して手動再起動を強いられます。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 24.43,
+        "end": 31.1
+      },
+      {
+        "id": "s6",
+        "en": "Although the chip survived without permanent damage, losing telemetry mid-inspection is unacceptable for our users.",
+        "ja": "チップ自体は恒久破壊を免れましたが、検査途中でテレメトリが途切れるのはユーザーにとって許容できません。",
+        "start": 31.1,
+        "end": 38.04
+      },
+      {
+        "id": "s7",
+        "en": "When we examined the PCB layout, we noticed our protection diodes sat nearly twenty millimeters behind the receptacle.",
+        "ja": "基板レイアウトを調べると、保護ダイオードがコネクタから20ミリ近く奥に配置されていました。",
+        "start": 38.04,
+        "end": 45.02
+      },
+      {
+        "id": "s8",
+        "en": "That long trace acted like an antenna and let high-voltage transients couple into nearby data lines.",
+        "ja": "その長い配線がアンテナのように働き、高電圧の過渡サージが近傍のデータ線へ結合していたのです。",
+        "start": 45.02,
+        "end": 51.27
+      },
+      {
+        "id": "s9",
+        "en": "In addition, the connector shield only tied to ground through a single thin trace on the bottom layer.",
+        "ja": "さらに、コネクタのシールドが裏面層の細い配線1本だけでグランドに接続されていました。",
+        "start": 51.27,
+        "end": 56.69
+      },
+      {
+        "id": "s10",
+        "en": "So we redesigned that corner of the board with strict low-inductance layout rules.",
+        "ja": "そこで基板のそのコーナーを、厳格な低インダクタンス配置ルールで再設計しました。",
+        "start": 56.69,
+        "end": 61.3
+      },
+      {
+        "id": "s11",
+        "en": "Moving the TVS diodes closer to the connector routes the surge straight to chassis ground.",
+        "ja": "TVSダイオードをコネクタに近づけることで、サージを直接シャーシグランドへ逃がせます。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 61.3,
+        "end": 66.61
+      },
+      {
+        "id": "s12",
+        "en": "We also added dense ground stitching vias around the shield tabs to minimize return path impedance.",
+        "ja": "さらにシールドタブ周辺に密なグランドステッチビアを追加し、リターンパスインピーダンスを最小化しました。",
+        "start": 66.61,
+        "end": 72.74
+      },
+      {
+        "id": "s13",
+        "en": "On the updated board, we applied ten positive and ten negative strikes at eight kilovolts contact and fifteen kilovolts air.",
+        "ja": "改良基板では、接触8kV・気中15kVで正負各10回の放電試験を実施しました。",
+        "start": 72.74,
+        "end": 80.52
+      },
+      {
+        "id": "s14",
+        "en": "Not a single packet dropped, and the USB link stayed active throughout the entire test sequence.",
+        "ja": "パケットは1つも落ちず、試験シーケンス全体を通じてUSBリンクが維持されました。",
+        "start": 80.52,
+        "end": 86.38
+      },
+      {
+        "id": "s15",
+        "en": "We have documented these placement rules in our electrical design checklist so future boards start clean.",
+        "ja": "今後の基板が最初から万全になるよう、これらの配置ルールを電気設計チェックリストへ文書化しました。",
+        "start": 86.38,
+        "end": 92.27
+      },
+      {
+        "id": "s16",
+        "en": "With ESD now solid, we are ready to schedule formal compliance testing early next month.",
+        "ja": "ESD耐性が盤石になったので、来月初めに公式の適合性試験を予約する準備が整いました。",
+        "start": 92.27,
+        "end": 97.91
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s5",
+        "chunks": [
+          {
+            "en": "During eight-kilovolt contact discharges,",
+            "ja": "8kVの接触放電時に",
+            "stress": [
+              "eight-kilovolt",
+              "contact",
+              "discharges"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "the USB interface drops out",
+            "ja": "USBインターフェースが途絶し",
+            "stress": [
+              "USB",
+              "interface",
+              "drops",
+              "out"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "and forces a manual reboot.",
+            "ja": "手動再起動を強いてしまいます",
+            "stress": [
+              "forces",
+              "manual",
+              "reboot"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "contact discharges",
+          "drops out",
+          "forces",
+          "manual reboot"
+        ],
+        "note": "force a manual reboot（手動での再起動を余儀なくさせる）は、ハード・ソフト双方の障害深刻度を端的に伝える実践フレーズです。",
+        "en": "During eight-kilovolt contact discharges, the USB interface drops out and forces a manual reboot.",
+        "ja": "8キロボルトの接触放電時に、USBインターフェースが途絶して手動再起動を強いられます。",
+        "audioUrl": "audio/unit-49/key1.mp3",
+        "durationSec": 7.18
+      },
+      {
+        "sentenceId": "s11",
+        "chunks": [
+          {
+            "en": "Moving the TVS diodes",
+            "ja": "TVSダイオードを移すことで",
+            "stress": [
+              "Moving",
+              "TVS",
+              "diodes"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "closer to the connector",
+            "ja": "コネクタのより近くへ",
+            "stress": [
+              "closer",
+              "connector"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "routes the surge",
+            "ja": "サージを誘導（経路付け）します",
+            "stress": [
+              "routes",
+              "surge"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "straight to chassis ground.",
+            "ja": "まっすぐシャーシグランドへと",
+            "stress": [
+              "straight",
+              "chassis",
+              "ground"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "TVS diodes",
+          "closer to",
+          "routes the surge",
+          "chassis ground"
+        ],
+        "note": "route A straight to B（AをBへ真っ直ぐ逃がす・配線する）は、電気配線やノイズ対策のメカニズムを明快に説明できる動詞表現です。",
+        "en": "Moving the TVS diodes closer to the connector routes the surge straight to chassis ground.",
+        "ja": "TVSダイオードをコネクタに近づけることで、サージを直接シャーシグランドへ逃がせます。",
+        "audioUrl": "audio/unit-49/key2.mp3",
+        "durationSec": 5.81
+      }
+    ],
+    "wordCount": 254,
+    "durationSec": 98,
+    "audioUrl": "audio/unit-49/full.mp3"
+  },
+  {
+    "id": "unit-50",
+    "title": "【ソフト】レガシーモノリスの段階移行とシャドートラフィック検証",
+    "titleEn": "Phased Migration from a Legacy Monolith",
+    "category": "2-Min Long",
+    "level": "B2",
+    "voice": "en-US-GuyNeural",
+    "summary": "一括全面刷新（ビッグバンリライト）のリスクを避け、段階切り出しと本番シャドートラフィック検証で安全に移行する2分アーキテクチャ共有。",
+    "scenario": "技術方針レビューで、スタッフエンジニアが課金モノリスのマイクロサービス段階移行プランを他チームへ説明している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Today I'd like to share our migration strategy for modernizing our five-year-old billing monolith.",
+        "ja": "本日は、運用5年になる課金モノリスを刷新するための移行戦略を共有したいと思います。",
+        "start": 0.1,
+        "end": 6.23
+      },
+      {
+        "id": "s2",
+        "en": "Right now, invoicing, tax calculation, and subscription renewals are tightly coupled inside a single codebase.",
+        "ja": "現在、請求発行・税額計算・サブスクリプション更新が単一コードベース内で密結合しています。",
+        "start": 6.18,
+        "end": 13.46
+      },
+      {
+        "id": "s3",
+        "en": "Whenever one team changes a pricing rule, everyone has to wait for a full regression cycle before deploying.",
+        "ja": "1つのチームが料金ルールを変更するたびに、全員がデプロイ前に全体リグレッション試験を待たねばなりません。",
+        "start": 13.46,
+        "end": 20.07
+      },
+      {
+        "id": "s4",
+        "en": "Early on, a few people suggested freezing features for six months to rewrite the entire platform from scratch.",
+        "ja": "当初は6か月間機能開発を止めて、プラットフォーム全体をゼロから書き直そうという意見もありました。",
+        "start": 20.07,
+        "end": 27.17
+      },
+      {
+        "id": "s5",
+        "en": "We looked closely at lessons learned across the industry and decided that path carried far too much risk.",
+        "ja": "業界の教訓を精査した結果、その道はあまりにリスクが大きすぎると判断しました。",
+        "start": 27.17,
+        "end": 33.47
+      },
+      {
+        "id": "s6",
+        "en": "Instead of attempting a big-bang rewrite, we are peeling off one bounded service at a time.",
+        "ja": "一括の全面書き換えを試みる代わりに、境界の明確なサービスを1つずつ段階的に切り出しています。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 33.47,
+        "end": 39.39
+      },
+      {
+        "id": "s7",
+        "en": "We started with invoice PDF generation because it has clean inputs and zero shared database writes.",
+        "ja": "入力が明確でDB書き込みの競合がない請求書PDF生成から着手しました。",
+        "start": 39.39,
+        "end": 45.81
+      },
+      {
+        "id": "s8",
+        "en": "Next up is the tax calculation engine, which handles complex regional rules across twenty countries.",
+        "ja": "次に取り組むのは、20か国の複雑な地域税制を扱う税額計算エンジンです。",
+        "start": 45.81,
+        "end": 52.65
+      },
+      {
+        "id": "s9",
+        "en": "To protect revenue accuracy during the transition, we placed a lightweight routing proxy in front of the monolith.",
+        "ja": "移行中の売上精度を守るため、モノリスの前段に軽量なルーティングプロキシを配置しました。",
+        "start": 52.65,
+        "end": 59.6
+      },
+      {
+        "id": "s10",
+        "en": "For every real request, the proxy sends an asynchronous copy to our new service and logs any response mismatch.",
+        "ja": "すべての実リクエストに対し、プロキシが新サービスへ非同期コピーを送り、レスポンス差異を記録します。",
+        "start": 59.6,
+        "end": 66.82
+      },
+      {
+        "id": "s11",
+        "en": "Users still receive the trusted legacy response while we inspect every single diff in the background.",
+        "ja": "裏側ですべての差分を検証している間も、ユーザーには信頼済みの旧レスポンスが返されます。",
+        "start": 66.82,
+        "end": 73.19
+      },
+      {
+        "id": "s12",
+        "en": "Shadowing live production traffic lets us catch subtle edge cases before switching customers over.",
+        "ja": "本番のライブトラフィックをシャドー検証することで、顧客を切り替える前に微妙なエッジケースを拾えます。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 73.19,
+        "end": 79.26
+      },
+      {
+        "id": "s13",
+        "en": "In fact, shadow testing already caught a rounding discrepancy on Japanese yen invoices that unit tests missed.",
+        "ja": "実際、シャドー試験によって単体テストで見逃していた日本円請求書の端数処理の差異をすでに発見できました。",
+        "start": 79.26,
+        "end": 86.53
+      },
+      {
+        "id": "s14",
+        "en": "Once diffs stay at zero for seven consecutive days, we will gradually shift traffic starting at five percent.",
+        "ja": "差分が7日連続でゼロになれば、5%から段階的にトラフィックを切り替えていきます。",
+        "start": 86.53,
+        "end": 93.67
+      },
+      {
+        "id": "s15",
+        "en": "If latency or error rates ever spike, a single feature flag rolls everything back in seconds.",
+        "ja": "万一レイテンシやエラー率が跳ねても、フィーチャーフラグ1つで数秒以内に全ロールバック可能です。",
+        "start": 93.67,
+        "end": 99.84
+      },
+      {
+        "id": "s16",
+        "en": "I'll share the comparison dashboard link in Slack so any team can follow the rollout progress.",
+        "ja": "どのチームでも移行進捗を追えるよう、比較ダッシュボードのリンクをSlackに共有します。",
+        "start": 99.84,
+        "end": 105.74
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "Instead of attempting",
+            "ja": "試みる代わりに",
+            "stress": [
+              "Instead",
+              "attempting"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "a big-bang rewrite,",
+            "ja": "一括の全面書き換えを",
+            "stress": [
+              "big-bang",
+              "rewrite"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "we are peeling off",
+            "ja": "少しずつ切り出しています",
+            "stress": [
+              "peeling",
+              "off"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "one bounded service at a time.",
+            "ja": "境界の明確なサービスを1つずつ",
+            "stress": [
+              "one",
+              "bounded",
+              "service"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "big-bang rewrite",
+          "peeling off",
+          "bounded service",
+          "at a time"
+        ],
+        "note": "big-bang rewrite（一括全面刷新）と peel off（皮をむくように少しずつ切り出す）は、システム刷新を語るアーキテクトの頻出表現です。",
+        "en": "Instead of attempting a big-bang rewrite, we are peeling off one bounded service at a time.",
+        "ja": "一括の全面書き換えを試みる代わりに、境界の明確なサービスを1つずつ段階的に切り出しています。",
+        "audioUrl": "audio/unit-50/key1.mp3",
+        "durationSec": 6.37
+      },
+      {
+        "sentenceId": "s12",
+        "chunks": [
+          {
+            "en": "Shadowing live production traffic",
+            "ja": "本番トラフィックをシャドー検証することで",
+            "stress": [
+              "Shadowing",
+              "live",
+              "production",
+              "traffic"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "lets us catch subtle edge cases",
+            "ja": "微妙なエッジケースを拾い上げられます",
+            "stress": [
+              "catch",
+              "subtle",
+              "edge",
+              "cases"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "before switching customers over.",
+            "ja": "顧客を切り替える前に",
+            "stress": [
+              "switching",
+              "customers",
+              "over"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "Shadowing",
+          "production traffic",
+          "subtle edge cases",
+          "switching over"
+        ],
+        "note": "switch ~ over（旧から新へ切り替える）と shadow traffic（本番通信を複製して新系へ流す）は、無停止移行の現場で必須の語彙です。",
+        "en": "Shadowing live production traffic lets us catch subtle edge cases before switching customers over.",
+        "ja": "本番のライブトラフィックをシャドー検証することで、顧客を切り替える前に微妙なエッジケースを拾えます。",
+        "audioUrl": "audio/unit-50/key2.mp3",
+        "durationSec": 6.52
+      }
+    ],
+    "wordCount": 264,
+    "durationSec": 106,
+    "audioUrl": "audio/unit-50/full.mp3"
+  },
+  {
+    "id": "unit-51",
+    "title": "【ソフト】DB性能劣化の原因調査と無停止インデックス最適化",
+    "titleEn": "Database Query Bottleneck & Index Optimization",
+    "category": "2-Min Long",
+    "level": "B2",
+    "voice": "en-US-JennyNeural",
+    "summary": "5000万行超えで劣化したダッシュボード応答の原因をフルテーブルスキャンと特定し、オンラインで複合インデックスを追加する2分報告。",
+    "scenario": "バックエンド性能改善ミーティングで、データベース担当エンジニアがスロークエリ解析結果と無停止適用手順を説明している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Thanks everyone for flagging the sluggish reporting dashboard over the past two weeks.",
+        "ja": "この2週間、レポート画面が重くなっていた件をご報告いただきありがとうございます。",
+        "start": 0.1,
+        "end": 5.62
+      },
+      {
+        "id": "s2",
+        "en": "Enterprise customers with large activity histories started seeing page loads stretch past eight seconds.",
+        "ja": "大規模な操作履歴を持つエンタープライズ顧客で、画面読み込みが8秒を超える事象が出始めました。",
+        "start": 5.57,
+        "end": 12.35
+      },
+      {
+        "id": "s3",
+        "en": "At first glance, CPU utilization on our web servers looked normal, which pointed us straight to the database.",
+        "ja": "一見するとWebサーバーのCPU使用率は正常だったため、原因はデータベース側にあると睨みました。",
+        "start": 12.35,
+        "end": 19.89
+      },
+      {
+        "id": "s4",
+        "en": "We pulled the top slow-query logs and ran execution plans against our staging snapshot.",
+        "ja": "上位のスロークエリログを取得し、ステージングのスナップショットに対して実行計画を回しました。",
+        "start": 19.89,
+        "end": 25.96
+      },
+      {
+        "id": "s5",
+        "en": "Every slow dashboard request traced back to a single query filtering events by tenant and timestamp.",
+        "ja": "遅いダッシュボードリクエストはすべて、テナントとタイムスタンプで絞り込む単一クエリに起因していました。",
+        "start": 25.96,
+        "end": 32.69
+      },
+      {
+        "id": "s6",
+        "en": "Once the table grew past fifty million rows, a missing composite index triggered full table scans.",
+        "ja": "テーブルが5,000万行を超えた時点で、複合インデックス不足によりフルテーブルスキャンが起きていました。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 32.69,
+        "end": 39.73
+      },
+      {
+        "id": "s7",
+        "en": "Earlier this year, the dataset was small enough to fit inside memory, so the slowdown stayed invisible.",
+        "ja": "今年前半はデータセットがメモリに収まる規模だったため、遅延が表面化していませんでした。",
+        "start": 39.73,
+        "end": 46.6
+      },
+      {
+        "id": "s8",
+        "en": "Now, however, each scan reads gigabytes off disk and spikes query latency for other services sharing the cluster.",
+        "ja": "しかし今では1回のスキャンで数GBをディスクから読み込み、クラスタを共有する他サービスの応答遅延まで引き起こしています。",
+        "start": 46.6,
+        "end": 54.57
+      },
+      {
+        "id": "s9",
+        "en": "Adding a composite index on tenant ID and created timestamp cuts execution time from seven seconds to twelve milliseconds.",
+        "ja": "テナントIDと作成日時の複合インデックスを追加すると、実行時間が7秒から12ミリ秒へ激減します。",
+        "start": 54.57,
+        "end": 62.98
+      },
+      {
+        "id": "s10",
+        "en": "Of course, running a standard index creation command on a busy table would lock writes and cause an outage.",
+        "ja": "もちろん、高負荷テーブルで通常のインデックス作成を実行すると書き込みロックがかかり障害になります。",
+        "start": 62.98,
+        "end": 70.04
+      },
+      {
+        "id": "s11",
+        "en": "We can build the new index concurrently so production writes stay completely unaffected.",
+        "ja": "新しいインデックスをコンカレント（無停止）で構築できるため、本番の書き込みには一切影響しません。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 70.04,
+        "end": 75.78
+      },
+      {
+        "id": "s12",
+        "en": "We already rehearsed the exact migration script on a production-sized clone, and it finished cleanly in fourteen minutes.",
+        "ja": "本番同等サイズのクローンで手順を事前リハーサル済みで、14分で問題なく完了しました。",
+        "start": 75.78,
+        "end": 83.87
+      },
+      {
+        "id": "s13",
+        "en": "We plan to run the change during tomorrow's low-traffic window while monitoring disk I/O closely.",
+        "ja": "ディスクI/Oを綿密に監視しながら、明日の低トラフィック時間帯に適用する計画です。",
+        "start": 83.87,
+        "end": 90.13
+      },
+      {
+        "id": "s14",
+        "en": "Beyond this immediate fix, we are also adding automated slow-query alerts to catch missing indexes early.",
+        "ja": "今回の即時修正に加え、インデックス漏れを早期検知する自動スロークエリアラートも導入します。",
+        "start": 90.13,
+        "end": 97.21
+      },
+      {
+        "id": "s15",
+        "en": "Any migration touching tables over one million rows will also require an execution plan check in pull requests.",
+        "ja": "100万行超のテーブルを触るマイグレーションには、PR段階での実行計画チェックも必須化します。",
+        "start": 97.21,
+        "end": 104.85
+      },
+      {
+        "id": "s16",
+        "en": "Let me know if you see any scheduling conflicts with tomorrow's maintenance window.",
+        "ja": "明日の作業時間帯とぶつかる予定があればお知らせください。",
+        "start": 104.85,
+        "end": 110.0
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "Once the table grew past fifty million rows,",
+            "ja": "テーブルが5,000万行を超えると",
+            "stress": [
+              "table",
+              "grew",
+              "fifty",
+              "million",
+              "rows"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "a missing composite index",
+            "ja": "不足していた複合インデックスが",
+            "stress": [
+              "missing",
+              "composite",
+              "index"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "triggered full table scans.",
+            "ja": "フルテーブルスキャンを引き起こしました",
+            "stress": [
+              "triggered",
+              "full",
+              "table",
+              "scans"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "fifty million rows",
+          "composite index",
+          "triggered",
+          "full table scans"
+        ],
+        "note": "スケールに伴う性能劣化（昔は大丈夫だったのにデータ増で顕在化）を論理的に説明する定番フレームです。",
+        "en": "Once the table grew past fifty million rows, a missing composite index triggered full table scans.",
+        "ja": "テーブルが5,000万行を超えた時点で、複合インデックス不足によりフルテーブルスキャンが起きていました。",
+        "audioUrl": "audio/unit-51/key1.mp3",
+        "durationSec": 7.5
+      },
+      {
+        "sentenceId": "s11",
+        "chunks": [
+          {
+            "en": "We can build the new index concurrently",
+            "ja": "新インデックスをオンライン並行構築できるので",
+            "stress": [
+              "build",
+              "index",
+              "concurrently"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "so production writes",
+            "ja": "本番の書き込み処理は",
+            "stress": [
+              "production",
+              "writes"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "stay completely unaffected.",
+            "ja": "完全に影響を受けずに済みます",
+            "stress": [
+              "completely",
+              "unaffected"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "build concurrently",
+          "production writes",
+          "completely unaffected"
+        ],
+        "note": "stay completely unaffected（一切影響を受けずに済む）は、本番メンテや変更審査（CAB）で関係者を安心させる決め台詞です。",
+        "en": "We can build the new index concurrently so production writes stay completely unaffected.",
+        "ja": "新しいインデックスをコンカレント（無停止）で構築できるため、本番の書き込みには一切影響しません。",
+        "audioUrl": "audio/unit-51/key2.mp3",
+        "durationSec": 6.2
+      }
+    ],
+    "wordCount": 257,
+    "durationSec": 110,
+    "audioUrl": "audio/unit-51/full.mp3"
+  },
+  {
+    "id": "unit-52",
+    "title": "【ソフト】API後方互換性の維持と段階的な非推奨化計画",
+    "titleEn": "API Versioning & Graceful Deprecation Plan",
+    "category": "2-Min Long",
+    "level": "B1+",
+    "voice": "en-US-AriaNeural",
+    "summary": "旧APIエンドポイントを顧客連携を壊さずに終了するための、6か月事前通知・非推奨ヘッダー付与・移行ガイド整備の2分提案。",
+    "scenario": "プラットフォームAPI計画会議で、APIリードがバージョン1終了（Sunset）に向けた段階的デプリケーション手順を説明している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "I want to align today on our retirement plan for version one of the public telemetry API.",
+        "ja": "本日は公開テレメトリAPIバージョン1の終了計画について認識を合わせたいと思います。",
+        "start": 0.1,
+        "end": 6.37
+      },
+      {
+        "id": "s2",
+        "en": "Version two has been live for nearly a year and already handles eighty-five percent of total traffic.",
+        "ja": "バージョン2は稼働から約1年が経ち、すでに全トラフィックの85%を処理しています。",
+        "start": 6.32,
+        "end": 13.2
+      },
+      {
+        "id": "s3",
+        "en": "Maintaining both versions forces our team to duplicate security patches and slows down new schema features.",
+        "ja": "両バージョンの保守によりセキュリティパッチの二重対応が発生し、新スキーマ開発も遅れています。",
+        "start": 13.2,
+        "end": 20.68
+      },
+      {
+        "id": "s4",
+        "en": "Still, we have around thirty enterprise customers who continue calling legacy endpoints every day.",
+        "ja": "とはいえ、約30社のエンタープライズ顧客が今も毎日旧エンドポイントを呼び出しています。",
+        "start": 20.68,
+        "end": 27.55
+      },
+      {
+        "id": "s5",
+        "en": "Breaking backward compatibility without warning would disrupt dozens of enterprise integrations overnight.",
+        "ja": "予告なく後方互換性を壊せば、一夜にして数十社のエンタープライズ連携が止まってしまいます。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 27.55,
+        "end": 34.76
+      },
+      {
+        "id": "s6",
+        "en": "That kind of surprise erodes customer trust and floods our support engineers with urgent escalations.",
+        "ja": "そうした抜き打ちの変更は顧客の信頼を損ね、サポート陣へ緊急エスカレーションが殺到します。",
+        "start": 34.76,
+        "end": 41.73
+      },
+      {
+        "id": "s7",
+        "en": "So we are proposing a transparent six-month deprecation timeline with clear checkpoints along the way.",
+        "ja": "そこで、途中に明確なチェックポイントを置いた透明性の高い6か月の非推奨化タイムラインを提案します。",
+        "start": 41.73,
+        "end": 48.66
+      },
+      {
+        "id": "s8",
+        "en": "First, we will publish a concise migration guide with side-by-side request and response examples.",
+        "ja": "まず、新旧のリクエストとレスポンスを並べて比較した簡潔な移行ガイドを公開します。",
+        "start": 48.66,
+        "end": 55.78
+      },
+      {
+        "id": "s9",
+        "en": "For most clients, upgrading requires renaming just three JSON fields and updating the auth header.",
+        "ja": "大半のクライアントにとって、移行作業はJSONフィールド名3箇所と認証ヘッダーの更新だけで済みます。",
+        "start": 55.78,
+        "end": 63.14
+      },
+      {
+        "id": "s10",
+        "en": "Second, we want developers to notice the upcoming change right inside their existing monitoring tools.",
+        "ja": "2つ目に、開発者が既存の監視ツールの中で今後の変更にすぐ気づけるようにしたいです。",
+        "start": 63.14,
+        "end": 70.24
+      },
+      {
+        "id": "s11",
+        "en": "Adding deprecation headers today gives partners clear visibility long before the sunset date.",
+        "ja": "今日から非推奨ヘッダーを付与しておけば、終了日のずっと前からパートナーへ明確な見通しを提供できます。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 70.24,
+        "end": 76.69
+      },
+      {
+        "id": "s12",
+        "en": "At the same time, our telemetry dashboard will track exactly which API keys still hit version one.",
+        "ja": "同時にテレメトリダッシュボードで、どのAPIキーが依然バージョン1を叩いているかを正確に追跡します。",
+        "start": 76.69,
+        "end": 83.79
+      },
+      {
+        "id": "s13",
+        "en": "At the ninety-day mark, account managers will reach out directly to any remaining high-volume accounts.",
+        "ja": "残り90日時点で、アカウントマネージャーが残存する大口顧客へ直接連絡を入れます。",
+        "start": 83.79,
+        "end": 90.73
+      },
+      {
+        "id": "s14",
+        "en": "We will also host two short office-hour sessions so partner engineers can ask live migration questions.",
+        "ja": "またパートナーエンジニアがリアルタイムに移行質問できる短いオフィスアワーも2回開催します。",
+        "start": 90.73,
+        "end": 98.05
+      },
+      {
+        "id": "s15",
+        "en": "That gives everyone a smooth runway while keeping our engineering roadmap clean for next year.",
+        "ja": "これにより全員に無理のない移行期間を確保しつつ、来年の開発ロードマップをすっきり保てます。",
+        "start": 98.05,
+        "end": 104.23
+      },
+      {
+        "id": "s16",
+        "en": "Please review the draft customer email by Friday so we can send the announcement next Monday.",
+        "ja": "来週月曜に案内を出せるよう、金曜までに顧客向けメール案をご確認お願いします。",
+        "start": 104.23,
+        "end": 110.44
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s5",
+        "chunks": [
+          {
+            "en": "Breaking backward compatibility",
+            "ja": "後方互換性を壊すことは",
+            "stress": [
+              "Breaking",
+              "backward",
+              "compatibility"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "without warning",
+            "ja": "予告なしに",
+            "stress": [
+              "without",
+              "warning"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "would disrupt dozens of enterprise integrations",
+            "ja": "数十社の法人連携を止めてしまいます",
+            "stress": [
+              "disrupt",
+              "dozens",
+              "enterprise",
+              "integrations"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "overnight.",
+            "ja": "一夜にして",
+            "stress": [
+              "overnight"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "backward compatibility",
+          "without warning",
+          "disrupt",
+          "enterprise integrations"
+        ],
+        "note": "break backward compatibility（後方互換性を壊す）と disrupt ~ overnight（一夜にして業務を止める）は、API・SDK設計レビューの定番です。",
+        "en": "Breaking backward compatibility without warning would disrupt dozens of enterprise integrations overnight.",
+        "ja": "予告なく後方互換性を壊せば、一夜にして数十社のエンタープライズ連携が止まってしまいます。",
+        "audioUrl": "audio/unit-52/key1.mp3",
+        "durationSec": 7.66
+      },
+      {
+        "sentenceId": "s11",
+        "chunks": [
+          {
+            "en": "Adding deprecation headers today",
+            "ja": "今日非推奨ヘッダーを追加しておくことで",
+            "stress": [
+              "Adding",
+              "deprecation",
+              "headers",
+              "today"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "gives partners clear visibility",
+            "ja": "パートナーへ明確な見通しを与えられます",
+            "stress": [
+              "partners",
+              "clear",
+              "visibility"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "long before the sunset date.",
+            "ja": "提供終了日のずっと前から",
+            "stress": [
+              "long",
+              "before",
+              "sunset",
+              "date"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "deprecation headers",
+          "clear visibility",
+          "long before",
+          "sunset date"
+        ],
+        "note": "sunset date（サービス・機能の終了日）と clear visibility（見通しの良さ）は、プラットフォーム運用やPM連携で頻出する洗練表現です。",
+        "en": "Adding deprecation headers today gives partners clear visibility long before the sunset date.",
+        "ja": "今日から非推奨ヘッダーを付与しておけば、終了日のずっと前からパートナーへ明確な見通しを提供できます。",
+        "audioUrl": "audio/unit-52/key2.mp3",
+        "durationSec": 6.9
+      }
+    ],
+    "wordCount": 242,
+    "durationSec": 111,
+    "audioUrl": "audio/unit-52/full.mp3"
+  },
+  {
+    "id": "unit-53",
+    "title": "【オフィス】新メンバーのオンボーディングと最初の30日プラン",
+    "titleEn": "Onboarding a New Teammate & First 30-Day Plan",
+    "category": "2-Min Long",
+    "level": "B1+",
+    "voice": "en-US-AndrewNeural",
+    "summary": "新しく加わったエンジニアに対し、最初の2週間は焦らず文脈理解に集中し、公開チャンネルで気軽に質問してほしいと伝える2分歓迎トーク。",
+    "scenario": "入社初日のキックオフ1on1で、テックリードが新メンバーへ最初の30日間の進め方とチーム文化を温かく説明している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Welcome aboard, Kenji, and we are genuinely thrilled to have you join the platform team.",
+        "ja": "入社おめでとうございます、ケンジさん。プラットフォームチームへお迎えできて本当に嬉しいです。",
+        "start": 0.1,
+        "end": 5.42
+      },
+      {
+        "id": "s2",
+        "en": "I know the first week at a new company can feel like drinking from a firehose.",
+        "ja": "新しい会社での最初の1週間は、情報量が押し寄せて圧倒されやすいものですよね。",
+        "start": 5.37,
+        "end": 9.74
+      },
+      {
+        "id": "s3",
+        "en": "There are dozens of repositories, internal acronyms, and Slack channels to make sense of.",
+        "ja": "理解すべきリポジトリや社内略語、Slackチャンネルが何十もありますから。",
+        "start": 9.74,
+        "end": 15.41
+      },
+      {
+        "id": "s4",
+        "en": "So before we look at any tickets, I want to set clear and realistic expectations for your ramp-up period.",
+        "ja": "ですのでチケットを見る前に、立ち上がり期間（ランプアップ）に向けた明確で現実的な期待値をお伝えします。",
+        "start": 15.41,
+        "end": 22.07
+      },
+      {
+        "id": "s5",
+        "en": "During your first two weeks, focus on building context rather than rushing to ship code.",
+        "ja": "最初の2週間は、急いでコードを出荷するよりも背景・文脈を理解することに集中してください。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 22.07,
+        "end": 27.38
+      },
+      {
+        "id": "s6",
+        "en": "Take time to read our architecture notes, shadow a couple of code reviews, and meet key partners.",
+        "ja": "アーキテクチャ資料を読み、コードレビューをいくつか見学し、主要な関係者と顔合わせする時間を取ってください。",
+        "start": 27.38,
+        "end": 33.2
+      },
+      {
+        "id": "s7",
+        "en": "We paired you up with Maya as your onboarding buddy, and she has blocked time daily to help.",
+        "ja": "オンボーディングバディとしてマヤさんとペアを組んでおり、毎日サポート用の時間を確保してくれています。",
+        "start": 33.2,
+        "end": 38.28
+      },
+      {
+        "id": "s8",
+        "en": "In week two, we picked two small starter bugs so you can practice the full build and deploy loop safely.",
+        "ja": "2週目には、ビルドからデプロイまでの一連の流れを安全に練習できるよう、小さなスターターバグを2件選びました。",
+        "start": 38.28,
+        "end": 44.69
+      },
+      {
+        "id": "s9",
+        "en": "Please remember that there are truly no dumb questions here, especially around undocumented legacy tools.",
+        "ja": "特に文書化されていない旧ツール周りなど、ここでは本当に「聞いてはいけない質問」はありませんので安心してください。",
+        "start": 44.69,
+        "end": 50.91
+      },
+      {
+        "id": "s10",
+        "en": "Whenever something in our setup guide looks outdated, your fresh eyes are actually a huge gift to the team.",
+        "ja": "セットアップ手順書で古い記述があれば、あなたの新鮮な視点はチームにとってむしろ大きな財産になります。",
+        "start": 50.91,
+        "end": 56.73
+      },
+      {
+        "id": "s11",
+        "en": "Please post questions in the public channel so everyone benefits from the answers later.",
+        "ja": "後から全員がその回答の恩恵を受けられるよう、質問はぜひ公開チャンネルへ投稿してください。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 56.73,
+        "end": 61.47
+      },
+      {
+        "id": "s12",
+        "en": "By the end of your first month, our goal is simply that you feel comfortable owning a small feature end to end.",
+        "ja": "最初の1か月の終わりには、小さな機能を最初から最後まで安心して担当できるようになることが目標です。",
+        "start": 61.47,
+        "end": 67.6
+      },
+      {
+        "id": "s13",
+        "en": "Nobody expects you to hit the ground running on day one without support.",
+        "ja": "初日からサポートなしで即戦力としてフル稼働することは誰も期待していません。",
+        "start": 67.6,
+        "end": 71.5
+      },
+      {
+        "id": "s14",
+        "en": "Let's check in for fifteen minutes every Friday this month to adjust the pace if anything feels too fast or too slow.",
+        "ja": "今月は毎週金曜に15分チェックインして、ペースが速すぎたり遅すぎたりすれば調整しましょう。",
+        "start": 71.5,
+        "end": 78.56
+      },
+      {
+        "id": "s15",
+        "en": "For today, just focus on getting your laptop configured and grabbing lunch with the team at noon.",
+        "ja": "今日はまずPC環境のセットアップと、正午のチームランチを楽しむことに集中してください。",
+        "start": 78.56,
+        "end": 83.53
+      },
+      {
+        "id": "s16",
+        "en": "How does that thirty-day outline sound to you so far?",
+        "ja": "ここまでの30日プランの概要、感触はいかがでしょうか？",
+        "start": 83.53,
+        "end": 86.5
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s5",
+        "chunks": [
+          {
+            "en": "During your first two weeks,",
+            "ja": "最初の2週間は",
+            "stress": [
+              "first",
+              "two",
+              "weeks"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "focus on building context",
+            "ja": "文脈（背景）をつかむことに集中してください",
+            "stress": [
+              "focus",
+              "building",
+              "context"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "rather than rushing to ship code.",
+            "ja": "急いでコードを出荷するよりも",
+            "stress": [
+              "rushing",
+              "ship",
+              "code"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "first two weeks",
+          "building context",
+          "rushing",
+          "ship code"
+        ],
+        "note": "build context（業務背景や全体像の理解を積み上げる）は、テック企業のオンボーディングやマネジメントで非常によく使われる自然な表現です。",
+        "en": "During your first two weeks, focus on building context rather than rushing to ship code.",
+        "ja": "最初の2週間は、急いでコードを出荷するよりも背景・文脈を理解することに集中してください。",
+        "audioUrl": "audio/unit-53/key1.mp3",
+        "durationSec": 5.81
+      },
+      {
+        "sentenceId": "s11",
+        "chunks": [
+          {
+            "en": "Please post questions",
+            "ja": "質問を投稿してください",
+            "stress": [
+              "post",
+              "questions"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "in the public channel",
+            "ja": "公開チャンネルへ",
+            "stress": [
+              "public",
+              "channel"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "so everyone benefits",
+            "ja": "全員が恩恵を受けられるように",
+            "stress": [
+              "everyone",
+              "benefits"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "from the answers later.",
+            "ja": "その回答から後々も",
+            "stress": [
+              "answers",
+              "later"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "post questions",
+          "public channel",
+          "everyone benefits",
+          "answers"
+        ],
+        "note": "DMではなく公開チャンネルでの質問を前向きに促す表現。リモート・グローバル職場でのナレッジ共有文化づくりにそのまま使えます。",
+        "en": "Please post questions in the public channel so everyone benefits from the answers later.",
+        "ja": "後から全員がその回答の恩恵を受けられるよう、質問はぜひ公開チャンネルへ投稿してください。",
+        "audioUrl": "audio/unit-53/key2.mp3",
+        "durationSec": 5.25
+      }
+    ],
+    "wordCount": 266,
+    "durationSec": 87,
+    "audioUrl": "audio/unit-53/full.mp3"
+  },
+  {
+    "id": "unit-54",
+    "title": "【オフィス】ハイブリッド勤務での非同期コミュニケーション改善",
+    "titleEn": "Improving Async Communication in a Hybrid Team",
+    "category": "2-Min Long",
+    "level": "B1+",
+    "voice": "en-US-AvaNeural",
+    "summary": "会議疲れと深い作業時間の不足を解決するため、定例報告を事前テキスト共有へ移行し、ライブ会議を意思決定に絞る2分提案。",
+    "scenario": "チーム運営の振り返り会議で、プロジェクトリードがハイブリッド勤務に合った非同期ルール（Async-First）を提案している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Thanks everyone for filling out our quarterly team health survey last week.",
+        "ja": "先週の四半期チームヘルスアンケートにご回答いただきありがとうございます。",
+        "start": 0.1,
+        "end": 4.38
+      },
+      {
+        "id": "s2",
+        "en": "One theme came through loud and clear across both our Tokyo office and remote engineers.",
+        "ja": "東京オフィスとリモートエンジニアの双方から、1つのテーマがはっきりと浮かび上がりました。",
+        "start": 4.33,
+        "end": 10.37
+      },
+      {
+        "id": "s3",
+        "en": "Everyone appreciates staying aligned, yet meeting fatigue has quietly started eating into our week.",
+        "ja": "認識を合わせる大切さは皆が認めつつも、会議疲れが静かに1週間の時間を圧迫し始めています。",
+        "start": 10.37,
+        "end": 17.02
+      },
+      {
+        "id": "s4",
+        "en": "When you look at an average Tuesday calendar, most folks have three or four check-ins scattered across the afternoon.",
+        "ja": "平均的な火曜日のカレンダーを見ると、大半のメンバーが午後に3〜4件の定例が細切れに入っています。",
+        "start": 17.02,
+        "end": 24.46
+      },
+      {
+        "id": "s5",
+        "en": "Back-to-back status meetings leave very few uninterrupted blocks for deep engineering work.",
+        "ja": "連続した進捗確認会議のせいで、深い開発作業に使える途切れない時間がほとんど残っていません。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 24.46,
+        "end": 30.58
+      },
+      {
+        "id": "s6",
+        "en": "Worse yet, teammates in other time zones often have to dial in late at night just to hear routine updates.",
+        "ja": "さらに悪いことに、別タイムゾーンの仲間が単なる定例報告を聞くためだけに深夜接続する羽目になっています。",
+        "start": 30.58,
+        "end": 37.19
+      },
+      {
+        "id": "s7",
+        "en": "I'd like to pilot a simple async-first habit for the next four weeks and see how it feels.",
+        "ja": "そこで次の4週間、シンプルな非同期ファーストの習慣を試行して感触を見てみたいです。",
+        "start": 37.19,
+        "end": 43.0
+      },
+      {
+        "id": "s8",
+        "en": "First, let's move pure status updates to a short bullet list posted every Monday morning.",
+        "ja": "1つ目に、純粋な進捗報告は毎週月曜朝に投稿する短い箇条書きへ移行しましょう。",
+        "start": 43.0,
+        "end": 49.31
+      },
+      {
+        "id": "s9",
+        "en": "Second, any live meeting over thirty minutes should have a brief doc shared at least two hours earlier.",
+        "ja": "2つ目に、30分を超えるライブ会議は、最低2時間前までに簡潔な資料を事前共有するようにします。",
+        "start": 49.31,
+        "end": 56.21
+      },
+      {
+        "id": "s10",
+        "en": "People can leave quick clarifying questions in the margins before we even step into the room.",
+        "ja": "そうすれば会議室に入る前から、余白コメントで簡単な確認質問を済ませられます。",
+        "start": 56.21,
+        "end": 61.87
+      },
+      {
+        "id": "s11",
+        "en": "If we share written updates ahead of time, we can save live calls for real decisions.",
+        "ja": "書面での進捗共有を事前に行えば、ライブ会議を本当の意思決定のために取っておけます。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 61.87,
+        "end": 67.78
+      },
+      {
+        "id": "s12",
+        "en": "We will also protect Wednesday afternoons as a no-meeting deep work block across the entire group.",
+        "ja": "また水曜の午後はグループ全体で「会議なしのディープワーク枠」として保護します。",
+        "start": 67.78,
+        "end": 73.77
+      },
+      {
+        "id": "s13",
+        "en": "Of course, urgent blockers or tricky design debates still deserve a quick live huddle anytime.",
+        "ja": "もちろん、緊急のブロッカーや難しい設計議論はいつでも即座にライブで相談して構いません。",
+        "start": 73.77,
+        "end": 80.1
+      },
+      {
+        "id": "s14",
+        "en": "The goal isn't avoiding conversation; it's making the time we spend together far more valuable.",
+        "ja": "目的は会話を避けることではなく、一緒に過ごす時間の価値をずっと高めることです。",
+        "start": 80.1,
+        "end": 86.21
+      },
+      {
+        "id": "s15",
+        "en": "After one month, we'll review calendar hours and survey scores to decide what to keep.",
+        "ja": "1か月後に会議時間とアンケートスコアを見直し、何を定着させるか決めましょう。",
+        "start": 86.21,
+        "end": 92.32
+      },
+      {
+        "id": "s16",
+        "en": "What's one recurring meeting on your calendar right now that you think could go async first?",
+        "ja": "今あなたのカレンダーにある定例の中で、まず非同期化できそうな会議はどれでしょうか？",
+        "start": 92.32,
+        "end": 97.26
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s5",
+        "chunks": [
+          {
+            "en": "Back-to-back status meetings",
+            "ja": "連続する進捗会議は",
+            "stress": [
+              "Back-to-back",
+              "status",
+              "meetings"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "leave very few uninterrupted blocks",
+            "ja": "途切れないまとまった時間をほとんど残しません",
+            "stress": [
+              "few",
+              "uninterrupted",
+              "blocks"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "for deep engineering work.",
+            "ja": "深いエンジニアリング作業のための",
+            "stress": [
+              "deep",
+              "engineering",
+              "work"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "Back-to-back",
+          "status meetings",
+          "uninterrupted blocks",
+          "deep work"
+        ],
+        "note": "back-to-back meetings（隙間なく連続した会議）と uninterrupted block（邪魔されない集中時間枠）は、現代のオフィス英語で超頻出です。",
+        "en": "Back-to-back status meetings leave very few uninterrupted blocks for deep engineering work.",
+        "ja": "連続した進捗確認会議のせいで、深い開発作業に使える途切れない時間がほとんど残っていません。",
+        "audioUrl": "audio/unit-54/key1.mp3",
+        "durationSec": 6.62
+      },
+      {
+        "sentenceId": "s11",
+        "chunks": [
+          {
+            "en": "If we share written updates",
+            "ja": "もし書面での進捗報告を共有すれば",
+            "stress": [
+              "share",
+              "written",
+              "updates"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "ahead of time,",
+            "ja": "前もって（事前に）",
+            "stress": [
+              "ahead",
+              "time"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "we can save live calls",
+            "ja": "ライブ会議を取っておけます",
+            "stress": [
+              "save",
+              "live",
+              "calls"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "for real decisions.",
+            "ja": "本当の意思決定のために",
+            "stress": [
+              "real",
+              "decisions"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "written updates",
+          "ahead of time",
+          "save live calls",
+          "real decisions"
+        ],
+        "note": "save A for B（AをBのために温存する）＋ ahead of time（事前に）は、働き方改善や会議運営の提案でそのまま使える名フレーズです。",
+        "en": "If we share written updates ahead of time, we can save live calls for real decisions.",
+        "ja": "書面での進捗共有を事前に行えば、ライブ会議を本当の意思決定のために取っておけます。",
+        "audioUrl": "audio/unit-54/key2.mp3",
+        "durationSec": 6.41
+      }
+    ],
+    "wordCount": 252,
+    "durationSec": 98,
+    "audioUrl": "audio/unit-54/full.mp3"
+  },
+  {
+    "id": "unit-55",
+    "title": "【オフィス】四半期レビューでの成果共有とキャリア目標相談",
+    "titleEn": "Quarterly Check-In & Career Growth Discussion",
+    "category": "2-Min Long",
+    "level": "B1+",
+    "voice": "en-US-EmmaNeural",
+    "summary": "マネージャーとの四半期振り返りで自分の具体的貢献を的確に伝えつつ、次期に向けたリーダーシップ挑戦の希望を相談する2分トーク。",
+    "scenario": "四半期ごとのキャリア1on1で、エンジニアが直近3か月の振り返りと次のステップに向けた希望をマネージャーへ伝えている。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Thanks for setting aside time today for our quarterly career check-in.",
+        "ja": "本日の四半期キャリアチェックインに時間を取っていただきありがとうございます。",
+        "start": 0.1,
+        "end": 4.05
+      },
+      {
+        "id": "s2",
+        "en": "I put together a short reflection doc covering concrete impact from this quarter and my goals for the next one.",
+        "ja": "今四半期の具体的な成果と来期の目標をまとめた短い振り返りメモを用意しました。",
+        "start": 4.0,
+        "end": 10.26
+      },
+      {
+        "id": "s3",
+        "en": "On the delivery side, our biggest challenge was stabilizing the sensor integration pipeline before the trade show.",
+        "ja": "デリバリー面での最大の課題は、展示会前にセンサー統合パイプラインを安定化させることでした。",
+        "start": 10.26,
+        "end": 16.85
+      },
+      {
+        "id": "s4",
+        "en": "Two teams were blocked on mismatched data formats, and schedule pressure was rising quickly.",
+        "ja": "2つのチームがデータ形式の不一致で詰まっており、スケジュールプレッシャーが急激に高まっていました。",
+        "start": 16.85,
+        "end": 22.14
+      },
+      {
+        "id": "s5",
+        "en": "I coordinated a joint debugging session, wrote an automated schema validator, and documented the clean handoff.",
+        "ja": "私は合同デバッグ会を主導し、自動スキーマ検証ツールを書いて、明確な引き継ぎ手順を文書化しました。",
+        "start": 22.14,
+        "end": 29.04
+      },
+      {
+        "id": "s6",
+        "en": "Looking back on this quarter, I'm proudest of helping unblock our cross-team release on time.",
+        "ja": "今四半期を振り返ると、部門横断リリースを期限通りにアンブロックできたことが一番の誇りです。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 29.04,
+        "end": 34.17
+      },
+      {
+        "id": "s7",
+        "en": "That project also showed me how much I enjoy bridging technical gaps between hardware and software groups.",
+        "ja": "そのプロジェクトを通じて、ハードとソフトのチームの技術的な橋渡しをする仕事が好きなことにも気づきました。",
+        "start": 34.17,
+        "end": 40.57
+      },
+      {
+        "id": "s8",
+        "en": "On the flip side, I noticed one growth area where I want to be much more intentional.",
+        "ja": "一方で、もっと意識的に伸ばしたい成長領域も1つ見つかりました。",
+        "start": 40.57,
+        "end": 45.41
+      },
+      {
+        "id": "s9",
+        "en": "In larger cross-functional reviews, I sometimes hold back my recommendations until someone asks directly.",
+        "ja": "大人数の部門横断レビューでは、直接振られるまで自分の提案を控えてしまうことがありました。",
+        "start": 45.41,
+        "end": 51.79
+      },
+      {
+        "id": "s10",
+        "en": "Over the coming months, I'd like to build stronger visibility and speak up earlier when trade-offs emerge.",
+        "ja": "今後数か月は、存在感をさらに高め、トレードオフが見えた段階でもっと早く発言できるようになりたいです。",
+        "start": 51.79,
+        "end": 57.71
+      },
+      {
+        "id": "s11",
+        "en": "I think the best way to practice that is by stepping into a visible coordination role.",
+        "ja": "それを実践する最善の方法は、見える形での調整・進行役に踏み出すことだと考えています。",
+        "start": 57.71,
+        "end": 62.67
+      },
+      {
+        "id": "s12",
+        "en": "Next quarter, I'd love to take the lead on a design review to stretch my facilitation skills.",
+        "ja": "来四半期はファシリテーション力を伸ばすため、ぜひ設計レビューのリード役を担いたいです。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 62.67,
+        "end": 68.25
+      },
+      {
+        "id": "s13",
+        "en": "The upcoming telemetry architecture overhaul looks like a great stretch opportunity if there's room.",
+        "ja": "もし枠があれば、次期のテレメトリ基盤刷新は絶好のストレッチ機会になりそうです。",
+        "start": 68.25,
+        "end": 73.87
+      },
+      {
+        "id": "s14",
+        "en": "I'd also appreciate candid feedback from you on where you see my biggest leverage for the team.",
+        "ja": "チームにとって私の強みが一番活きる点についても、率直なフィードバックをいただけると嬉しいです。",
+        "start": 73.87,
+        "end": 79.08
+      },
+      {
+        "id": "s15",
+        "en": "Even one or two specific suggestions will help me focus my effort where it matters most.",
+        "ja": "具体的な提案を1〜2点いただくだけでも、最も重要な箇所へ注力する助けになります。",
+        "start": 79.08,
+        "end": 84.5
+      },
+      {
+        "id": "s16",
+        "en": "How does that direction align with the team's priorities for next quarter?",
+        "ja": "この方向性は、来四半期のチーム優先事項とどう噛み合いそうでしょうか？",
+        "start": 84.5,
+        "end": 88.51
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "Looking back on this quarter,",
+            "ja": "今四半期を振り返ると",
+            "stress": [
+              "Looking",
+              "back",
+              "quarter"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "I'm proudest of",
+            "ja": "私が最も誇りに思っているのは",
+            "stress": [
+              "proudest"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "helping unblock our cross-team release",
+            "ja": "部門横断リリースの詰まりを解消できたことです",
+            "stress": [
+              "unblock",
+              "cross-team",
+              "release"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "on time.",
+            "ja": "期限通りに",
+            "stress": [
+              "on",
+              "time"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "Looking back on",
+          "proudest of",
+          "unblock",
+          "cross-team release"
+        ],
+        "note": "評価面談や1on1で自慢げにならず成果を伝える黄金フレーズ。helping unblock ~（チームの詰まりを解消した）は特に高評価につながります。",
+        "en": "Looking back on this quarter, I'm proudest of helping unblock our cross-team release on time.",
+        "ja": "今四半期を振り返ると、部門横断リリースを期限通りにアンブロックできたことが一番の誇りです。",
+        "audioUrl": "audio/unit-55/key1.mp3",
+        "durationSec": 5.64
+      },
+      {
+        "sentenceId": "s12",
+        "chunks": [
+          {
+            "en": "Next quarter,",
+            "ja": "来四半期は",
+            "stress": [
+              "Next",
+              "quarter"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "I'd love to take the lead",
+            "ja": "ぜひリード役を担いたいです",
+            "stress": [
+              "love",
+              "take",
+              "lead"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "on a design review",
+            "ja": "設計レビューにおいて",
+            "stress": [
+              "design",
+              "review"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "to stretch my facilitation skills.",
+            "ja": "自分のファシリテーション力を伸ばすために",
+            "stress": [
+              "stretch",
+              "facilitation",
+              "skills"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "take the lead",
+          "design review",
+          "stretch",
+          "facilitation skills"
+        ],
+        "note": "take the lead on ~（〜の主導役を担う）＋ stretch my ~ skills（自分のスキルを一段伸ばす）は、昇進・成長意欲を前向きに伝える定番です。",
+        "en": "Next quarter, I'd love to take the lead on a design review to stretch my facilitation skills.",
+        "ja": "来四半期はファシリテーション力を伸ばすため、ぜひ設計レビューのリード役を担いたいです。",
+        "audioUrl": "audio/unit-55/key2.mp3",
+        "durationSec": 6.09
+      }
+    ],
+    "wordCount": 250,
+    "durationSec": 89,
+    "audioUrl": "audio/unit-55/full.mp3"
   }
 ];

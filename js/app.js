@@ -35,10 +35,15 @@
     "Camera Sensor": "カメラセンサ (Camera)",
     LiDAR: "LiDAR",
     "Computer Vision": "コンピュータビジョン (CV)",
+    "2-Min Long": "2分長文 (2-Min)",
   };
 
   function formatCategoryLabel(cat) {
     return CATEGORY_LABELS[cat] || cat;
+  }
+
+  function unitLengthLabel(unit) {
+    return unit && (unit.category === "2-Min Long" || (unit.durationSec || 0) >= 80) ? "2分" : "1分";
   }
 
   // 二人会話ユニット用：話者バッジ（A / B）
@@ -207,7 +212,7 @@
   function buildFullTrack(unit) {
     return {
       id: `${unit.id}-full`,
-      label: `1分長文：${unit.title}`,
+      label: `${unitLengthLabel(unit)}長文：${unit.title}`,
       url: unit.audioUrl || null,
       sentences: unit.passage,
       durationSec: unit.durationSec || 50,
@@ -689,15 +694,16 @@
      STEP 0: 1-Minute Context Input
      ======================================================================== */
   function renderStep0(unit) {
+    const len = unitLengthLabel(unit);
     return `
       <div class="step-banner">
         <div>
           <span class="eyebrow">STEP 00 — CONTEXT INPUT</span>
-          <h2>1分長文の流れと、重要2センテンスの位置をつかむ</h2>
+          <h2>${len}長文の流れと、重要2センテンスの位置をつかむ</h2>
           <p>まずは音声を聞きながら全体像を把握します。文をタップするとその箇所から再生できます。オレンジ枠の2文を次のステップで徹底定着させます。</p>
         </div>
         <div class="step-controls">
-          <button id="btn-s0-play-full" class="btn btn-sage btn-sm">▶ 1分全文を聞く</button>
+          <button id="btn-s0-play-full" class="btn btn-sage btn-sm">▶ ${len}全文を聞く</button>
           <button id="btn-s0-toggle-ja" class="toggle-pill ${ui.showPassageJa ? "active" : ""}">日本語訳</button>
           <button id="btn-s0-toggle-mask" class="toggle-pill ${ui.hidePassageEn ? "active" : ""}">リスニング（英文隠し）</button>
         </div>
@@ -1088,13 +1094,14 @@
      ======================================================================== */
   function renderStep4(unit, prog) {
     const rev = Storage.getReviewStatus(prog);
+    const len = unitLengthLabel(unit);
 
     return `
       <div class="step-banner">
         <div>
           <span class="eyebrow">STEP 04 — PASSAGE INTEGRATION FINISH</span>
-          <h2>1分長文の中で、重要2文を記憶から引き出して読み切る</h2>
-          <p>Step 1〜3で鍛えた重要2文を、実際のビジネス長文の流れに統合します。「重要2文を穴埋め」または「キーワード」モードで1分間通し音読に挑戦しましょう。</p>
+          <h2>${len}長文の中で、重要2文を記憶から引き出して読み切る</h2>
+          <p>Step 1〜3で鍛えた重要2文を、実際のビジネス長文の流れに統合します。「重要2文を穴埋め」または「キーワード」モードで${len}間通し音読に挑戦しましょう。</p>
         </div>
         <div class="step-controls">
           <div class="segmented-control">
@@ -1102,7 +1109,7 @@
             <button class="seg-btn ${ui.finishMode === "cloze" ? "active" : ""}" data-finish-mode="cloze">重要2文を穴埋め</button>
             <button class="seg-btn ${ui.finishMode === "keyword" ? "active" : ""}" data-finish-mode="keyword">重要2文をキーワード</button>
           </div>
-          <button id="btn-s4-play-full" class="btn btn-sage btn-sm">▶ 1分通し再生</button>
+          <button id="btn-s4-play-full" class="btn btn-sage btn-sm">▶ ${len}通し再生</button>
           <button id="btn-s4-toggle-ja" class="toggle-pill ${ui.finishShowJa ? "active" : ""}">日本語訳</button>
         </div>
       </div>
@@ -1164,7 +1171,7 @@
 
       <div class="finish-complete-card">
         <div>
-          <h3>1分通し音読が終わったら完了を記録しましょう</h3>
+          <h3>${len}通し音読が終わったら完了を記録しましょう</h3>
           <p>
             完了回数：${prog.completions}回 ・ 現在の復習ステータス：${esc(rev.label)}（完了すると間隔反復で次回の復習日を自動設定します）
           </p>
