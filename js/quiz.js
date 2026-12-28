@@ -26,13 +26,29 @@
 
   /* ------------------------------------------------------ example match */
   const STOP_WORDS = new Set([
-    "a", "an", "the", "be", "to", "of", "in", "on", "for", "at", "by", "with",
-    "it", "this", "that", "your", "my", "our", "their", "his", "her", "ones",
-    "someone", "something", "sb", "sth", "into", "from", "as",
+    "a", "an", "the", "be", "it", "this", "that", "your", "my", "our", "their",
+    "his", "her", "ones", "someone", "something", "sb", "sth",
   ]);
+
+  const IRREGULAR_STEMS = {
+    ran: "run", came: "come", went: "go", gone: "go", goes: "go", going: "go",
+    tied: "tie", tying: "tie", crept: "creep",
+    stood: "stand", sat: "sit", grew: "grow", grown: "grow", led: "lead",
+    held: "hold", paid: "pay", built: "build", took: "take", taken: "take",
+    got: "get", gotten: "get", drove: "drive", driven: "drive", gave: "give",
+    given: "give", made: "make", left: "leave", kept: "keep", fell: "fall",
+    fallen: "fall", spoke: "speak", spoken: "speak", broke: "break",
+    broken: "break", wrote: "write", written: "write", brought: "bring",
+    caught: "catch", found: "find", spent: "spend", dealt: "deal", drew: "draw",
+    drawn: "draw", saw: "see", seen: "see", ate: "eat", eaten: "eat", dug: "dig",
+    hung: "hang", spun: "spin", stuck: "stick", sent: "send", meant: "mean",
+    met: "meet", won: "win", lost: "lose", heard: "hear", told: "tell",
+    sold: "sell", felt: "feel",
+  };
 
   function stemWord(w) {
     const s = String(w || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+    if (IRREGULAR_STEMS[s]) return stemWord(IRREGULAR_STEMS[s]);
     if (s.length <= 3) return s;
     if (s.endsWith("ing") && s.length > 5) {
       let base = s.slice(0, -3);
@@ -52,7 +68,7 @@
     if (s.endsWith("ies") && s.length > 4) return s.slice(0, -3) + "y";
     if (s.endsWith("es") && s.length > 4) return s.slice(0, -2);
     if (s.endsWith("s") && !s.endsWith("ss") && s.length > 3) return s.slice(0, -1);
-    if (s.endsWith("e") && s.length > 4) return s.slice(0, -1);
+    if (s.endsWith("e") && s.length >= 4) return s.slice(0, -1);
     return s;
   }
 
