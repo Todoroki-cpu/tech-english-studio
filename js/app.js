@@ -6,6 +6,7 @@
   const Audio = window.EchoAudioEngine;
   const Importer = window.EchoImporter;
   const Quiz = window.EchoQuiz;
+  const PhraseList = window.EchoPhraseList;
 
   const STEP_META = [
     { idx: 0, short: "長文", label: "STEP 0", title: "1分長文インプット（文脈をつかむ）" },
@@ -103,6 +104,7 @@
   const timerDisplay = document.getElementById("timer-display");
   const btnOpenImporter = document.getElementById("btn-open-importer");
   const btnQuiz = document.getElementById("btn-quiz");
+  const btnPhrases = document.getElementById("btn-phrases");
 
   const importerModal = document.getElementById("importer-modal");
   const btnCloseImporter = document.getElementById("btn-close-importer");
@@ -277,6 +279,7 @@
   function openHome() {
     Audio.stop();
     Quiz.unmount();
+    PhraseList.unmount();
     ui.view = "home";
     ui.unitId = null;
     audioDock.classList.add("hidden");
@@ -286,6 +289,7 @@
 
   function openQuiz() {
     Audio.stop();
+    PhraseList.unmount();
     ui.view = "quiz";
     ui.unitId = null;
     audioDock.classList.add("hidden");
@@ -299,9 +303,27 @@
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
+  function openPhraseList() {
+    Audio.stop();
+    Quiz.unmount();
+    ui.view = "phrases";
+    ui.unitId = null;
+    audioDock.classList.add("hidden");
+    PhraseList.mount(mainEl, {
+      units: Storage.getAllUnits(appState),
+      esc,
+      categoryLabel: formatCategoryLabel,
+      onExit: openHome,
+      onOpenUnit: (unitId) => openUnit(unitId, 0),
+      onOpenQuiz: openQuiz,
+    });
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
   function openUnit(unitId, initialStep = 0) {
     Audio.stop();
     Quiz.unmount();
+    PhraseList.unmount();
     ui.view = "training";
     ui.unitId = unitId;
     ui.step = initialStep;
@@ -423,6 +445,7 @@
             </p>
           </div>
           <div class="backup-actions">
+            <button id="btn-hero-phrases" class="btn btn-secondary btn-sm">熟語一覧表を見る</button>
             <button id="btn-hero-quiz" class="btn btn-sage btn-sm">熟語クイズに挑戦</button>
             <button id="btn-export-backup" class="btn btn-outline btn-sm">データを保存</button>
             <button id="btn-import-backup" class="btn btn-outline btn-sm">読み込む</button>
@@ -560,6 +583,7 @@
     });
 
     document.getElementById("btn-hero-add")?.addEventListener("click", openImporterModal);
+    document.getElementById("btn-hero-phrases")?.addEventListener("click", openPhraseList);
     document.getElementById("btn-hero-quiz")?.addEventListener("click", openQuiz);
     document.getElementById("btn-export-backup")?.addEventListener("click", handleExportBackup);
     document.getElementById("btn-import-backup")?.addEventListener("click", () => backupFileInput.click());
@@ -1293,6 +1317,7 @@
      Global Event Listeners
      ======================================================================== */
   btnHome.addEventListener("click", openHome);
+  btnPhrases.addEventListener("click", openPhraseList);
   btnQuiz.addEventListener("click", openQuiz);
   btnTimer.addEventListener("click", toggleTimer);
   btnOpenImporter.addEventListener("click", openImporterModal);
@@ -1344,7 +1369,7 @@
      Render Dispatch & Boot
      ======================================================================== */
   function render() {
-    if (ui.view === "quiz") return; // クイズ画面は quiz.js が自分で再描画する
+    if (ui.view === "quiz" || ui.view === "phrases") return; // 専用モジュール側で再描画する
     if (ui.view === "home") renderHome();
     else renderTraining();
   }

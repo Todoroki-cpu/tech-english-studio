@@ -601,5 +601,13 @@
     ctx = null;
   }
 
-  window.EchoQuiz = { mount, unmount };
+  window.EchoQuiz = {
+    mount,
+    unmount,
+    buildEntries,
+    highlightPhraseInSentence,
+    playExample,
+    stopExampleAudio,
+    speak,
+  };
 })();
