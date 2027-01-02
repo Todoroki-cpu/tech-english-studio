@@ -10946,5 +10946,1777 @@ window.SEED_UNITS = [
     "wordCount": 250,
     "durationSec": 89,
     "audioUrl": "audio/unit-55/full.mp3"
+  },
+  {
+    "id": "unit-56",
+    "title": "GNC：スタートラッカー迷光と姿勢推定の切替",
+    "titleEn": "Star Tracker Blinding & Attitude Estimation",
+    "category": "Aerospace",
+    "level": "B2",
+    "voice": "en-US-AndrewNeural",
+    "summary": "姿勢変更中に太陽光がスタートラッカーへ入射して途絶した際のジャイロ補完と、太陽排除角の見直しを報告する場面。",
+    "scenario": "GNC定例レビューで、姿勢決定制御（ADCS）担当エンジニアが軌道上シミュレーションの迷光対策を共有している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Let's review how our attitude estimation filter behaved during the latest slew simulation.",
+        "ja": "最新の姿勢変更シミュレーションにおける姿勢推定フィルタの挙動を確認しましょう。",
+        "start": 0.1,
+        "end": 5.55
+      },
+      {
+        "id": "s2",
+        "en": "Across most of the orbit, both star trackers hold steady with sub-arcsecond noise.",
+        "ja": "軌道の大半では、2台のスタートラッカーが1秒角未満のノイズで安定して姿勢を捉えています。",
+        "start": 5.5,
+        "end": 10.89
+      },
+      {
+        "id": "s3",
+        "en": "However, during rapid target-pointing maneuvers, stray sunlight briefly grazed the primary optical head.",
+        "ja": "しかし急速な目標指向マニューバの際、太陽の迷光が主系光学ヘッドをかすめました。",
+        "start": 10.89,
+        "end": 17.68
+      },
+      {
+        "id": "s4",
+        "en": "Whenever sunlight enters the baffle, the primary star tracker drops out and hands off to the gyro.",
+        "ja": "太陽光がバッフルへ入射するたびに、主系スタートラッカーが途絶してジャイロへ引き継ぎます。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 17.68,
+        "end": 23.27
+      },
+      {
+        "id": "s5",
+        "en": "If the filter coasts on gyro integration for too long, attitude estimates slowly drift away from truth.",
+        "ja": "フィルタがジャイロ積分だけで長時間慣性維持すると、姿勢推定値が真値から徐々にドリフトします。",
+        "start": 23.27,
+        "end": 29.84
+      },
+      {
+        "id": "s6",
+        "en": "Tightening our sun-exclusion angle keeps attitude pointing well within our required accuracy.",
+        "ja": "太陽排除角を引き締めることで、姿勢指向精度を要求値内に十分収められます。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 29.84,
+        "end": 35.28
+      },
+      {
+        "id": "s7",
+        "en": "We also verified that the secondary tracker takes over smoothly before estimation error grows.",
+        "ja": "推定誤差が大きくなる前に、副系トラッカーへスムーズに切り替わることも検証済みです。",
+        "start": 35.28,
+        "end": 41.33
+      },
+      {
+        "id": "s8",
+        "en": "I'll update the keep-out constraints in our flight guidance table before Friday's review.",
+        "ja": "金曜のレビュー前に、フライト誘導テーブルの禁止角制約を更新します。",
+        "start": 41.33,
+        "end": 46.05
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "Whenever sunlight enters the baffle,",
+            "ja": "太陽光がバッフルに入るたびに",
+            "stress": [
+              "sunlight",
+              "enters",
+              "baffle"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "the primary star tracker drops out",
+            "ja": "主系スタートラッカーが途絶して",
+            "stress": [
+              "primary",
+              "tracker",
+              "drops",
+              "out"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "and hands off to the gyro.",
+            "ja": "ジャイロへ引き継ぎます",
+            "stress": [
+              "hands",
+              "off",
+              "gyro"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "enters the baffle",
+          "drops out",
+          "hands off",
+          "gyro"
+        ],
+        "note": "drop out（センサー出力が途絶する）と hand off to ~（〜へ処理を引き継ぐ）は、冗長系センサー切替を説明するGNCの定番ペアです。",
+        "en": "Whenever sunlight enters the baffle, the primary star tracker drops out and hands off to the gyro.",
+        "ja": "太陽光がバッフルへ入射するたびに、主系スタートラッカーが途絶してジャイロへ引き継ぎます。",
+        "audioUrl": "audio/unit-56/key1.mp3",
+        "durationSec": 6.09
+      },
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "Tightening our sun-exclusion angle",
+            "ja": "太陽排除角を引き締めることで",
+            "stress": [
+              "Tightening",
+              "sun-exclusion",
+              "angle"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "keeps attitude pointing",
+            "ja": "姿勢指向を保てます",
+            "stress": [
+              "keeps",
+              "attitude",
+              "pointing"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "well within our required accuracy.",
+            "ja": "要求精度の範囲内に十分に",
+            "stress": [
+              "well",
+              "within",
+              "required",
+              "accuracy"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "Tightening",
+          "sun-exclusion angle",
+          "attitude pointing",
+          "required accuracy"
+        ],
+        "note": "keep X well within Y（XをYの許容範囲内に余裕をもって収め続ける）は、姿勢・軌道精度の妥当性を示すキラー表現です。",
+        "en": "Tightening our sun-exclusion angle keeps attitude pointing well within our required accuracy.",
+        "ja": "太陽排除角を引き締めることで、姿勢指向精度を要求値内に十分収められます。",
+        "audioUrl": "audio/unit-56/key2.mp3",
+        "durationSec": 5.94
+      }
+    ],
+    "wordCount": 112,
+    "durationSec": 46,
+    "audioUrl": "audio/unit-56/full.mp3"
+  },
+  {
+    "id": "unit-57",
+    "title": "GNC：リアクションホイール飽和とアンローディング計画",
+    "titleEn": "Reaction Wheel Saturation & Momentum Dumping",
+    "category": "Aerospace",
+    "level": "B2",
+    "voice": "en-US-AvaNeural",
+    "summary": "外乱トルクによる角運動量蓄積でホイールが飽和する前に、磁気トルカによる早めのアンローディングを計画する場面。",
+    "scenario": "衛星運用・GNC合同会議で、リアクションホイールの回転数推移と運動量放出（アンローディング）方針を説明している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "I want to flag a trend we noticed in our reaction wheel speed telemetry this week.",
+        "ja": "今週のリアクションホイール回転数テレメトリで見られた傾向を共有します。",
+        "start": 0.1,
+        "end": 5.11
+      },
+      {
+        "id": "s2",
+        "en": "Solar radiation pressure and aerodynamic drag apply a small steady bias torque on every orbit.",
+        "ja": "太陽輻射圧と大気抵抗が、周回ごとに小さく一定のバイアストルクを与え続けています。",
+        "start": 5.06,
+        "end": 12.44
+      },
+      {
+        "id": "s3",
+        "en": "Our wheels absorb that angular momentum automatically so the payload stays locked on target.",
+        "ja": "ペイロードが目標を捉え続けられるよう、ホイールがその角運動量を自動で吸収しています。",
+        "start": 12.44,
+        "end": 18.92
+      },
+      {
+        "id": "s4",
+        "en": "Over several orbits, disturbance torques build up until our reaction wheels approach saturation.",
+        "ja": "数周回にわたって外乱トルクが蓄積し、リアクションホイールが飽和に近づきます。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 18.92,
+        "end": 25.53
+      },
+      {
+        "id": "s5",
+        "en": "If any wheel hits its speed ceiling mid-pass, we run out of control authority on that axis.",
+        "ja": "パス途中でホイールが上限回転数に達すると、その軸の制御余力を失ってしまいます。",
+        "start": 25.53,
+        "end": 31.58
+      },
+      {
+        "id": "s6",
+        "en": "Scheduling an earlier momentum dump keeps plenty of torque authority for fine pointing.",
+        "ja": "早めのアンローディングを計画しておくことで、精密指向に必要なトルク余力を十分確保できます。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 31.58,
+        "end": 37.19
+      },
+      {
+        "id": "s7",
+        "en": "Our magnetorquers can bleed off excess momentum smoothly during eclipse without firing thrusters.",
+        "ja": "磁気トルカを使えば、スラスタを吹かずに蝕（日陰）の間に余剰角運動量を滑らかに逃がせます。",
+        "start": 37.19,
+        "end": 43.67
+      },
+      {
+        "id": "s8",
+        "en": "Let's lower the automated desaturation trigger from eighty percent down to sixty-five percent today.",
+        "ja": "本日中に自動アンローディングの開始しきい値を80%から65%へ引き下げましょう。",
+        "start": 43.67,
+        "end": 50.0
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "Over several orbits,",
+            "ja": "数周回にわたって",
+            "stress": [
+              "several",
+              "orbits"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "disturbance torques build up",
+            "ja": "外乱トルクが蓄積していき",
+            "stress": [
+              "disturbance",
+              "torques",
+              "build",
+              "up"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "until our reaction wheels approach saturation.",
+            "ja": "リアクションホイールが飽和に近づくまで",
+            "stress": [
+              "reaction",
+              "wheels",
+              "approach",
+              "saturation"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "disturbance torques",
+          "build up",
+          "approach",
+          "saturation"
+        ],
+        "note": "build up（徐々に蓄積する）と approach saturation（飽和に近づく）は、姿勢制御系だけでなくメモリ・帯域の逼迫表現にも応用できます。",
+        "en": "Over several orbits, disturbance torques build up until our reaction wheels approach saturation.",
+        "ja": "数周回にわたって外乱トルクが蓄積し、リアクションホイールが飽和に近づきます。",
+        "audioUrl": "audio/unit-57/key1.mp3",
+        "durationSec": 7.11
+      },
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "Scheduling an earlier momentum dump",
+            "ja": "早めの運動量放出を計画しておくことで",
+            "stress": [
+              "Scheduling",
+              "earlier",
+              "momentum",
+              "dump"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "keeps plenty of torque authority",
+            "ja": "十分なトルク制御余力を保てます",
+            "stress": [
+              "plenty",
+              "torque",
+              "authority"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "for fine pointing.",
+            "ja": "精密指向のために",
+            "stress": [
+              "fine",
+              "pointing"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "momentum dump",
+          "plenty of",
+          "torque authority",
+          "fine pointing"
+        ],
+        "note": "control/torque authority（制御余力・アクチュエータの効き）と fine pointing（精密指向）は、宇宙機GNC会議で日常的に飛び交う重要表現です。",
+        "en": "Scheduling an earlier momentum dump keeps plenty of torque authority for fine pointing.",
+        "ja": "早めのアンローディングを計画しておくことで、精密指向に必要なトルク余力を十分確保できます。",
+        "audioUrl": "audio/unit-57/key2.mp3",
+        "durationSec": 6.11
+      }
+    ],
+    "wordCount": 115,
+    "durationSec": 50,
+    "audioUrl": "audio/unit-57/full.mp3"
+  },
+  {
+    "id": "unit-58",
+    "title": "GNC：ランデブー近接運用での相対航法と受動安全軌道",
+    "titleEn": "Rendezvous Relative Navigation & Safety Ellipse",
+    "category": "Aerospace",
+    "level": "B2",
+    "voice": "en-US-BrianNeural",
+    "summary": "ターゲット衛星へのランデブー接近で光学航法から測距へ切り替えつつ、故障時にも衝突しない受動安全軌道を保つ設計説明。",
+    "scenario": "ミッション安全審査で、GNCリードがランデブー近接運用（RPO）の航法切替と衝突回避設計を審査員へ説明している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Next, let's walk through our relative navigation profile for the final rendezvous approach.",
+        "ja": "続いて、最終ランデブー接近における相対航法プロファイルを順を追って説明します。",
+        "start": 0.1,
+        "end": 5.67
+      },
+      {
+        "id": "s2",
+        "en": "At long range, our optical camera tracks the target satellite against the star background.",
+        "ja": "遠距離では、光学カメラが背景の恒星を基準にターゲット衛星を追尾します。",
+        "start": 5.62,
+        "end": 11.02
+      },
+      {
+        "id": "s3",
+        "en": "As we close in on the target, bearing measurements alone no longer give enough range precision.",
+        "ja": "ターゲットへ接近するにつれ、角度測定だけでは十分な距離精度が得られなくなります。",
+        "start": 11.02,
+        "end": 16.31
+      },
+      {
+        "id": "s4",
+        "en": "Inside two hundred meters, we switch over from angles-only tracking to active range measurements.",
+        "ja": "200メートル以内に入ると、角度のみ追尾から能動的な測距測定へと切り替えます。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 16.31,
+        "end": 22.18
+      },
+      {
+        "id": "s5",
+        "en": "At every waypoint, safety relies on trajectory geometry rather than just active collision avoidance.",
+        "ja": "すべての経由点で、安全性は能動的な衝突回避だけでなく軌道幾何そのものに支えられています。",
+        "start": 22.18,
+        "end": 28.68
+      },
+      {
+        "id": "s6",
+        "en": "Holding a passively safe orbit ensures the spacecraft drifts clear even if a thruster fails.",
+        "ja": "受動安全軌道を維持することで、スラスタが故障しても宇宙機が安全に離脱することを保証します。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 28.68,
+        "end": 34.86
+      },
+      {
+        "id": "s7",
+        "en": "If sensor confidence drops below threshold, the onboard fault monitor automatically backs away to a hold point.",
+        "ja": "センサー信頼度がしきい値を下回れば、機上異常監視が自動で待機点へ退避します。",
+        "start": 34.86,
+        "end": 41.75
+      },
+      {
+        "id": "s8",
+        "en": "All approach corridors have been verified under worst-case navigation errors with clear separation.",
+        "ja": "すべての接近回廊は最悪条件の航法誤差下でも十分な離隔距離が保たれることを検証済みです。",
+        "start": 41.75,
+        "end": 48.12
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "Inside two hundred meters,",
+            "ja": "200メートル以内では",
+            "stress": [
+              "Inside",
+              "two",
+              "hundred",
+              "meters"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "we switch over",
+            "ja": "切り替えます",
+            "stress": [
+              "switch",
+              "over"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "from angles-only tracking",
+            "ja": "角度のみ追尾から",
+            "stress": [
+              "angles-only",
+              "tracking"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "to active range measurements.",
+            "ja": "能動的な測距測定へと",
+            "stress": [
+              "active",
+              "range",
+              "measurements"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "Inside two hundred meters",
+          "switch over",
+          "angles-only",
+          "range measurements"
+        ],
+        "note": "switch over from A to B（AからBへ切り替える）は、航法モードや通信フェーズの遷移を明快に伝える句動詞です。",
+        "en": "Inside two hundred meters, we switch over from angles-only tracking to active range measurements.",
+        "ja": "200メートル以内に入ると、角度のみ追尾から能動的な測距測定へと切り替えます。",
+        "audioUrl": "audio/unit-58/key1.mp3",
+        "durationSec": 6.37
+      },
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "Holding a passively safe orbit",
+            "ja": "受動安全軌道を維持することで",
+            "stress": [
+              "Holding",
+              "passively",
+              "safe",
+              "orbit"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "ensures the spacecraft drifts clear",
+            "ja": "宇宙機が接触せず安全に離れることを保証します",
+            "stress": [
+              "ensures",
+              "drifts",
+              "clear"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "even if a thruster fails.",
+            "ja": "たとえスラスタが故障しても",
+            "stress": [
+              "even",
+              "thruster",
+              "fails"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "passively safe",
+          "ensures",
+          "drifts clear",
+          "thruster fails"
+        ],
+        "note": "drift clear（動力なしでも自然に安全圏へ離脱する）は、RPO・軌道安全審査で説得力抜群の専門的かつ直感的な表現です。",
+        "en": "Holding a passively safe orbit ensures the spacecraft drifts clear even if a thruster fails.",
+        "ja": "受動安全軌道を維持することで、スラスタが故障しても宇宙機が安全に離脱することを保証します。",
+        "audioUrl": "audio/unit-58/key2.mp3",
+        "durationSec": 6.69
+      }
+    ],
+    "wordCount": 116,
+    "durationSec": 48,
+    "audioUrl": "audio/unit-58/full.mp3"
+  },
+  {
+    "id": "unit-59",
+    "title": "GNC：軌道修正噴射（ΔV）とスラスタ推力軸ズレ補正",
+    "titleEn": "Delta-V Burn Execution & Thruster Misalignment",
+    "category": "Aerospace",
+    "level": "B2",
+    "voice": "en-US-EmmaNeural",
+    "summary": "軌道上昇噴射中にスラスタのわずかな軸ズレがロール外乱を生んだ原因を報告し、パルスデューティ比のトリム補正を提案する場面。",
+    "scenario": "軌道修正マニューバ後のデブリーフィングで、GNCエンジニアが噴射精度と推力軸補正結果を共有している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Here is our post-burn reconstruction from yesterday's orbit-raising maneuver.",
+        "ja": "昨日実施した軌道上昇マニューバの噴射後再構成結果をご報告します。",
+        "start": 0.1,
+        "end": 4.7
+      },
+      {
+        "id": "s2",
+        "en": "Overall, we achieved ninety-nine point four percent of our target velocity change cleanly.",
+        "ja": "全体として、目標速度増分（ΔV）の99.4%をきれいに達成しました。",
+        "start": 4.65,
+        "end": 10.06
+      },
+      {
+        "id": "s3",
+        "en": "However, one subtle disturbance showed up in our attitude rate telemetry halfway through the burn.",
+        "ja": "ただ、噴射の半ばで姿勢レートテレメトリに微妙な外乱が1つ現れました。",
+        "start": 10.06,
+        "end": 15.58
+      },
+      {
+        "id": "s4",
+        "en": "During the ninety-second burn, slight thruster misalignment fed unexpected torque into the roll axis.",
+        "ja": "90秒間の噴射中、わずかなスラスタ軸ズレがロール軸へ想定外のトルクを与え続けました。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 15.58,
+        "end": 21.63
+      },
+      {
+        "id": "s5",
+        "en": "Our center of mass shifted slightly as propellant burned down, which amplified the lever arm.",
+        "ja": "推進剤の消費に伴って重心がわずかに移動し、モーメントアームが増幅されたためです。",
+        "start": 21.63,
+        "end": 27.11
+      },
+      {
+        "id": "s6",
+        "en": "Trimming the pulse duty cycle cancels out the bias before our next orbit correction.",
+        "ja": "パルスデューティ比を微調整すれば、次回の軌道修正前にこのバイアスを相殺できます。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 27.11,
+        "end": 32.16
+      },
+      {
+        "id": "s7",
+        "en": "We also updated our mass-property model to account for propellant slosh during long burns.",
+        "ja": "長時間の噴射における推進剤スロッシングも織り込めるよう、質量特性モデルも更新しました。",
+        "start": 32.16,
+        "end": 37.51
+      },
+      {
+        "id": "s8",
+        "en": "Once flight dynamics signs off on the trim table, we'll carry out the next burn on Thursday.",
+        "ja": "軌道力学チームからトリム表の承認が出次第、木曜に次回噴射を実行します。",
+        "start": 37.51,
+        "end": 42.66
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "During the ninety-second burn,",
+            "ja": "90秒間の噴射中",
+            "stress": [
+              "ninety-second",
+              "burn"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "slight thruster misalignment",
+            "ja": "わずかなスラスタ軸ズレが",
+            "stress": [
+              "slight",
+              "thruster",
+              "misalignment"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "fed unexpected torque",
+            "ja": "想定外のトルクを送り込みました",
+            "stress": [
+              "fed",
+              "unexpected",
+              "torque"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "into the roll axis.",
+            "ja": "ロール軸へと",
+            "stress": [
+              "roll",
+              "axis"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "ninety-second burn",
+          "misalignment",
+          "fed torque",
+          "roll axis"
+        ],
+        "note": "feed A into B（AがBへ流入・干渉する）と burn（スラスタ噴射）は、推進・GNC解析の現場で極めて自然な言い回しです。",
+        "en": "During the ninety-second burn, slight thruster misalignment fed unexpected torque into the roll axis.",
+        "ja": "90秒間の噴射中、わずかなスラスタ軸ズレがロール軸へ想定外のトルクを与え続けました。",
+        "audioUrl": "audio/unit-59/key1.mp3",
+        "durationSec": 6.55
+      },
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "Trimming the pulse duty cycle",
+            "ja": "パルスデューティ比を微調整することで",
+            "stress": [
+              "Trimming",
+              "pulse",
+              "duty",
+              "cycle"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "cancels out the bias",
+            "ja": "そのバイアスを相殺します",
+            "stress": [
+              "cancels",
+              "out",
+              "bias"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "before our next orbit correction.",
+            "ja": "次回の軌道修正の前に",
+            "stress": [
+              "next",
+              "orbit",
+              "correction"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "Trimming",
+          "duty cycle",
+          "cancels out",
+          "orbit correction"
+        ],
+        "note": "cancel out（誤差や外乱を相殺・打ち消す）と trim（微調整する）は、制御エンジニア必携の動詞です。",
+        "en": "Trimming the pulse duty cycle cancels out the bias before our next orbit correction.",
+        "ja": "パルスデューティ比を微調整すれば、次回の軌道修正前にこのバイアスを相殺できます。",
+        "audioUrl": "audio/unit-59/key2.mp3",
+        "durationSec": 5.56
+      }
+    ],
+    "wordCount": 111,
+    "durationSec": 43,
+    "audioUrl": "audio/unit-59/full.mp3"
+  },
+  {
+    "id": "unit-60",
+    "title": "GNC：モンテカルロ分散解析による制御ロバスト性検証",
+    "titleEn": "Monte Carlo Dispersion Analysis for GNC Verification",
+    "category": "Aerospace",
+    "level": "B2",
+    "voice": "en-US-GuyNeural",
+    "summary": "1,000回のモンテカルロ閉ループ試験で分離後デタンブリング性能を確認しつつ、上限に近い3件の外れ値へのゲイン調整を報告する場面。",
+    "scenario": "フライトソフトウェア出荷審査（FRR）で、GNC検証リードがモンテカルロ分散解析の結果と最終チューニングを報告している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "We just completed our full closed-loop dispersion campaign for the flight control software.",
+        "ja": "フライト制御ソフトウェアの完全な閉ループ分散試験キャンペーンを完了しました。",
+        "start": 0.1,
+        "end": 5.91
+      },
+      {
+        "id": "s2",
+        "en": "To verify robustness, we varied inertia, sensor noise, and initial tip-off rates simultaneously.",
+        "ja": "ロバスト性を検証するため、慣性モーメント・センサー雑音・分離時初期角速度を同時に変動させました。",
+        "start": 5.86,
+        "end": 12.74
+      },
+      {
+        "id": "s3",
+        "en": "Every test case had to stand up to three-sigma uncertainties without tripping safe mode.",
+        "ja": "すべての試験ケースが、セーフモードへ落ちずに3シグマの不確かさに耐え抜く必要がありました。",
+        "start": 12.74,
+        "end": 18.23
+      },
+      {
+        "id": "s4",
+        "en": "Across one thousand Monte Carlo runs, the detumbling controller settled the spacecraft every single time.",
+        "ja": "1,000回のモンテカルロ試行すべてにおいて、デタンブリング制御器は毎回確実に衛星を収束させました。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 18.23,
+        "end": 25.17
+      },
+      {
+        "id": "s5",
+        "en": "Mean settling time came in at twelve minutes, well ahead of our thirty-minute mission requirement.",
+        "ja": "平均整定時間は12分に収まり、30分というミッション要求を大幅に上回っています。",
+        "start": 25.17,
+        "end": 31.21
+      },
+      {
+        "id": "s6",
+        "en": "Three worst-case outliers came close to our pointing limit, so we are tuning the damping gain.",
+        "ja": "最悪条件の外れ値3件が指向上限に近づいたため、減衰ゲインを微調整しています。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 31.21,
+        "end": 37.13
+      },
+      {
+        "id": "s7",
+        "en": "Early reruns confirm that the updated gain trims overshoot by nearly a third across all axes.",
+        "ja": "先行再試験では、更新後のゲインにより全軸でオーバーシュートが約3分の1削減されることを確認済みです。",
+        "start": 37.13,
+        "end": 43.42
+      },
+      {
+        "id": "s8",
+        "en": "We'll finish the final verification matrix tonight and sign off on the release candidate tomorrow.",
+        "ja": "今夜中に最終検証マトリクスを完了し、明日リリース候補へ承認サインを出します。",
+        "start": 43.42,
+        "end": 49.41
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "Across one thousand Monte Carlo runs,",
+            "ja": "1,000回のモンテカルロ試行にわたって",
+            "stress": [
+              "one",
+              "thousand",
+              "Monte",
+              "Carlo",
+              "runs"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "the detumbling controller",
+            "ja": "デタンブリング制御器は",
+            "stress": [
+              "detumbling",
+              "controller"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "settled the spacecraft every single time.",
+            "ja": "毎回確実に衛星の回転を収束させました",
+            "stress": [
+              "settled",
+              "spacecraft",
+              "every",
+              "single",
+              "time"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "one thousand runs",
+          "detumbling",
+          "settled",
+          "every single time"
+        ],
+        "note": "settle（振動や回転を収束・整定させる）と every single time（例外なく毎回）は、検証の確実性を力強く伝える表現です。",
+        "en": "Across one thousand Monte Carlo runs, the detumbling controller settled the spacecraft every single time.",
+        "ja": "1,000回のモンテカルロ試行すべてにおいて、デタンブリング制御器は毎回確実に衛星を収束させました。",
+        "audioUrl": "audio/unit-60/key1.mp3",
+        "durationSec": 7.39
+      },
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "Three worst-case outliers",
+            "ja": "最悪条件の外れ値3件が",
+            "stress": [
+              "Three",
+              "worst-case",
+              "outliers"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "came close to our pointing limit,",
+            "ja": "指向限界に近づいたため",
+            "stress": [
+              "came",
+              "close",
+              "pointing",
+              "limit"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "so we are tuning the damping gain.",
+            "ja": "減衰ゲインを調整しています",
+            "stress": [
+              "tuning",
+              "damping",
+              "gain"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "worst-case outliers",
+          "came close to",
+          "pointing limit",
+          "damping gain"
+        ],
+        "note": "come close to ~（〜にギリギリまで迫る）は、合格はしたが余裕をさらに確保したいときのプロフェッショナルな報告表現です。",
+        "en": "Three worst-case outliers came close to our pointing limit, so we are tuning the damping gain.",
+        "ja": "最悪条件の外れ値3件が指向上限に近づいたため、減衰ゲインを微調整しています。",
+        "audioUrl": "audio/unit-60/key2.mp3",
+        "durationSec": 6.37
+      }
+    ],
+    "wordCount": 117,
+    "durationSec": 50,
+    "audioUrl": "audio/unit-60/full.mp3"
+  },
+  {
+    "id": "unit-61",
+    "title": "数字表現：大きな桁（百万・千）と予算・単価の内訳報告",
+    "titleEn": "Large Numbers, Budgets & Cost Breakdown",
+    "category": "Numbers & Data",
+    "level": "B1+",
+    "voice": "en-US-JennyNeural",
+    "summary": "240万ドルの予算着地、1台あたり1万2千ドルの単価換算、内訳の比率など、大きな金額・桁を英語会議で淀みなく伝える場面。",
+    "scenario": "四半期予算レビューで、プロジェクトマネージャーがハードウェア開発費の着地と1台あたりコスト内訳を報告している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Let's walk through the third-quarter hardware budget before we finalize next quarter's forecast.",
+        "ja": "次四半期の予測を確定する前に、第3四半期のハードウェア予算を確認しましょう。",
+        "start": 0.1,
+        "end": 6.15
+      },
+      {
+        "id": "s2",
+        "en": "We started the year with an approved cap of two point five million dollars.",
+        "ja": "今年は承認上限250万ドルでスタートしました。",
+        "start": 6.1,
+        "end": 11.1
+      },
+      {
+        "id": "s3",
+        "en": "Spending broke down into sixty percent components, twenty-five percent machining, and fifteen percent lab testing.",
+        "ja": "支出の内訳は部品が60%、加工が25%、ラボ試験が15%に分かれました。",
+        "start": 11.1,
+        "end": 18.8
+      },
+      {
+        "id": "s4",
+        "en": "Total hardware spending came in at two point four million dollars, just under our quarterly cap.",
+        "ja": "ハードウェア総支出は240万ドルに着地し、四半期上限をわずかに下回りました。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 18.8,
+        "end": 25.13
+      },
+      {
+        "id": "s5",
+        "en": "Across our pilot run of two hundred units, we also saved roughly eighty-five thousand dollars on shipping.",
+        "ja": "試作200台の生産では、輸送費もおよそ8万5千ドル削減できました。",
+        "start": 25.13,
+        "end": 32.21
+      },
+      {
+        "id": "s6",
+        "en": "That works out to roughly twelve thousand dollars per unit once we factor in testing.",
+        "ja": "試験費を織り込んで計算すると、1台あたりおよそ1万2千ドルになります。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 32.21,
+        "end": 37.75
+      },
+      {
+        "id": "s7",
+        "en": "Looking ahead, we aim to cut back on custom brackets to bring unit cost below ten thousand.",
+        "ja": "今後に向けて、特注ブラケットを削減し1台あたりコストを1万ドル未満へ引き下げる計画です。",
+        "start": 37.75,
+        "end": 44.26
+      },
+      {
+        "id": "s8",
+        "en": "The detailed spreadsheet is shared in the folder if finance wants to review every line item.",
+        "ja": "経理側で全明細を確認したい方向けに、詳細シートをフォルダに共有してあります。",
+        "start": 44.26,
+        "end": 49.93
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "Total hardware spending",
+            "ja": "ハードウェア総支出は",
+            "stress": [
+              "Total",
+              "hardware",
+              "spending"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "came in at two point four million dollars,",
+            "ja": "240万ドルに着地しました",
+            "stress": [
+              "came",
+              "two",
+              "four",
+              "million"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "just under our quarterly cap.",
+            "ja": "四半期上限をわずかに下回って",
+            "stress": [
+              "just",
+              "under",
+              "quarterly",
+              "cap"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "came in at",
+          "two point four million",
+          "just under",
+          "quarterly cap"
+        ],
+        "note": "come in at [数値]（最終結果が〜に着地する）と just under ~（〜をわずかに下回る）は、予算・質量・時間報告の万能フレーズです。",
+        "en": "Total hardware spending came in at two point four million dollars, just under our quarterly cap.",
+        "ja": "ハードウェア総支出は240万ドルに着地し、四半期上限をわずかに下回りました。",
+        "audioUrl": "audio/unit-61/key1.mp3",
+        "durationSec": 6.78
+      },
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "That works out to",
+            "ja": "それは計算すると〜になります",
+            "stress": [
+              "works",
+              "out"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "roughly twelve thousand dollars per unit",
+            "ja": "1台あたりおよそ1万2千ドル",
+            "stress": [
+              "roughly",
+              "twelve",
+              "thousand",
+              "unit"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "once we factor in testing.",
+            "ja": "試験費用を織り込むと",
+            "stress": [
+              "factor",
+              "in",
+              "testing"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "works out to",
+          "twelve thousand",
+          "per unit",
+          "factor in"
+        ],
+        "note": "work out to ~（割り算・合算すると〜になる）と factor in ~（〜をコストや工数に織り込む）は、数字の議論で最も役立つ句動詞ペアです。",
+        "en": "That works out to roughly twelve thousand dollars per unit once we factor in testing.",
+        "ja": "試験費を織り込んで計算すると、1台あたりおよそ1万2千ドルになります。",
+        "audioUrl": "audio/unit-61/key2.mp3",
+        "durationSec": 6.0
+      }
+    ],
+    "wordCount": 123,
+    "durationSec": 50,
+    "audioUrl": "audio/unit-61/full.mp3"
+  },
+  {
+    "id": "unit-62",
+    "title": "数字表現：増減率・倍率・パーセントポイント差の使い分け",
+    "titleEn": "Percentages, Multiples & Percentage Points",
+    "category": "Numbers & Data",
+    "level": "B1+",
+    "voice": "en-US-AriaNeural",
+    "summary": "「35%増」と「4ポイント増」の違いや、「ほぼ2倍」「横ばいになる」といったグラフ推移を正確に英語で説明する場面。",
+    "scenario": "プロダクト指標レビューで、PMがオンボーディング改善後の利用数・継続率・転換率の変化をグラフに沿って報告している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Let's take a quick look at our key product metrics from the past ninety days.",
+        "ja": "過去90日間の主要なプロダクト指標を手短に確認しましょう。",
+        "start": 0.1,
+        "end": 5.41
+      },
+      {
+        "id": "s2",
+        "en": "Since launching the guided setup flow, user engagement has climbed steadily across every region.",
+        "ja": "ガイド付きセットアップの公開以降、全地域でユーザーエンゲージメントが着実に上昇しています。",
+        "start": 5.36,
+        "end": 12.25
+      },
+      {
+        "id": "s3",
+        "en": "Support tickets related to initial configuration also dropped by nearly a third compared to last quarter.",
+        "ja": "初期設定に関するサポート問い合わせも、前四半期比でおよそ3分の1減少しました。",
+        "start": 12.25,
+        "end": 19.41
+      },
+      {
+        "id": "s4",
+        "en": "Monthly active usage rose by thirty-five percent, while retention climbed four percentage points.",
+        "ja": "月間アクティブ利用は35%上昇し、継続率は4パーセントポイント上がりました。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 19.41,
+        "end": 26.36
+      },
+      {
+        "id": "s5",
+        "en": "In our enterprise tier, weekly report exports even saw a threefold increase over two months.",
+        "ja": "エンタープライズ層では、週次レポート出力が2か月で3倍に増えました。",
+        "start": 26.36,
+        "end": 33.23
+      },
+      {
+        "id": "s6",
+        "en": "After we streamlined onboarding, conversion nearly doubled before leveling off around twenty-two percent.",
+        "ja": "オンボーディングを簡素化した結果、転換率はほぼ2倍になった後、22%付近で横ばいになりました。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 33.23,
+        "end": 40.37
+      },
+      {
+        "id": "s7",
+        "en": "We still see a twelve-percent drop-off on step three, which gives us a clear target next month.",
+        "ja": "ステップ3で依然12%の離脱が見られるため、来月の明確な改善ターゲットになります。",
+        "start": 40.37,
+        "end": 46.65
+      },
+      {
+        "id": "s8",
+        "en": "If we shave off two minutes from setup, we expect retention to edge up again.",
+        "ja": "セットアップ時間を2分削れれば、継続率が再びじわじわ上がると見込んでいます。",
+        "start": 46.65,
+        "end": 52.29
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "Monthly active usage",
+            "ja": "月間アクティブ利用は",
+            "stress": [
+              "Monthly",
+              "active",
+              "usage"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "rose by thirty-five percent,",
+            "ja": "35%上昇し",
+            "stress": [
+              "rose",
+              "thirty-five",
+              "percent"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "while retention climbed",
+            "ja": "一方で継続率は上がりました",
+            "stress": [
+              "retention",
+              "climbed"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "four percentage points.",
+            "ja": "4パーセントポイント",
+            "stress": [
+              "four",
+              "percentage",
+              "points"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "rose by",
+          "thirty-five percent",
+          "climbed",
+          "percentage points"
+        ],
+        "note": "比率そのものの差（例：70%→74%）は percent ではなく percentage points と言うのが英語の鉄則。この使い分けができると一気にプロ感が出ます。",
+        "en": "Monthly active usage rose by thirty-five percent, while retention climbed four percentage points.",
+        "ja": "月間アクティブ利用は35%上昇し、継続率は4パーセントポイント上がりました。",
+        "audioUrl": "audio/unit-62/key1.mp3",
+        "durationSec": 7.39
+      },
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "After we streamlined onboarding,",
+            "ja": "導入フローを簡素化したあと",
+            "stress": [
+              "streamlined",
+              "onboarding"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "conversion nearly doubled",
+            "ja": "転換率はほぼ2倍になり",
+            "stress": [
+              "conversion",
+              "nearly",
+              "doubled"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "before leveling off",
+            "ja": "その後横ばいになりました",
+            "stress": [
+              "leveling",
+              "off"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "around twenty-two percent.",
+            "ja": "22%付近で",
+            "stress": [
+              "around",
+              "twenty-two",
+              "percent"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "nearly doubled",
+          "leveling off",
+          "around",
+          "twenty-two percent"
+        ],
+        "note": "level off（グラフが伸びた後に横ばい・安定する）は、KPIや測定データの推移を語る会議で抜群に使いやすい句動詞です。",
+        "en": "After we streamlined onboarding, conversion nearly doubled before leveling off around twenty-two percent.",
+        "ja": "オンボーディングを簡素化した結果、転換率はほぼ2倍になった後、22%付近で横ばいになりました。",
+        "audioUrl": "audio/unit-62/key2.mp3",
+        "durationSec": 7.59
+      }
+    ],
+    "wordCount": 118,
+    "durationSec": 53,
+    "audioUrl": "audio/unit-62/full.mp3"
+  },
+  {
+    "id": "unit-63",
+    "title": "数字表現：小数・分数・比率・桁違い（オーダー）の伝え方",
+    "titleEn": "Decimals, Fractions, Ratios & Orders of Magnitude",
+    "category": "Numbers & Data",
+    "level": "B2",
+    "voice": "en-US-AndrewNeural",
+    "summary": "「3分の2」「0.05%」「4対1」「1桁違う（10倍）」など、エンジニアが性能分析で使う割合・小数・オーダー表現を身につける場面。",
+    "scenario": "システム性能レビューで、シニアエンジニアが遅延の内訳比率とバイナリ化による桁違いの高速化効果を報告している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "I want to share the exact numbers behind our telemetry pipeline profiling study.",
+        "ja": "テレメトリパイプラインの性能プロファイリング調査で得られた正確な数値を共有します。",
+        "start": 0.1,
+        "end": 4.99
+      },
+      {
+        "id": "s2",
+        "en": "Three out of four engineers assumed network bandwidth was our main performance bottleneck.",
+        "ja": "エンジニア4人中3人が、ネットワーク帯域こそが最大の性能ボトルネックだと考えていました。",
+        "start": 4.94,
+        "end": 9.76
+      },
+      {
+        "id": "s3",
+        "en": "When we broke down the trace timestamps, however, the actual numbers told a different story.",
+        "ja": "しかしトレースのタイムスタンプを分解したところ、実測値は異なる事実を示していました。",
+        "start": 9.76,
+        "end": 15.17
+      },
+      {
+        "id": "s4",
+        "en": "Roughly two-thirds of our latency comes from parsing, with a failure rate of zero point zero five percent.",
+        "ja": "遅延のおよそ3分の2はパース処理に由来し、失敗率は0.05%です。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 15.17,
+        "end": 21.71
+      },
+      {
+        "id": "s5",
+        "en": "Our current text format also has a four-to-one overhead ratio compared to compact binary frames.",
+        "ja": "現行のテキスト形式は、コンパクトなバイナリフレームと比べて4対1のオーバーヘッド比があります。",
+        "start": 21.71,
+        "end": 28.12
+      },
+      {
+        "id": "s6",
+        "en": "Switching to binary encoding improves throughput by an order of magnitude without extra memory.",
+        "ja": "バイナリ符号化へ切り替えることで、追加メモリなしにスループットが1桁（約10倍）向上します。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 28.12,
+        "end": 33.92
+      },
+      {
+        "id": "s7",
+        "en": "Even if we round up our safety estimates conservatively, CPU utilization still drops below fifteen percent.",
+        "ja": "安全側の見積もりを保守的に切り上げても、CPU使用率は15%未満まで下がります。",
+        "start": 33.92,
+        "end": 41.17
+      },
+      {
+        "id": "s8",
+        "en": "Let's prototype the binary serializer on one service next week and compare the exact ratios.",
+        "ja": "来週1つのサービスでバイナリシリアライザを試作し、正確な比率を比較しましょう。",
+        "start": 41.17,
+        "end": 47.16
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "Roughly two-thirds of our latency",
+            "ja": "遅延のおよそ3分の2が",
+            "stress": [
+              "two-thirds",
+              "latency"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "comes from parsing,",
+            "ja": "パース処理に由来しており",
+            "stress": [
+              "comes",
+              "parsing"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "with a failure rate",
+            "ja": "失敗率は〜です",
+            "stress": [
+              "failure",
+              "rate"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "of zero point zero five percent.",
+            "ja": "0.05%という",
+            "stress": [
+              "zero",
+              "point",
+              "five",
+              "percent"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "two-thirds",
+          "comes from",
+          "failure rate",
+          "zero point zero five"
+        ],
+        "note": "分数（two-thirds）と小数（zero point zero five）を淀みなく口から出せるようにする定番文。小数は1桁ずつ読むのが基本です。",
+        "en": "Roughly two-thirds of our latency comes from parsing, with a failure rate of zero point zero five percent.",
+        "ja": "遅延のおよそ3分の2はパース処理に由来し、失敗率は0.05%です。",
+        "audioUrl": "audio/unit-63/key1.mp3",
+        "durationSec": 7.05
+      },
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "Switching to binary encoding",
+            "ja": "バイナリ符号化へ切り替えることで",
+            "stress": [
+              "Switching",
+              "binary",
+              "encoding"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "improves throughput",
+            "ja": "スループットが向上します",
+            "stress": [
+              "improves",
+              "throughput"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "by an order of magnitude",
+            "ja": "1桁分（約10倍規模で）",
+            "stress": [
+              "order",
+              "magnitude"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "without extra memory.",
+            "ja": "追加メモリなしで",
+            "stress": [
+              "extra",
+              "memory"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "Switching to",
+          "throughput",
+          "order of magnitude",
+          "extra memory"
+        ],
+        "note": "by an order of magnitude（1桁違う＝約10倍の規模で）は、理系・テック現場の英語で最も格好よく決まる数量表現のひとつです。",
+        "en": "Switching to binary encoding improves throughput by an order of magnitude without extra memory.",
+        "ja": "バイナリ符号化へ切り替えることで、追加メモリなしにスループットが1桁（約10倍）向上します。",
+        "audioUrl": "audio/unit-63/key2.mp3",
+        "durationSec": 6.3
+      }
+    ],
+    "wordCount": 119,
+    "durationSec": 48,
+    "audioUrl": "audio/unit-63/full.mp3"
+  },
+  {
+    "id": "unit-64",
+    "title": "数字表現：範囲・マイナス温度・公差（±）と上下限の表現",
+    "titleEn": "Ranges, Tolerances, Negative Values & Units",
+    "category": "Numbers & Data",
+    "level": "B1+",
+    "voice": "en-US-AvaNeural",
+    "summary": "「マイナス40度からプラス85度」「2.4〜2.6mm」「プラスマイナス5%」「上限は〜で頭打ち」といった仕様・測定範囲を正確に伝える場面。",
+    "scenario": "環境仕様レビューで、ハードウェア担当が温度範囲・板厚公差・消費電力上限をサプライヤーとすり合わせている。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Before we finalize the hardware specification sheet, let's confirm all operating ranges and tolerances.",
+        "ja": "ハードウェア仕様書を確定する前に、動作範囲と公差をすべて確認しましょう。",
+        "start": 0.1,
+        "end": 7.44
+      },
+      {
+        "id": "s2",
+        "en": "Because our units deploy outdoors, environmental limits are much wider than indoor gear.",
+        "ja": "本機は屋外設置されるため、環境条件の上下限は屋内機器よりはるかに広くなります。",
+        "start": 7.39,
+        "end": 13.35
+      },
+      {
+        "id": "s3",
+        "en": "Relative humidity can sit anywhere from ten percent to ninety-five percent non-condensing.",
+        "ja": "相対湿度は結露なしで10%から95%の間のどの水準にもなり得ます。",
+        "start": 13.35,
+        "end": 19.58
+      },
+      {
+        "id": "s4",
+        "en": "The enclosure must operate smoothly from minus forty to plus eighty-five degrees Celsius.",
+        "ja": "筐体はマイナス40度からプラス85度（摂氏）まで問題なく動作する必要があります。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 19.58,
+        "end": 25.78
+      },
+      {
+        "id": "s5",
+        "en": "On the mechanical side, wall thickness directly affects both weight and thermal conduction.",
+        "ja": "機械面では、壁厚が重量と熱伝導の双方に直接影響します。",
+        "start": 25.78,
+        "end": 32.27
+      },
+      {
+        "id": "s6",
+        "en": "Measured thickness falls between two point four and two point six millimeters, plus or minus five percent.",
+        "ja": "測定された厚みは2.4ミリから2.6ミリの間に収まり、公差はプラスマイナス5%です。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 32.27,
+        "end": 39.89
+      },
+      {
+        "id": "s7",
+        "en": "Input voltage should stay within eleven to fourteen volts, and current draw caps out at three point two amps.",
+        "ja": "入力電圧は11〜14ボルトの範囲内に収まり、消費電流は3.2アンペアで頭打ちになります。",
+        "start": 39.89,
+        "end": 46.85
+      },
+      {
+        "id": "s8",
+        "en": "Please verify that your factory gauges can measure down to zero point zero one millimeters.",
+        "ja": "貴社工場の測定器が0.01ミリまで計測可能かご確認ください。",
+        "start": 46.85,
+        "end": 52.75
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "The enclosure must operate smoothly",
+            "ja": "筐体は支障なく動作しなければなりません",
+            "stress": [
+              "enclosure",
+              "operate",
+              "smoothly"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "from minus forty",
+            "ja": "マイナス40度から",
+            "stress": [
+              "minus",
+              "forty"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "to plus eighty-five degrees Celsius.",
+            "ja": "プラス85度（摂氏）まで",
+            "stress": [
+              "plus",
+              "eighty-five",
+              "degrees",
+              "Celsius"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "operate smoothly",
+          "minus forty",
+          "plus eighty-five",
+          "degrees Celsius"
+        ],
+        "note": "国際会議では華氏（Fahrenheit）との混同を避けるため、degrees Celsius を明示してマイナス・プラスをはっきり発音するのが実務マナーです。",
+        "en": "The enclosure must operate smoothly from minus forty to plus eighty-five degrees Celsius.",
+        "ja": "筐体はマイナス40度からプラス85度（摂氏）まで問題なく動作する必要があります。",
+        "audioUrl": "audio/unit-64/key1.mp3",
+        "durationSec": 6.7
+      },
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "Measured thickness falls between",
+            "ja": "測定された厚みは〜の間に収まります",
+            "stress": [
+              "Measured",
+              "thickness",
+              "falls",
+              "between"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "two point four and two point six millimeters,",
+            "ja": "2.4ミリと2.6ミリの",
+            "stress": [
+              "two",
+              "four",
+              "six",
+              "millimeters"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "plus or minus five percent.",
+            "ja": "プラスマイナス5%の公差で",
+            "stress": [
+              "plus",
+              "minus",
+              "five",
+              "percent"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "falls between",
+          "two point four",
+          "millimeters",
+          "plus or minus"
+        ],
+        "note": "fall between A and B（AとBの範囲内に収まる）と plus or minus（±）は、仕様書読み合わせや検査報告で毎日使える表現です。",
+        "en": "Measured thickness falls between two point four and two point six millimeters, plus or minus five percent.",
+        "ja": "測定された厚みは2.4ミリから2.6ミリの間に収まり、公差はプラスマイナス5%です。",
+        "audioUrl": "audio/unit-64/key2.mp3",
+        "durationSec": 8.12
+      }
+    ],
+    "wordCount": 116,
+    "durationSec": 53,
+    "audioUrl": "audio/unit-64/full.mp3"
+  },
+  {
+    "id": "unit-65",
+    "title": "数字表現：頻度・所要期間・見積もり幅（前後）の伝え方",
+    "titleEn": "Dates, Durations, Frequencies & Estimate Ranges",
+    "category": "Numbers & Data",
+    "level": "B1+",
+    "voice": "en-US-BrianNeural",
+    "summary": "「隔週で」「1サイクル約6時間」「3週間前後（±数営業日）」「連続3回」など、時間・頻度・見積もり幅を自然に伝える場面。",
+    "scenario": "リリース計画の調整会議で、プロジェクトリードが検証サイクル頻度と納期見積もりの現実的なレンジを共有している。",
+    "passage": [
+      {
+        "id": "s1",
+        "en": "Let's align on our testing cadence and delivery schedule for the upcoming quarter.",
+        "ja": "次四半期のテスト実施頻度と納品スケジュールについて認識を合わせましょう。",
+        "start": 0.1,
+        "end": 4.79
+      },
+      {
+        "id": "s2",
+        "en": "Right now, our automated smoke tests run every night at a rate of four hundred cases per hour.",
+        "ja": "現在、自動スモークテストは毎晩1時間あたり400件のペースで実行されています。",
+        "start": 4.74,
+        "end": 10.54
+      },
+      {
+        "id": "s3",
+        "en": "For deeper hardware-in-the-loop checks, we schedule dedicated lab time twice a month.",
+        "ja": "より踏み込んだHIL試験については、月2回の専用ラボ枠を確保しています。",
+        "start": 10.54,
+        "end": 15.45
+      },
+      {
+        "id": "s4",
+        "en": "Our verification team runs full regression suites every other week, taking roughly six hours per cycle.",
+        "ja": "検証チームは隔週で全リグレッション試験を実行しており、1サイクル約6時間かかります。",
+        "isKey": true,
+        "keyIndex": 0,
+        "start": 15.45,
+        "end": 21.96
+      },
+      {
+        "id": "s5",
+        "en": "We require three clean runs in a row before tagging a firmware build for customer shipment.",
+        "ja": "顧客出荷用のファームウェアにタグ付けするには、3回連続のクリーン通過を必須としています。",
+        "start": 21.96,
+        "end": 27.51
+      },
+      {
+        "id": "s6",
+        "en": "Delivery should take around three weeks, give or take a couple of business days.",
+        "ja": "納品にはおよそ3週間、数営業日の前後を見ていただければと思います。",
+        "isKey": true,
+        "keyIndex": 1,
+        "start": 27.51,
+        "end": 32.36
+      },
+      {
+        "id": "s7",
+        "en": "If customs clearance runs slow, final arrival could push out by up to four days.",
+        "ja": "通関手続きが遅れた場合、最終到着は最大4日ほど後ろ倒しになる可能性があります。",
+        "start": 32.36,
+        "end": 37.55
+      },
+      {
+        "id": "s8",
+        "en": "I'll send calendar invites covering the next six weeks so every team sees the exact dates.",
+        "ja": "全チームが正確な日程を把握できるよう、今後6週間分のカレンダー招待をお送りします。",
+        "start": 37.55,
+        "end": 43.16
+      }
+    ],
+    "keySentences": [
+      {
+        "sentenceId": "s4",
+        "chunks": [
+          {
+            "en": "Our verification team runs",
+            "ja": "検証チームは実行しています",
+            "stress": [
+              "verification",
+              "team",
+              "runs"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "full regression suites",
+            "ja": "全リグレッション試験一式を",
+            "stress": [
+              "full",
+              "regression",
+              "suites"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "every other week,",
+            "ja": "隔週で（1週おきに）",
+            "stress": [
+              "every",
+              "other",
+              "week"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "taking roughly six hours per cycle.",
+            "ja": "1サイクル約6時間かけて",
+            "stress": [
+              "roughly",
+              "six",
+              "hours",
+              "cycle"
+            ],
+            "maskInCloze": true
+          }
+        ],
+        "keywords": [
+          "every other week",
+          "roughly",
+          "six hours",
+          "per cycle"
+        ],
+        "note": "every other week（隔週で）は biweekly より曖昧さがなく誤解されにくい優秀な頻度表現です（biweeklyは週2回と誤解されることがあります）。",
+        "en": "Our verification team runs full regression suites every other week, taking roughly six hours per cycle.",
+        "ja": "検証チームは隔週で全リグレッション試験を実行しており、1サイクル約6時間かかります。",
+        "audioUrl": "audio/unit-65/key1.mp3",
+        "durationSec": 7.02
+      },
+      {
+        "sentenceId": "s6",
+        "chunks": [
+          {
+            "en": "Delivery should take",
+            "ja": "納品にはかかる見込みです",
+            "stress": [
+              "Delivery",
+              "take"
+            ],
+            "maskInCloze": false
+          },
+          {
+            "en": "around three weeks,",
+            "ja": "およそ3週間",
+            "stress": [
+              "around",
+              "three",
+              "weeks"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "give or take",
+            "ja": "多少の誤差（前後）はありますが",
+            "stress": [
+              "give",
+              "take"
+            ],
+            "maskInCloze": true
+          },
+          {
+            "en": "a couple of business days.",
+            "ja": "2〜3営業日ほど",
+            "stress": [
+              "couple",
+              "business",
+              "days"
+            ],
+            "maskInCloze": false
+          }
+        ],
+        "keywords": [
+          "around three weeks",
+          "give or take",
+          "a couple of",
+          "business days"
+        ],
+        "note": "give or take ~（〜程度の前後はあるが）は、納期や工数を断言しすぎず現実的なバッファを含めて伝えるネイティブ鉄板フレーズです。",
+        "en": "Delivery should take around three weeks, give or take a couple of business days.",
+        "ja": "納品にはおよそ3週間、数営業日の前後を見ていただければと思います。",
+        "audioUrl": "audio/unit-65/key2.mp3",
+        "durationSec": 5.36
+      }
+    ],
+    "wordCount": 120,
+    "durationSec": 44,
+    "audioUrl": "audio/unit-65/full.mp3"
   }
 ];

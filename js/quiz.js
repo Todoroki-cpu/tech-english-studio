@@ -43,7 +43,7 @@
     drawn: "draw", saw: "see", seen: "see", ate: "eat", eaten: "eat", dug: "dig",
     hung: "hang", spun: "spin", stuck: "stick", sent: "send", meant: "mean",
     met: "meet", won: "win", lost: "lose", heard: "hear", told: "tell",
-    sold: "sell", felt: "feel",
+    sold: "sell", felt: "feel", rose: "rise", risen: "rise", fed: "feed",
   };
 
   function stemWord(w) {

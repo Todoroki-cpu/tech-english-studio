@@ -36,6 +36,7 @@
     LiDAR: "LiDAR",
     "Computer Vision": "コンピュータビジョン (CV)",
     "2-Min Long": "2分長文 (2-Min)",
+    "Numbers & Data": "数字・数値表現 (Numbers)",
   };
 
   function formatCategoryLabel(cat) {
